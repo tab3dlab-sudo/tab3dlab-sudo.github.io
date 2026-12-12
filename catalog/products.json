@@ -1,7 +1,7 @@
 {
  "version": 1,
  "currency": "SAR",
- "generated": "2026-12-12T11:42:02.294Z",
+ "generated": "2026-12-12T11:45:33.116Z",
  "categories": [
   {
    "id": "desk",
@@ -5155,6 +5155,38 @@
     140
    ],
    "print_time_min": 9,
+   "personalization": null,
+   "min_qty": 1,
+   "note_ar": null
+  },
+  {
+   "id": "U-004",
+   "rank": 999,
+   "name_ar": "فاصل كتب سيف Ice",
+   "category": "cmxkc43y9",
+   "price_sar": 10,
+   "price_from": false,
+   "featured": false,
+   "description_ar": "فاصل كتب على شكل سيف عائلة ستارك الشهير من Game of Thrones. خفيف وعملي وما يخرب صفحات الكتاب، ومصنوع بخامة تتحمل الاستخدام اليومي.",
+   "materials_allowed": [
+    "PETG"
+   ],
+   "material": "PETG",
+   "colors": [
+    {
+     "name_ar": "فضي",
+     "hex": "#b1b6be"
+    }
+   ],
+   "image": "images/U-U-004-p0-mxkclxje.jpg",
+   "image_is_placeholder": false,
+   "image_note_ar": null,
+   "dimensions_mm": [
+    38,
+    144,
+    4
+   ],
+   "print_time_min": 5,
    "personalization": null,
    "min_qty": 1,
    "note_ar": null
