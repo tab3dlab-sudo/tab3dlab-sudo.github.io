@@ -1340,7 +1340,7 @@
    "gallery": [],
    "price_from": false,
    "featured": true,
-   "rank": 18,
+   "rank": 17,
    "note_ar": null
   },
   {
@@ -1408,7 +1408,7 @@
    "gallery": [],
    "price_from": false,
    "featured": true,
-   "rank": 19,
+   "rank": 18,
    "note_ar": null
   },
   {
@@ -1476,7 +1476,7 @@
    "gallery": [],
    "price_from": false,
    "featured": true,
-   "rank": 20,
+   "rank": 19,
    "note_ar": null
   },
   {
@@ -1544,7 +1544,7 @@
    "gallery": [],
    "price_from": false,
    "featured": true,
-   "rank": 21,
+   "rank": 20,
    "note_ar": null
   },
   {
@@ -1612,7 +1612,7 @@
    "gallery": [],
    "price_from": false,
    "featured": true,
-   "rank": 22,
+   "rank": 21,
    "note_ar": null
   },
   {
@@ -1680,7 +1680,7 @@
    "gallery": [],
    "price_from": false,
    "featured": true,
-   "rank": 23,
+   "rank": 22,
    "note_ar": null
   },
   {
@@ -1753,7 +1753,7 @@
    "gallery": [],
    "price_from": false,
    "featured": true,
-   "rank": 24,
+   "rank": 23,
    "note_ar": null
   },
   {
@@ -1821,7 +1821,7 @@
    "gallery": [],
    "price_from": false,
    "featured": true,
-   "rank": 25,
+   "rank": 24,
    "note_ar": null
   },
   {
@@ -1894,7 +1894,7 @@
    "gallery": [],
    "price_from": false,
    "featured": true,
-   "rank": 26,
+   "rank": 25,
    "note_ar": null
   },
   {
@@ -1962,7 +1962,7 @@
    "gallery": [],
    "price_from": false,
    "featured": true,
-   "rank": 27,
+   "rank": 26,
    "note_ar": null
   },
   {
@@ -2030,7 +2030,7 @@
    "gallery": [],
    "price_from": false,
    "featured": true,
-   "rank": 28,
+   "rank": 27,
    "note_ar": null
   },
   {
@@ -2098,7 +2098,7 @@
    "gallery": [],
    "price_from": false,
    "featured": true,
-   "rank": 29,
+   "rank": 28,
    "note_ar": null
   },
   {
@@ -2166,7 +2166,7 @@
    "gallery": [],
    "price_from": false,
    "featured": true,
-   "rank": 30,
+   "rank": 29,
    "note_ar": null
   },
   {
@@ -2234,7 +2234,7 @@
    "gallery": [],
    "price_from": false,
    "featured": true,
-   "rank": 31,
+   "rank": 30,
    "note_ar": null
   },
   {
@@ -2307,7 +2307,7 @@
    "gallery": [],
    "price_from": false,
    "featured": true,
-   "rank": 32,
+   "rank": 31,
    "note_ar": null
   },
   {
@@ -2374,7 +2374,7 @@
    "gallery": [],
    "price_from": false,
    "featured": true,
-   "rank": 33,
+   "rank": 32,
    "note_ar": null
   },
   {
@@ -2442,7 +2442,7 @@
    "gallery": [],
    "price_from": false,
    "featured": true,
-   "rank": 34,
+   "rank": 33,
    "note_ar": null
   },
   {
@@ -2510,7 +2510,7 @@
    "gallery": [],
    "price_from": false,
    "featured": true,
-   "rank": 35,
+   "rank": 34,
    "note_ar": null
   },
   {
@@ -2583,7 +2583,1683 @@
    "gallery": [],
    "price_from": false,
    "featured": true,
+   "rank": 35,
+   "note_ar": null
+  },
+  {
+   "id": "TL-337",
+   "slug": "ext-moon-lander",
+   "name_ar": "مجسم مركبة الهبوط على القمر",
+   "name_en": "Lunar lander model (watch display)",
+   "category": "models_space",
+   "description_ar": "مجسم لمركبة الهبوط على القمر من رحلة أبولو 11، ويصلح ستاند لعرض الساعة. التصميم: 3D Attic — ترخيص ملكية عامة CC0 (Printables).",
+   "tags": [
+    "مجسمات: كواكب وفضاء",
+    "طوال السنة"
+   ],
+   "occasions": [
+    "everyday"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PLA Silk"
+   ],
+   "colors": [
+    {
+     "name_ar": "فضي سيلك",
+     "hex": "#B8BEC6",
+     "image": "images/TL-337-c0.webp"
+    },
+    {
+     "name_ar": "ذهبي سيلك",
+     "hex": "#C9A54A",
+     "image": "images/TL-337-c1.webp"
+    },
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-337-c2.webp"
+    },
+    {
+     "name_ar": "أسود",
+     "hex": "#2B2F36",
+     "image": "images/TL-337-c3.webp"
+    }
+   ],
+   "multicolor": false,
+   "dimensions_mm": [
+    191,
+    191,
+    68
+   ],
+   "weight_g": 81.4,
+   "print_time_min": 227,
+   "price_sar": 34,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-337-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "source": {
+    "type": "licensed",
+    "license": "CC0",
+    "author": "3D Attic",
+    "url": "https://www.printables.com/model/4493"
+   },
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
    "rank": 36,
+   "note_ar": null
+  },
+  {
+   "id": "TL-338",
+   "slug": "ext-chrysler",
+   "name_ar": "مجسم مبنى كرايسلر (نيويورك)",
+   "name_en": "Chrysler Building model",
+   "category": "landmarks_models",
+   "description_ar": "مجسم ناطحة السحاب الشهيرة في نيويورك بارتفاع 25 سم، بتاجها المميز. التصميم: Dr. Skycat — ترخيص ملكية عامة CC0 (Printables).",
+   "tags": [
+    "معالم حول العالم: مجسمات",
+    "طوال السنة"
+   ],
+   "occasions": [
+    "everyday"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PLA Silk"
+   ],
+   "colors": [
+    {
+     "name_ar": "فضي سيلك",
+     "hex": "#B8BEC6",
+     "image": "images/TL-338-c0.webp"
+    },
+    {
+     "name_ar": "ذهبي سيلك",
+     "hex": "#C9A54A",
+     "image": "images/TL-338-c1.webp"
+    },
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-338-c2.webp"
+    },
+    {
+     "name_ar": "أسود",
+     "hex": "#2B2F36",
+     "image": "images/TL-338-c3.webp"
+    }
+   ],
+   "multicolor": false,
+   "dimensions_mm": [
+    47,
+    47,
+    250
+   ],
+   "weight_g": 73.2,
+   "print_time_min": 209,
+   "price_sar": 31,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-338-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "source": {
+    "type": "licensed",
+    "license": "CC0",
+    "author": "Dr. Skycat",
+    "url": "https://www.printables.com/model/52633"
+   },
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 37,
+   "note_ar": null
+  },
+  {
+   "id": "TL-339",
+   "slug": "ext-dragon-egg-pot",
+   "name_ar": "حوض زرع بيضة التنين",
+   "name_en": "Dragon egg planter",
+   "category": "planters",
+   "description_ar": "حوض صغير بشكل بيضة تنين بقشور بارزة، للصبار والنباتات الصغيرة. التصميم: MechVince — ترخيص CC BY-SA 4.0 (Printables).",
+   "tags": [
+    "أحواض زراعية",
+    "طوال السنة"
+   ],
+   "occasions": [
+    "everyday"
+   ],
+   "material": "PETG",
+   "materials_allowed": [
+    "PETG",
+    "PLA"
+   ],
+   "colors": [
+    {
+     "name_ar": "أخضر",
+     "hex": "#1E7B4F",
+     "image": "images/TL-339-c0.webp"
+    },
+    {
+     "name_ar": "أسود",
+     "hex": "#2B2F36",
+     "image": "images/TL-339-c1.webp"
+    },
+    {
+     "name_ar": "برونزي",
+     "hex": "#7A5C3E",
+     "image": "images/TL-339-c2.webp"
+    },
+    {
+     "name_ar": "أحمر",
+     "hex": "#C0392B",
+     "image": "images/TL-339-c3.webp"
+    },
+    {
+     "name_ar": "ذهبي سيلك",
+     "hex": "#C9A54A",
+     "image": "images/TL-339-c4.webp"
+    }
+   ],
+   "multicolor": false,
+   "dimensions_mm": [
+    93,
+    93,
+    88
+   ],
+   "weight_g": 20.8,
+   "print_time_min": 72,
+   "price_sar": 13,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-339-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "source": {
+    "type": "licensed",
+    "license": "CC BY-SA 4.0",
+    "author": "MechVince",
+    "url": "https://www.printables.com/model/440705"
+   },
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 38,
+   "note_ar": null
+  },
+  {
+   "id": "TL-340",
+   "slug": "ext-fanned-planter",
+   "name_ar": "حوض زرع مروحي عصري",
+   "name_en": "Fanned modern planter",
+   "category": "planters",
+   "description_ar": "حوض بتصميم طبقات مروحية عصرية، قطر 10 سم. التصميم: coop — ترخيص ملكية عامة CC0 (Printables).",
+   "tags": [
+    "أحواض زراعية",
+    "طوال السنة"
+   ],
+   "occasions": [
+    "everyday"
+   ],
+   "material": "PETG",
+   "materials_allowed": [
+    "PETG",
+    "PLA"
+   ],
+   "colors": [
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-340-c0.webp"
+    },
+    {
+     "name_ar": "طيني",
+     "hex": "#C98A55",
+     "image": "images/TL-340-c1.webp"
+    },
+    {
+     "name_ar": "بيج",
+     "hex": "#E8DCC4",
+     "image": "images/TL-340-c2.webp"
+    },
+    {
+     "name_ar": "أخضر",
+     "hex": "#1E7B4F",
+     "image": "images/TL-340-c3.webp"
+    },
+    {
+     "name_ar": "أسود",
+     "hex": "#2B2F36",
+     "image": "images/TL-340-c4.webp"
+    }
+   ],
+   "multicolor": false,
+   "dimensions_mm": [
+    100,
+    100,
+    70
+   ],
+   "weight_g": 107.8,
+   "print_time_min": 283,
+   "price_sar": 42,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-340-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "source": {
+    "type": "licensed",
+    "license": "CC0",
+    "author": "coop",
+    "url": "https://www.printables.com/model/228804"
+   },
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 39,
+   "note_ar": null
+  },
+  {
+   "id": "TL-341",
+   "slug": "ext-geo-modern-planter",
+   "name_ar": "حوض زرع هندسي كبير",
+   "name_en": "Geometric modern planter",
+   "category": "planters",
+   "description_ar": "حوض كبير بأوجه هندسية حادة، عرضه 18 سم، للنباتات الداخلية. التصميم: ToyBear — ترخيص CC BY-SA 4.0 (Printables).",
+   "tags": [
+    "أحواض زراعية",
+    "طوال السنة"
+   ],
+   "occasions": [
+    "everyday"
+   ],
+   "material": "PETG",
+   "materials_allowed": [
+    "PETG",
+    "PLA"
+   ],
+   "colors": [
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-341-c0.webp"
+    },
+    {
+     "name_ar": "أسود",
+     "hex": "#2B2F36",
+     "image": "images/TL-341-c1.webp"
+    },
+    {
+     "name_ar": "حجري",
+     "hex": "#CDBFA6",
+     "image": "images/TL-341-c2.webp"
+    },
+    {
+     "name_ar": "طيني",
+     "hex": "#C98A55",
+     "image": "images/TL-341-c3.webp"
+    },
+    {
+     "name_ar": "أخضر",
+     "hex": "#1E7B4F",
+     "image": "images/TL-341-c4.webp"
+    }
+   ],
+   "multicolor": false,
+   "dimensions_mm": [
+    180,
+    189,
+    130
+   ],
+   "weight_g": 169.8,
+   "print_time_min": 391,
+   "price_sar": 61,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-341-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "source": {
+    "type": "licensed",
+    "license": "CC BY-SA 4.0",
+    "author": "ToyBear",
+    "url": "https://www.printables.com/model/248338"
+   },
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 40,
+   "note_ar": null
+  },
+  {
+   "id": "TL-342",
+   "slug": "ext-geo-planter",
+   "name_ar": "حوض زرع هندسي صغير",
+   "name_en": "Small geometric planter",
+   "category": "planters",
+   "description_ar": "حوض صغير بأوجه هندسية، 10 سم، مناسب للمكتب. التصميم: jadawg — ترخيص CC BY-SA 4.0 (Printables).",
+   "tags": [
+    "أحواض زراعية",
+    "طوال السنة"
+   ],
+   "occasions": [
+    "everyday"
+   ],
+   "material": "PETG",
+   "materials_allowed": [
+    "PETG",
+    "PLA"
+   ],
+   "colors": [
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-342-c0.webp"
+    },
+    {
+     "name_ar": "أخضر",
+     "hex": "#1E7B4F",
+     "image": "images/TL-342-c1.webp"
+    },
+    {
+     "name_ar": "طيني",
+     "hex": "#C98A55",
+     "image": "images/TL-342-c2.webp"
+    },
+    {
+     "name_ar": "أسود",
+     "hex": "#2B2F36",
+     "image": "images/TL-342-c3.webp"
+    },
+    {
+     "name_ar": "وردي",
+     "hex": "#E8A0B4",
+     "image": "images/TL-342-c4.webp"
+    }
+   ],
+   "multicolor": false,
+   "dimensions_mm": [
+    102,
+    97,
+    102
+   ],
+   "weight_g": 67.6,
+   "print_time_min": 196,
+   "price_sar": 29,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-342-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "source": {
+    "type": "licensed",
+    "license": "CC BY-SA 4.0",
+    "author": "jadawg",
+    "url": "https://www.printables.com/model/1064446"
+   },
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 41,
+   "note_ar": null
+  },
+  {
+   "id": "TL-343",
+   "slug": "ext-headset-holder",
+   "name_ar": "ستاند سماعة بقاعدة مربعة",
+   "name_en": "Headset holder with square base",
+   "category": "gaming",
+   "description_ar": "ستاند سماعة قيمنق بقاعدة ثقيلة وعمود رفيع (قطعتين تتركبان). التصميم: tobbl2210 — ترخيص ملكية عامة CC0 (Printables).",
+   "tags": [
+    "القيمرز والشباب",
+    "طوال السنة"
+   ],
+   "occasions": [
+    "everyday"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PETG"
+   ],
+   "colors": [
+    {
+     "name_ar": "أسود",
+     "hex": "#2B2F36",
+     "image": "images/TL-343-c0.webp"
+    },
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-343-c1.webp"
+    },
+    {
+     "name_ar": "كحلي فاتح",
+     "hex": "#34557F",
+     "image": "images/TL-343-c2.webp"
+    },
+    {
+     "name_ar": "أحمر",
+     "hex": "#C0392B",
+     "image": "images/TL-343-c3.webp"
+    }
+   ],
+   "multicolor": false,
+   "dimensions_mm": [
+    120,
+    120,
+    206
+   ],
+   "weight_g": 85.3,
+   "print_time_min": 236,
+   "price_sar": 35,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-343-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "source": {
+    "type": "licensed",
+    "license": "CC0",
+    "author": "tobbl2210",
+    "url": "https://www.printables.com/model/1037370"
+   },
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 42,
+   "note_ar": null
+  },
+  {
+   "id": "TL-344",
+   "slug": "ext-headset-stand-tech",
+   "name_ar": "ستاند سماعة تقني",
+   "name_en": "Tech headset stand",
+   "category": "gaming",
+   "description_ar": "ستاند سماعة بتصميم تقني عصري بارتفاع 21 سم. التصميم: RonnyS — ترخيص CC BY 4.0 (Printables).",
+   "tags": [
+    "القيمرز والشباب",
+    "طوال السنة"
+   ],
+   "occasions": [
+    "everyday"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PETG"
+   ],
+   "colors": [
+    {
+     "name_ar": "أسود",
+     "hex": "#2B2F36",
+     "image": "images/TL-344-c0.webp"
+    },
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-344-c1.webp"
+    },
+    {
+     "name_ar": "كحلي فاتح",
+     "hex": "#34557F",
+     "image": "images/TL-344-c2.webp"
+    },
+    {
+     "name_ar": "فضي سيلك",
+     "hex": "#B8BEC6",
+     "image": "images/TL-344-c3.webp"
+    },
+    {
+     "name_ar": "أحمر",
+     "hex": "#C0392B",
+     "image": "images/TL-344-c4.webp"
+    }
+   ],
+   "multicolor": false,
+   "dimensions_mm": [
+    160,
+    160,
+    208
+   ],
+   "weight_g": 139.2,
+   "print_time_min": 341,
+   "price_sar": 51,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-344-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "source": {
+    "type": "licensed",
+    "license": "CC BY 4.0",
+    "author": "RonnyS",
+    "url": "https://www.printables.com/model/58391"
+   },
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 43,
+   "note_ar": null
+  },
+  {
+   "id": "TL-345",
+   "slug": "ext-headset-stand-ring",
+   "name_ar": "ستاند سماعة بحلقة زخرفية",
+   "name_en": "Headset stand with ring",
+   "category": "gaming",
+   "description_ar": "ستاند سماعة بارتفاع 23 سم مع حلقة زخرفية تتركب عليه. التصميم: DecoPrint — ترخيص CC BY-SA 4.0 (Printables).",
+   "tags": [
+    "القيمرز والشباب",
+    "طوال السنة"
+   ],
+   "occasions": [
+    "everyday"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PETG"
+   ],
+   "colors": [
+    {
+     "name_ar": "أسود",
+     "hex": "#2B2F36",
+     "image": "images/TL-345-c0.webp"
+    },
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-345-c1.webp"
+    },
+    {
+     "name_ar": "كحلي فاتح",
+     "hex": "#34557F",
+     "image": "images/TL-345-c2.webp"
+    },
+    {
+     "name_ar": "سماوي",
+     "hex": "#7FA7D6",
+     "image": "images/TL-345-c3.webp"
+    }
+   ],
+   "multicolor": false,
+   "dimensions_mm": [
+    203,
+    70,
+    230
+   ],
+   "weight_g": 140.5,
+   "print_time_min": 343,
+   "price_sar": 51,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-345-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "source": {
+    "type": "licensed",
+    "license": "CC BY-SA 4.0",
+    "author": "DecoPrint",
+    "url": "https://www.printables.com/model/199812"
+   },
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 44,
+   "note_ar": null
+  },
+  {
+   "id": "TL-346",
+   "slug": "ext-carrier-invincible",
+   "name_ar": "مجسم حاملة طائرات (إنفنسبل)",
+   "name_en": "Aircraft carrier model (Invincible)",
+   "category": "models_ships",
+   "description_ar": "مجسم حاملة طائرات بريطانية من فئة إنفنسبل بطول 20 سم تقريبًا. التصميم: Alan Duggan — ترخيص CC BY-SA 4.0 (Printables).",
+   "tags": [
+    "مجسمات: سفن بحرية",
+    "طوال السنة"
+   ],
+   "occasions": [
+    "everyday"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PLA Silk"
+   ],
+   "colors": [
+    {
+     "name_ar": "فضي سيلك",
+     "hex": "#B8BEC6",
+     "image": "images/TL-346-c0.webp"
+    },
+    {
+     "name_ar": "حجري",
+     "hex": "#CDBFA6",
+     "image": "images/TL-346-c1.webp"
+    },
+    {
+     "name_ar": "كحلي فاتح",
+     "hex": "#34557F",
+     "image": "images/TL-346-c2.webp"
+    },
+    {
+     "name_ar": "أسود",
+     "hex": "#2B2F36",
+     "image": "images/TL-346-c3.webp"
+    }
+   ],
+   "multicolor": false,
+   "dimensions_mm": [
+    197,
+    33,
+    37
+   ],
+   "weight_g": 23.7,
+   "print_time_min": 80,
+   "price_sar": 14,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-346-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "source": {
+    "type": "licensed",
+    "license": "CC BY-SA 4.0",
+    "author": "Alan Duggan",
+    "url": "https://www.printables.com/model/683753"
+   },
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 45,
+   "note_ar": null
+  },
+  {
+   "id": "TL-347",
+   "slug": "ext-space-station",
+   "name_ar": "مجسم محطة الفضاء الدولية",
+   "name_en": "International Space Station model",
+   "category": "models_space",
+   "description_ar": "مجسم لمحطة الفضاء الدولية بألواحها الشمسية، قطعة عرض مميزة. التصميم: Rocky — ترخيص ملكية عامة CC0 (Printables).",
+   "tags": [
+    "مجسمات: كواكب وفضاء",
+    "طوال السنة"
+   ],
+   "occasions": [
+    "everyday"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PLA Silk"
+   ],
+   "colors": [
+    {
+     "name_ar": "فضي سيلك",
+     "hex": "#B8BEC6",
+     "image": "images/TL-347-c0.webp"
+    },
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-347-c1.webp"
+    },
+    {
+     "name_ar": "ذهبي سيلك",
+     "hex": "#C9A54A",
+     "image": "images/TL-347-c2.webp"
+    },
+    {
+     "name_ar": "كحلي فاتح",
+     "hex": "#34557F",
+     "image": "images/TL-347-c3.webp"
+    }
+   ],
+   "multicolor": false,
+   "dimensions_mm": [
+    145,
+    179,
+    101
+   ],
+   "weight_g": 45.0,
+   "print_time_min": 139,
+   "price_sar": 21,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-347-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "source": {
+    "type": "licensed",
+    "license": "CC0",
+    "author": "Rocky",
+    "url": "https://www.printables.com/model/665001"
+   },
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 46,
+   "note_ar": null
+  },
+  {
+   "id": "TL-348",
+   "slug": "ext-laptop-stand-solid",
+   "name_ar": "ستاند لابتوب قطعة وحدة",
+   "name_en": "One-piece laptop stand",
+   "category": "desk",
+   "description_ar": "ستاند لابتوب قطعة وحدة يرفع الشاشة ويحسن التهوية. التصميم: Shadow — ترخيص ملكية عامة CC0 (Printables).",
+   "tags": [
+    "المكتب والعمل",
+    "طوال السنة"
+   ],
+   "occasions": [
+    "everyday"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PETG"
+   ],
+   "colors": [
+    {
+     "name_ar": "أسود",
+     "hex": "#2B2F36",
+     "image": "images/TL-348-c0.webp"
+    },
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-348-c1.webp"
+    },
+    {
+     "name_ar": "فضي سيلك",
+     "hex": "#B8BEC6",
+     "image": "images/TL-348-c2.webp"
+    },
+    {
+     "name_ar": "كحلي فاتح",
+     "hex": "#34557F",
+     "image": "images/TL-348-c3.webp"
+    }
+   ],
+   "multicolor": false,
+   "dimensions_mm": [
+    150,
+    80,
+    52
+   ],
+   "weight_g": 103.7,
+   "print_time_min": 274,
+   "price_sar": 41,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-348-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "source": {
+    "type": "licensed",
+    "license": "CC0",
+    "author": "Shadow",
+    "url": "https://www.printables.com/model/632765"
+   },
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 47,
+   "note_ar": null
+  },
+  {
+   "id": "TL-349",
+   "slug": "ext-low-poly-planter",
+   "name_ar": "حوض زرع لو بولي",
+   "name_en": "Low poly planter",
+   "category": "planters",
+   "description_ar": "حوض بأوجه مثلثة (لو بولي) قطر 10 سم. التصميم: kosteklvp — ترخيص CC BY-SA 4.0 (Printables).",
+   "tags": [
+    "أحواض زراعية",
+    "طوال السنة"
+   ],
+   "occasions": [
+    "everyday"
+   ],
+   "material": "PETG",
+   "materials_allowed": [
+    "PETG",
+    "PLA"
+   ],
+   "colors": [
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-349-c0.webp"
+    },
+    {
+     "name_ar": "طيني",
+     "hex": "#C98A55",
+     "image": "images/TL-349-c1.webp"
+    },
+    {
+     "name_ar": "أخضر",
+     "hex": "#1E7B4F",
+     "image": "images/TL-349-c2.webp"
+    },
+    {
+     "name_ar": "أسود",
+     "hex": "#2B2F36",
+     "image": "images/TL-349-c3.webp"
+    },
+    {
+     "name_ar": "وردي",
+     "hex": "#E8A0B4",
+     "image": "images/TL-349-c4.webp"
+    }
+   ],
+   "multicolor": false,
+   "dimensions_mm": [
+    105,
+    104,
+    80
+   ],
+   "weight_g": 22.6,
+   "print_time_min": 77,
+   "price_sar": 14,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-349-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "source": {
+    "type": "licensed",
+    "license": "CC BY-SA 4.0",
+    "author": "kosteklvp",
+    "url": "https://www.printables.com/model/286185"
+   },
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 48,
+   "note_ar": null
+  },
+  {
+   "id": "TL-350",
+   "slug": "ext-low-poly-unicorn",
+   "name_ar": "مجسم يونيكورن لو بولي",
+   "name_en": "Low poly unicorn",
+   "category": "fantasy",
+   "description_ar": "مجسم يونيكورن بأوجه هندسية، 10 سم. التصميم: schiko — ترخيص CC BY-SA 4.0 (Printables).",
+   "tags": [
+    "فانتازيا وأفلام",
+    "طوال السنة"
+   ],
+   "occasions": [
+    "everyday"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PLA Silk"
+   ],
+   "colors": [
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-350-c0.webp"
+    },
+    {
+     "name_ar": "وردي",
+     "hex": "#E8A0B4",
+     "image": "images/TL-350-c1.webp"
+    },
+    {
+     "name_ar": "ذهبي سيلك",
+     "hex": "#C9A54A",
+     "image": "images/TL-350-c2.webp"
+    },
+    {
+     "name_ar": "سماوي",
+     "hex": "#7FA7D6",
+     "image": "images/TL-350-c3.webp"
+    },
+    {
+     "name_ar": "كحلي فاتح",
+     "hex": "#34557F",
+     "image": "images/TL-350-c4.webp"
+    }
+   ],
+   "multicolor": false,
+   "dimensions_mm": [
+    55,
+    75,
+    99
+   ],
+   "weight_g": 48.9,
+   "print_time_min": 149,
+   "price_sar": 23,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-350-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "source": {
+    "type": "licensed",
+    "license": "CC BY-SA 4.0",
+    "author": "schiko",
+    "url": "https://www.printables.com/model/552536"
+   },
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 49,
+   "note_ar": null
+  },
+  {
+   "id": "TL-351",
+   "slug": "ext-floating-pot",
+   "name_ar": "حوض الزرع الطائر",
+   "name_en": "Magic floating plant pot",
+   "category": "planters",
+   "description_ar": "حوض يبان كأنه طاير فوق قاعدته (تنسقرتي بخيوط)، 3 قطع تتركب. التصميم: 1AntonyAwesome1 — ترخيص ملكية عامة CC0 (Printables).",
+   "tags": [
+    "أحواض زراعية",
+    "طوال السنة"
+   ],
+   "occasions": [
+    "everyday"
+   ],
+   "material": "PETG",
+   "materials_allowed": [
+    "PETG",
+    "PLA"
+   ],
+   "colors": [
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-351-c0.webp"
+    },
+    {
+     "name_ar": "أسود",
+     "hex": "#2B2F36",
+     "image": "images/TL-351-c1.webp"
+    },
+    {
+     "name_ar": "أخضر",
+     "hex": "#1E7B4F",
+     "image": "images/TL-351-c2.webp"
+    },
+    {
+     "name_ar": "طيني",
+     "hex": "#C98A55",
+     "image": "images/TL-351-c3.webp"
+    }
+   ],
+   "multicolor": false,
+   "dimensions_mm": [
+    315,
+    100,
+    75
+   ],
+   "weight_g": 96.9,
+   "print_time_min": 260,
+   "price_sar": 39,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-351-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "source": {
+    "type": "licensed",
+    "license": "CC0",
+    "author": "1AntonyAwesome1",
+    "url": "https://www.printables.com/model/62196"
+   },
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 50,
+   "note_ar": null
+  },
+  {
+   "id": "TL-352",
+   "slug": "ext-modern-planter",
+   "name_ar": "حوض زرع عصري مزخرف",
+   "name_en": "Modern textured planter",
+   "category": "planters",
+   "description_ar": "حوض كبير بنقشة عصرية بارزة، قطر 15.6 سم. التصميم: Eddy The Wizard — ترخيص ملكية عامة CC0 (Printables).",
+   "tags": [
+    "أحواض زراعية",
+    "طوال السنة"
+   ],
+   "occasions": [
+    "everyday"
+   ],
+   "material": "PETG",
+   "materials_allowed": [
+    "PETG",
+    "PLA"
+   ],
+   "colors": [
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-352-c0.webp"
+    },
+    {
+     "name_ar": "بيج",
+     "hex": "#E8DCC4",
+     "image": "images/TL-352-c1.webp"
+    },
+    {
+     "name_ar": "طيني",
+     "hex": "#C98A55",
+     "image": "images/TL-352-c2.webp"
+    },
+    {
+     "name_ar": "أسود",
+     "hex": "#2B2F36",
+     "image": "images/TL-352-c3.webp"
+    },
+    {
+     "name_ar": "أخضر",
+     "hex": "#1E7B4F",
+     "image": "images/TL-352-c4.webp"
+    }
+   ],
+   "multicolor": false,
+   "dimensions_mm": [
+    156,
+    156,
+    134
+   ],
+   "weight_g": 256.4,
+   "print_time_min": 555,
+   "price_sar": 87,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-352-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "source": {
+    "type": "licensed",
+    "license": "CC0",
+    "author": "Eddy The Wizard",
+    "url": "https://www.printables.com/model/983520"
+   },
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 51,
+   "note_ar": null
+  },
+  {
+   "id": "TL-353",
+   "slug": "ext-neck-saver",
+   "name_ar": "ستاند لابتوب صغير (زوج)",
+   "name_en": "Neck saver laptop risers (pair)",
+   "category": "desk",
+   "description_ar": "قطعتين صغيرة ترفع اللابتوب وتريح الرقبة، تشيلها بالشنطة بسهولة. التصميم: Serge K — ترخيص CC BY-SA 4.0 (Printables).",
+   "tags": [
+    "المكتب والعمل",
+    "طوال السنة"
+   ],
+   "occasions": [
+    "everyday"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PETG"
+   ],
+   "colors": [
+    {
+     "name_ar": "أسود",
+     "hex": "#2B2F36",
+     "image": "images/TL-353-c0.webp"
+    },
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-353-c1.webp"
+    },
+    {
+     "name_ar": "فضي سيلك",
+     "hex": "#B8BEC6",
+     "image": "images/TL-353-c2.webp"
+    },
+    {
+     "name_ar": "كحلي فاتح",
+     "hex": "#34557F",
+     "image": "images/TL-353-c3.webp"
+    }
+   ],
+   "multicolor": false,
+   "dimensions_mm": [
+    116,
+    101,
+    20
+   ],
+   "weight_g": 31.4,
+   "print_time_min": 102,
+   "price_sar": 17,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-353-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "source": {
+    "type": "licensed",
+    "license": "CC BY-SA 4.0",
+    "author": "Serge K",
+    "url": "https://www.printables.com/model/984081"
+   },
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 52,
+   "note_ar": null
+  },
+  {
+   "id": "TL-354",
+   "slug": "ext-carrier-nimitz",
+   "name_ar": "مجسم حاملة طائرات نيميتز",
+   "name_en": "Nimitz aircraft carrier model",
+   "category": "models_ships",
+   "description_ar": "مجسم حاملة طائرات أمريكية فئة نيميتز بطول 25 سم مع الطائرات على السطح. التصميم: Hatchps — ترخيص ملكية عامة CC0 (Printables).",
+   "tags": [
+    "مجسمات: سفن بحرية",
+    "طوال السنة"
+   ],
+   "occasions": [
+    "everyday"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PLA Silk"
+   ],
+   "colors": [
+    {
+     "name_ar": "فضي سيلك",
+     "hex": "#B8BEC6",
+     "image": "images/TL-354-c0.webp"
+    },
+    {
+     "name_ar": "حجري",
+     "hex": "#CDBFA6",
+     "image": "images/TL-354-c1.webp"
+    },
+    {
+     "name_ar": "كحلي فاتح",
+     "hex": "#34557F",
+     "image": "images/TL-354-c2.webp"
+    },
+    {
+     "name_ar": "أسود",
+     "hex": "#2B2F36",
+     "image": "images/TL-354-c3.webp"
+    }
+   ],
+   "multicolor": false,
+   "dimensions_mm": [
+    71,
+    248,
+    26
+   ],
+   "weight_g": 51.4,
+   "print_time_min": 156,
+   "price_sar": 24,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-354-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "source": {
+    "type": "licensed",
+    "license": "CC0",
+    "author": "Hatchps",
+    "url": "https://www.printables.com/model/1289946"
+   },
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 53,
+   "note_ar": null
+  },
+  {
+   "id": "TL-355",
+   "slug": "ext-phoenix",
+   "name_ar": "مجسم طائر العنقاء",
+   "name_en": "Phoenix figure",
+   "category": "fantasy",
+   "description_ar": "مجسم طائر العنقاء بجناحين مفرودين، قطعة عرض فخمة. التصميم: Senk — ترخيص ملكية عامة CC0 (Printables).",
+   "tags": [
+    "فانتازيا وأفلام",
+    "طوال السنة"
+   ],
+   "occasions": [
+    "everyday"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PLA Silk"
+   ],
+   "colors": [
+    {
+     "name_ar": "ذهبي سيلك",
+     "hex": "#C9A54A",
+     "image": "images/TL-355-c0.webp"
+    },
+    {
+     "name_ar": "أحمر",
+     "hex": "#C0392B",
+     "image": "images/TL-355-c1.webp"
+    },
+    {
+     "name_ar": "برونزي",
+     "hex": "#7A5C3E",
+     "image": "images/TL-355-c2.webp"
+    },
+    {
+     "name_ar": "أسود",
+     "hex": "#2B2F36",
+     "image": "images/TL-355-c3.webp"
+    }
+   ],
+   "multicolor": false,
+   "dimensions_mm": [
+    200,
+    61,
+    197
+   ],
+   "weight_g": 86.0,
+   "print_time_min": 237,
+   "price_sar": 35,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-355-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "source": {
+    "type": "licensed",
+    "license": "CC0",
+    "author": "Senk",
+    "url": "https://www.printables.com/model/1269974"
+   },
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 54,
+   "note_ar": null
+  },
+  {
+   "id": "TL-357",
+   "slug": "ext-rabbit-planter",
+   "name_ar": "حوض زرع أرنب",
+   "name_en": "Low poly rabbit planter",
+   "category": "planters",
+   "description_ar": "حوض بشكل أرنب لو بولي، لطيف للأطفال والمكتب. التصميم: ppcab — ترخيص ملكية عامة CC0 (Printables).",
+   "tags": [
+    "أحواض زراعية",
+    "طوال السنة"
+   ],
+   "occasions": [
+    "everyday"
+   ],
+   "material": "PETG",
+   "materials_allowed": [
+    "PETG",
+    "PLA"
+   ],
+   "colors": [
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-357-c0.webp"
+    },
+    {
+     "name_ar": "وردي",
+     "hex": "#E8A0B4",
+     "image": "images/TL-357-c1.webp"
+    },
+    {
+     "name_ar": "سماوي",
+     "hex": "#7FA7D6",
+     "image": "images/TL-357-c2.webp"
+    },
+    {
+     "name_ar": "بيج",
+     "hex": "#E8DCC4",
+     "image": "images/TL-357-c3.webp"
+    },
+    {
+     "name_ar": "أخضر",
+     "hex": "#1E7B4F",
+     "image": "images/TL-357-c4.webp"
+    }
+   ],
+   "multicolor": false,
+   "dimensions_mm": [
+    108,
+    87,
+    107
+   ],
+   "weight_g": 70.9,
+   "print_time_min": 204,
+   "price_sar": 30,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-357-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "source": {
+    "type": "licensed",
+    "license": "CC0",
+    "author": "ppcab",
+    "url": "https://www.printables.com/model/163628"
+   },
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 55,
+   "note_ar": null
+  },
+  {
+   "id": "TL-358",
+   "slug": "ext-swan-planter",
+   "name_ar": "حوض زرع البجعة",
+   "name_en": "Low poly swan planter",
+   "category": "planters",
+   "description_ar": "حوض بشكل بجعة لو بولي بطول 16 سم. التصميم: PRINTSY — ترخيص CC BY 4.0 (Printables).",
+   "tags": [
+    "أحواض زراعية",
+    "طوال السنة"
+   ],
+   "occasions": [
+    "everyday"
+   ],
+   "material": "PETG",
+   "materials_allowed": [
+    "PETG",
+    "PLA"
+   ],
+   "colors": [
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-358-c0.webp"
+    },
+    {
+     "name_ar": "أسود",
+     "hex": "#2B2F36",
+     "image": "images/TL-358-c1.webp"
+    },
+    {
+     "name_ar": "وردي",
+     "hex": "#E8A0B4",
+     "image": "images/TL-358-c2.webp"
+    },
+    {
+     "name_ar": "ذهبي سيلك",
+     "hex": "#C9A54A",
+     "image": "images/TL-358-c3.webp"
+    }
+   ],
+   "multicolor": false,
+   "dimensions_mm": [
+    165,
+    120,
+    130
+   ],
+   "weight_g": 110.2,
+   "print_time_min": 287,
+   "price_sar": 43,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-358-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "source": {
+    "type": "licensed",
+    "license": "CC BY 4.0",
+    "author": "PRINTSY",
+    "url": "https://www.printables.com/model/551932"
+   },
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 56,
+   "note_ar": null
+  },
+  {
+   "id": "TL-359",
+   "slug": "ext-tamper-spring",
+   "name_ar": "تامبر قهوة بزنبرك (51 إلى 54 مم)",
+   "name_en": "Spring espresso tamper 51-54 mm",
+   "category": "cafes",
+   "description_ar": "تامبر إسبريسو بزنبرك وقفل، اختر المقاس 51 أو 52 أو 53 أو 54 مم. يطبع من PETG. التصميم: Alexandru C. Vernescu — ترخيص GPL 3.0 (Printables).",
+   "tags": [
+    "المقاهي",
+    "طوال السنة"
+   ],
+   "occasions": [
+    "everyday"
+   ],
+   "material": "PETG",
+   "materials_allowed": [
+    "PETG"
+   ],
+   "colors": [
+    {
+     "name_ar": "أسود",
+     "hex": "#2B2F36",
+     "image": "images/TL-359-c0.webp"
+    },
+    {
+     "name_ar": "فضي سيلك",
+     "hex": "#B8BEC6",
+     "image": "images/TL-359-c1.webp"
+    },
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-359-c2.webp"
+    },
+    {
+     "name_ar": "بني خشبي",
+     "hex": "#7A4E2D",
+     "image": "images/TL-359-c3.webp"
+    }
+   ],
+   "multicolor": false,
+   "dimensions_mm": [
+    107,
+    53,
+    57
+   ],
+   "weight_g": 23.2,
+   "print_time_min": 79,
+   "price_sar": 14,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-359-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "source": {
+    "type": "licensed",
+    "license": "GPL 3.0",
+    "author": "Alexandru C. Vernescu",
+    "url": "https://www.printables.com/model/475660"
+   },
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 57,
+   "note_ar": null
+  },
+  {
+   "id": "TL-360",
+   "slug": "ext-teardrop-planter",
+   "name_ar": "حوض زرع معلّق (قطرة)",
+   "name_en": "Teardrop hanging planter",
+   "category": "planters",
+   "description_ar": "حوض معلّق بشكل قطرة ماء بارتفاع 28 سم، يتعلق بالسقف أو الجدار. التصميم: Jody Burress — ترخيص CC BY 4.0 (Printables).",
+   "tags": [
+    "أحواض زراعية",
+    "طوال السنة"
+   ],
+   "occasions": [
+    "everyday"
+   ],
+   "material": "PETG",
+   "materials_allowed": [
+    "PETG",
+    "PLA"
+   ],
+   "colors": [
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-360-c0.webp"
+    },
+    {
+     "name_ar": "طيني",
+     "hex": "#C98A55",
+     "image": "images/TL-360-c1.webp"
+    },
+    {
+     "name_ar": "أسود",
+     "hex": "#2B2F36",
+     "image": "images/TL-360-c2.webp"
+    },
+    {
+     "name_ar": "أخضر",
+     "hex": "#1E7B4F",
+     "image": "images/TL-360-c3.webp"
+    }
+   ],
+   "multicolor": false,
+   "dimensions_mm": [
+    156,
+    156,
+    284
+   ],
+   "weight_g": 213.0,
+   "print_time_min": 463,
+   "price_sar": 74,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-360-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "source": {
+    "type": "licensed",
+    "license": "CC BY 4.0",
+    "author": "Jody Burress",
+    "url": "https://www.printables.com/model/577022"
+   },
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 58,
+   "note_ar": null
+  },
+  {
+   "id": "TL-362",
+   "slug": "ext-battleship",
+   "name_ar": "مجسم سفينة حربية (ماساتشوستس)",
+   "name_en": "Battleship model (Massachusetts)",
+   "category": "models_ships",
+   "description_ar": "مجسم سفينة حربية من الحرب العالمية الثانية بطول 21 سم بتفاصيل المدافع. التصميم: PhabulousPhantom — ترخيص CC BY 4.0 (Printables).",
+   "tags": [
+    "مجسمات: سفن بحرية",
+    "طوال السنة"
+   ],
+   "occasions": [
+    "everyday"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PLA Silk"
+   ],
+   "colors": [
+    {
+     "name_ar": "فضي سيلك",
+     "hex": "#B8BEC6",
+     "image": "images/TL-362-c0.webp"
+    },
+    {
+     "name_ar": "حجري",
+     "hex": "#CDBFA6",
+     "image": "images/TL-362-c1.webp"
+    },
+    {
+     "name_ar": "كحلي فاتح",
+     "hex": "#34557F",
+     "image": "images/TL-362-c2.webp"
+    },
+    {
+     "name_ar": "أسود",
+     "hex": "#2B2F36",
+     "image": "images/TL-362-c3.webp"
+    }
+   ],
+   "multicolor": false,
+   "dimensions_mm": [
+    215,
+    35,
+    48
+   ],
+   "weight_g": 28.4,
+   "print_time_min": 94,
+   "price_sar": 16,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-362-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "source": {
+    "type": "licensed",
+    "license": "CC BY 4.0",
+    "author": "PhabulousPhantom",
+    "url": "https://www.printables.com/model/189096"
+   },
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 59,
    "note_ar": null
   },
   {
@@ -2651,7 +4327,7 @@
    "gallery": [],
    "price_from": false,
    "featured": true,
-   "rank": 37,
+   "rank": 60,
    "note_ar": null
   },
   {
@@ -2713,7 +4389,7 @@
    "gallery": [],
    "price_from": false,
    "featured": false,
-   "rank": 38,
+   "rank": 61,
    "note_ar": null
   },
   {
@@ -2774,7 +4450,7 @@
    "gallery": [],
    "price_from": false,
    "featured": false,
-   "rank": 39,
+   "rank": 62,
    "note_ar": null
   },
   {
@@ -2835,7 +4511,7 @@
    "gallery": [],
    "price_from": false,
    "featured": true,
-   "rank": 40,
+   "rank": 63,
    "note_ar": null
   },
   {
@@ -2897,7 +4573,7 @@
    "gallery": [],
    "price_from": false,
    "featured": false,
-   "rank": 41,
+   "rank": 64,
    "note_ar": null
   },
   {
@@ -2959,7 +4635,7 @@
    "gallery": [],
    "price_from": false,
    "featured": false,
-   "rank": 42,
+   "rank": 65,
    "note_ar": null
   },
   {
@@ -3027,7 +4703,7 @@
    "gallery": [],
    "price_from": false,
    "featured": false,
-   "rank": 43,
+   "rank": 66,
    "note_ar": null
   },
   {
@@ -3088,7 +4764,7 @@
    "gallery": [],
    "price_from": false,
    "featured": false,
-   "rank": 44,
+   "rank": 67,
    "note_ar": null
   },
   {
@@ -3150,7 +4826,7 @@
    "gallery": [],
    "price_from": false,
    "featured": false,
-   "rank": 45,
+   "rank": 68,
    "note_ar": null
   },
   {
@@ -3216,7 +4892,7 @@
    "gallery": [],
    "price_from": false,
    "featured": true,
-   "rank": 46,
+   "rank": 69,
    "note_ar": null
   },
   {
@@ -3278,7 +4954,7 @@
    "gallery": [],
    "price_from": false,
    "featured": false,
-   "rank": 47,
+   "rank": 70,
    "note_ar": null
   },
   {
@@ -3340,7 +5016,7 @@
    "gallery": [],
    "price_from": false,
    "featured": false,
-   "rank": 48,
+   "rank": 71,
    "note_ar": null
   },
   {
@@ -3397,7 +5073,7 @@
    "gallery": [],
    "price_from": false,
    "featured": false,
-   "rank": 49,
+   "rank": 72,
    "note_ar": null
   },
   {
@@ -3454,7 +5130,7 @@
    "gallery": [],
    "price_from": false,
    "featured": false,
-   "rank": 50,
+   "rank": 73,
    "note_ar": null
   },
   {
@@ -3541,7 +5217,7 @@
    ],
    "price_from": true,
    "featured": true,
-   "rank": 51,
+   "rank": 74,
    "note_ar": "ستاند عام يتوافق مع يد PS5 وPS4 وXbox. ما عليه أسماء ألعاب ولا شعاراتها."
   },
   {
@@ -3608,7 +5284,7 @@
    "gallery": [],
    "price_from": true,
    "featured": false,
-   "rank": 52,
+   "rank": 75,
    "note_ar": "ستاند عام يتوافق مع يد PS5 وPS4 وXbox. ما عليه أسماء ألعاب ولا شعاراتها."
   },
   {
@@ -3675,7 +5351,7 @@
    "gallery": [],
    "price_from": true,
    "featured": true,
-   "rank": 53,
+   "rank": 76,
    "note_ar": null
   },
   {
@@ -3741,7 +5417,7 @@
    "gallery": [],
    "price_from": false,
    "featured": true,
-   "rank": 54,
+   "rank": 77,
    "note_ar": null
   },
   {
@@ -3803,7 +5479,7 @@
    "gallery": [],
    "price_from": false,
    "featured": false,
-   "rank": 55,
+   "rank": 78,
    "note_ar": null
   },
   {
@@ -3869,7 +5545,7 @@
    "gallery": [],
    "price_from": false,
    "featured": false,
-   "rank": 56,
+   "rank": 79,
    "note_ar": null
   },
   {
@@ -3926,7 +5602,7 @@
    "gallery": [],
    "price_from": false,
    "featured": false,
-   "rank": 57,
+   "rank": 80,
    "note_ar": null
   },
   {
@@ -3992,7 +5668,7 @@
    "gallery": [],
    "price_from": false,
    "featured": true,
-   "rank": 58,
+   "rank": 81,
    "note_ar": null
   },
   {
@@ -4053,7 +5729,7 @@
    "gallery": [],
    "price_from": false,
    "featured": true,
-   "rank": 59,
+   "rank": 82,
    "note_ar": null
   },
   {
@@ -4119,7 +5795,7 @@
    "gallery": [],
    "price_from": false,
    "featured": false,
-   "rank": 60,
+   "rank": 83,
    "note_ar": "يركب على المفاتيح الميكانيكية بنوع Cherry MX"
   },
   {
@@ -4185,7 +5861,7 @@
    "gallery": [],
    "price_from": false,
    "featured": true,
-   "rank": 61,
+   "rank": 84,
    "note_ar": null
   },
   {
@@ -4251,7 +5927,7 @@
    "gallery": [],
    "price_from": false,
    "featured": false,
-   "rank": 62,
+   "rank": 85,
    "note_ar": null
   },
   {
@@ -4313,7 +5989,7 @@
    "gallery": [],
    "price_from": false,
    "featured": false,
-   "rank": 63,
+   "rank": 86,
    "note_ar": null
   },
   {
@@ -4375,7 +6051,7 @@
    "gallery": [],
    "price_from": false,
    "featured": false,
-   "rank": 64,
+   "rank": 87,
    "note_ar": null
   },
   {
@@ -4432,7 +6108,7 @@
    "gallery": [],
    "price_from": false,
    "featured": false,
-   "rank": 65,
+   "rank": 88,
    "note_ar": null
   },
   {
@@ -4498,7 +6174,7 @@
    "gallery": [],
    "price_from": false,
    "featured": true,
-   "rank": 66,
+   "rank": 89,
    "note_ar": null
   },
   {
@@ -4564,7 +6240,7 @@
    "gallery": [],
    "price_from": false,
    "featured": false,
-   "rank": 67,
+   "rank": 90,
    "note_ar": null
   },
   {
@@ -4621,7 +6297,7 @@
    "gallery": [],
    "price_from": false,
    "featured": false,
-   "rank": 68,
+   "rank": 91,
    "note_ar": null
   },
   {
@@ -4682,7 +6358,7 @@
    "gallery": [],
    "price_from": false,
    "featured": false,
-   "rank": 69,
+   "rank": 92,
    "note_ar": null
   },
   {
@@ -4748,7 +6424,7 @@
    "gallery": [],
    "price_from": false,
    "featured": true,
-   "rank": 70,
+   "rank": 93,
    "note_ar": null
   },
   {
@@ -4809,7 +6485,7 @@
    "gallery": [],
    "price_from": false,
    "featured": false,
-   "rank": 71,
+   "rank": 94,
    "note_ar": null
   },
   {
@@ -4876,7 +6552,7 @@
    "gallery": [],
    "price_from": true,
    "featured": true,
-   "rank": 72,
+   "rank": 95,
    "note_ar": null
   },
   {
@@ -4943,7 +6619,7 @@
    "gallery": [],
    "price_from": true,
    "featured": true,
-   "rank": 73,
+   "rank": 96,
    "note_ar": "للمبات LED فقط (حتى 9 واط). يركب على دواية E27 العادية. من PETG أو PLA."
   },
   {
@@ -5005,7 +6681,7 @@
    "gallery": [],
    "price_from": false,
    "featured": true,
-   "rank": 74,
+   "rank": 97,
    "note_ar": "المقاسات: سويتش وOLED (242×102×13.9 مم) وسويتش 2 (272×116×13.9 مم)، وسماكة لين 20 مم مع الكفر"
   },
   {
@@ -5067,7 +6743,7 @@
    "gallery": [],
    "price_from": false,
    "featured": true,
-   "rank": 75,
+   "rank": 98,
    "note_ar": null
   },
   {
@@ -5139,7 +6815,7 @@
    "gallery": [],
    "price_from": false,
    "featured": true,
-   "rank": 76,
+   "rank": 99,
    "note_ar": "عرض 17 سم تقريبًا. تنطبع على ظهرها مع دعامات بسيطة تحت الكفرات. الأجزاء الملونة تنطبع لحالها وتتركب، عشان التفاصيل تطلع أنظف والسعر أقل."
   },
   {
@@ -5211,7 +6887,7 @@
    "gallery": [],
    "price_from": false,
    "featured": false,
-   "rank": 77,
+   "rank": 100,
    "note_ar": "الأجزاء الملونة تنطبع لحالها وتتركب، عشان التفاصيل تطلع أنظف والسعر أقل."
   },
   {
@@ -5282,7 +6958,7 @@
    "gallery": [],
    "price_from": false,
    "featured": false,
-   "rank": 78,
+   "rank": 101,
    "note_ar": "تجي مع خيط تعليق."
   },
   {
@@ -5343,7 +7019,7 @@
    "gallery": [],
    "price_from": false,
    "featured": false,
-   "rank": 79,
+   "rank": 102,
    "note_ar": null
   },
   {
@@ -5404,7 +7080,7 @@
    "gallery": [],
    "price_from": false,
    "featured": false,
-   "rank": 80,
+   "rank": 103,
    "note_ar": "يجي مع 3 قطع لباد. يناسب نفس فتحات حامل المكيف المغناطيسي."
   },
   {
