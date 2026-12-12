@@ -1,7 +1,7 @@
 {
  "version": 1,
  "currency": "SAR",
- "generated": "2026-12-12T12:11:41.385Z",
+ "generated": "2026-12-11",
  "categories": [
   {
    "id": "desk",
@@ -741,7 +741,7 @@
     33,
     40
    ],
-   "weight_g": 8,
+   "weight_g": 8.0,
    "print_time_min": 32,
    "price_sar": 10,
    "min_qty": 1,
@@ -1261,79 +1261,6 @@
    "price_from": false,
    "featured": true,
    "rank": 16,
-   "note_ar": null
-  },
-  {
-   "id": "TL-317",
-   "slug": "ext-statue-liberty",
-   "name_ar": "مجسم تمثال الحرية",
-   "name_en": "Statue of Liberty model",
-   "category": "landmarks_models",
-   "description_ar": "مجسم تمثال الحرية بتفاصيله. التصميم: The Kracken — ترخيص CC BY 4.0 (Printables).",
-   "tags": [
-    "معالم حول العالم: مجسمات",
-    "طوال السنة"
-   ],
-   "occasions": [
-    "everyday"
-   ],
-   "material": "PLA",
-   "materials_allowed": [
-    "PLA",
-    "PLA Silk"
-   ],
-   "colors": [
-    {
-     "name_ar": "أخضر",
-     "hex": "#1E7B4F",
-     "image": "images/TL-317-c0.webp"
-    },
-    {
-     "name_ar": "حجري",
-     "hex": "#CDBFA6",
-     "image": "images/TL-317-c1.webp"
-    },
-    {
-     "name_ar": "برونزي",
-     "hex": "#7A5C3E",
-     "image": "images/TL-317-c2.webp"
-    },
-    {
-     "name_ar": "ذهبي سيلك",
-     "hex": "#C9A54A",
-     "image": "images/TL-317-c3.webp"
-    },
-    {
-     "name_ar": "فضي سيلك",
-     "hex": "#B8BEC6",
-     "image": "images/TL-317-c4.webp"
-    }
-   ],
-   "multicolor": false,
-   "dimensions_mm": [
-    71,
-    71,
-    235
-   ],
-   "weight_g": 61.7,
-   "print_time_min": 182,
-   "price_sar": 27,
-   "min_qty": 1,
-   "unit_ar": "قطعة",
-   "personalization": null,
-   "image": "images/TL-317-c0.webp",
-   "image_is_placeholder": false,
-   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
-   "source": {
-    "type": "licensed",
-    "license": "CC BY 4.0",
-    "author": "The Kracken",
-    "url": "https://www.printables.com/model/31771"
-   },
-   "gallery": [],
-   "price_from": false,
-   "featured": true,
-   "rank": 17,
    "note_ar": null
   },
   {
@@ -2279,7 +2206,7 @@
     34,
     50
    ],
-   "weight_g": 49,
+   "weight_g": 49.0,
    "print_time_min": 148,
    "price_sar": 28,
    "min_qty": 1,
@@ -2782,7 +2709,7 @@
     120,
     130
    ],
-   "weight_g": 129,
+   "weight_g": 129.0,
    "print_time_min": 323,
    "price_sar": 52,
    "min_qty": 1,
@@ -3302,7 +3229,7 @@
     116,
     244
    ],
-   "weight_g": 110,
+   "weight_g": 110.0,
    "print_time_min": 287,
    "price_sar": 50,
    "min_qty": 1,
@@ -3620,7 +3547,7 @@
     16,
     4
    ],
-   "weight_g": 7,
+   "weight_g": 7.0,
    "print_time_min": 26,
    "price_sar": 12,
    "min_qty": 1,
@@ -3747,7 +3674,7 @@
     18,
     10
    ],
-   "weight_g": 3,
+   "weight_g": 3.0,
    "print_time_min": 14,
    "price_sar": 12,
    "min_qty": 1,
