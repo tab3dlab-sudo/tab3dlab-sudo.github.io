@@ -1,7 +1,7 @@
 {
  "version": 1,
  "currency": "SAR",
- "generated": "2026-12-12T11:31:41.320Z",
+ "generated": "2026-12-12T11:36:00.783Z",
  "categories": [
   {
    "id": "desk",
@@ -5087,6 +5087,42 @@
     53
    ],
    "print_time_min": 4,
+   "personalization": null,
+   "min_qty": 1,
+   "note_ar": null
+  },
+  {
+   "id": "U-002",
+   "rank": 999,
+   "name_ar": "لوحة شعار Game of Thrones",
+   "category": "cmxkc43y9",
+   "price_sar": 72,
+   "price_from": false,
+   "featured": false,
+   "description_ar": "شعار مسلسل Game of Thrones بتصميم بارز 3D وقاعدة تثبيت. قطعة مرتبة تقدر تحطها في زاوية الألعاب والمكتب أو تعلقها كديكور.",
+   "materials_allowed": [
+    "PLA Matte"
+   ],
+   "material": "PLA Matte",
+   "colors": [
+    {
+     "name_ar": "أسود",
+     "hex": "#2B2F36"
+    },
+    {
+     "name_ar": "فضي",
+     "hex": "#a4a49d"
+    }
+   ],
+   "image": "images/U-U-002-p0-mxkc9o93.jpg",
+   "image_is_placeholder": false,
+   "image_note_ar": null,
+   "dimensions_mm": [
+    93,
+    116,
+    150
+   ],
+   "print_time_min": 8,
    "personalization": null,
    "min_qty": 1,
    "note_ar": null
