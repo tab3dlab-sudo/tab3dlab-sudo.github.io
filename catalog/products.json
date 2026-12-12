@@ -1,7 +1,7 @@
 {
  "version": 1,
  "currency": "SAR",
- "generated": "2026-12-12T11:52:51.141Z",
+ "generated": "2026-12-12T12:05:03.089Z",
  "categories": [
   {
    "id": "desk",
@@ -5224,6 +5224,38 @@
     8
    ],
    "print_time_min": 1,
+   "personalization": null,
+   "min_qty": 1,
+   "note_ar": null
+  },
+  {
+   "id": "U-006",
+   "rank": 999,
+   "name_ar": "شعار لعبة GTA 6 مع قاعد ليد التحكم",
+   "category": "gaming",
+   "price_sar": 70,
+   "price_from": false,
+   "featured": false,
+   "description_ar": "مجسم شعار لعبة GTA 6 بتصميم عصري وبارز، يجي مدموج مع قاعدته عشان يثبت على مكتبك أو السيت أب بزاوية عرض رهيبة للكنترولر",
+   "materials_allowed": [
+    "PLA"
+   ],
+   "material": "PLA",
+   "colors": [
+    {
+     "name_ar": "متعدد الألوان (وردي، بنفسجي، برتقالي، أبيض، وأسود)",
+     "hex": "#df3470"
+    }
+   ],
+   "image": null,
+   "image_is_placeholder": false,
+   "image_note_ar": null,
+   "dimensions_mm": [
+    74,
+    139,
+    56
+   ],
+   "print_time_min": 7,
    "personalization": null,
    "min_qty": 1,
    "note_ar": null
