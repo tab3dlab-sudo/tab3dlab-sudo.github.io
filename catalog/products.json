@@ -1,7 +1,7 @@
 {
  "version": 1,
  "currency": "SAR",
- "generated": "2026-12-12T12:09:09.802Z",
+ "generated": "2026-12-12T12:11:41.385Z",
  "categories": [
   {
    "id": "desk",
@@ -5294,6 +5294,42 @@
     "max_chars": 20,
     "allow_images": false
    },
+   "min_qty": 1,
+   "note_ar": null
+  },
+  {
+   "id": "U-008",
+   "rank": 999,
+   "name_ar": "مجسم Mr. X من لعبة Resident Evil",
+   "category": "gaming",
+   "price_sar": 50,
+   "price_from": false,
+   "featured": false,
+   "description_ar": "مجسم الشخصية المعروفة Mr. X بقبعته ومعطفه من لعبة Resident Evil 2. قطعة مميزة لمحبي ألعاب الرعب الكلاسيكية.",
+   "materials_allowed": [
+    "PLA"
+   ],
+   "material": "PLA",
+   "colors": [
+    {
+     "name_ar": "أسود",
+     "hex": "#2B2F36"
+    },
+    {
+     "name_ar": "TQD",
+     "hex": "#7e7e6d"
+    }
+   ],
+   "image": "images/U-U-008-p0-mxkdjjx1.jpg",
+   "image_is_placeholder": false,
+   "image_note_ar": null,
+   "dimensions_mm": [
+    67,
+    48,
+    130
+   ],
+   "print_time_min": 5,
+   "personalization": null,
    "min_qty": 1,
    "note_ar": null
   }
