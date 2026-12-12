@@ -52,6 +52,12 @@
    "icon": "dish"
   },
   {
+   "id": "planters",
+   "name_ar": "أحواض زراعية",
+   "name_en": "Planters",
+   "icon": "plant"
+  },
+  {
    "id": "shops",
    "name_ar": "المحلات التجارية",
    "name_en": "Shops & retail",
@@ -68,6 +74,12 @@
    "name_ar": "معالم حول العالم: ميداليات",
    "name_en": "World landmarks: keychains",
    "icon": "key"
+  },
+  {
+   "id": "universities",
+   "name_ar": "الجامعات",
+   "name_en": "Universities",
+   "icon": "cap"
   },
   {
    "id": "models_cars",
@@ -2158,6 +2170,423 @@
    "note_ar": null
   },
   {
+   "id": "TL-331",
+   "slug": "ext-burj-mamlaka",
+   "name_ar": "مجسم برج المملكة",
+   "name_en": "Kingdom Tower model",
+   "category": "landmarks_models",
+   "description_ar": "مجسم برج المملكة في الرياض بارتفاع 15 سم تقريبًا، قطعة عرض للمكتب أو الرف. التصميم: Ibrahemalbanawi — ترخيص CC BY 4.0 (Printables).",
+   "tags": [
+    "معالم حول العالم: مجسمات",
+    "طوال السنة"
+   ],
+   "occasions": [
+    "everyday"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PLA Silk"
+   ],
+   "colors": [
+    {
+     "name_ar": "فضي سيلك",
+     "hex": "#B8BEC6",
+     "image": "images/TL-331-c0.webp"
+    },
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-331-c1.webp"
+    },
+    {
+     "name_ar": "ذهبي سيلك",
+     "hex": "#C9A54A",
+     "image": "images/TL-331-c2.webp"
+    },
+    {
+     "name_ar": "كحلي فاتح",
+     "hex": "#34557F",
+     "image": "images/TL-331-c3.webp"
+    }
+   ],
+   "multicolor": false,
+   "dimensions_mm": [
+    48,
+    12,
+    153
+   ],
+   "weight_g": 24.2,
+   "print_time_min": 82,
+   "price_sar": 15,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-331-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "source": {
+    "type": "licensed",
+    "license": "CC BY 4.0",
+    "author": "Ibrahemalbanawi",
+    "url": "https://www.printables.com/model/455073"
+   },
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 31,
+   "note_ar": null
+  },
+  {
+   "id": "TL-332",
+   "slug": "ext-midcentury-planter",
+   "name_ar": "حوض زرع مضلّع كلاسيكي",
+   "name_en": "Mid-century ribbed planter",
+   "category": "planters",
+   "description_ar": "حوض زرع مضلّع بقطر 15 سم، أنيق للنباتات الداخلية، يطبع بجدار واحد خفيف. التصميم: Catdad Workshop — ترخيص CC BY-SA 4.0 (Printables).",
+   "tags": [
+    "أحواض زراعية",
+    "طوال السنة"
+   ],
+   "occasions": [
+    "everyday"
+   ],
+   "material": "PETG",
+   "materials_allowed": [
+    "PETG",
+    "PLA"
+   ],
+   "colors": [
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-332-c0.webp"
+    },
+    {
+     "name_ar": "طيني",
+     "hex": "#C98A55",
+     "image": "images/TL-332-c1.webp"
+    },
+    {
+     "name_ar": "بيج",
+     "hex": "#E8DCC4",
+     "image": "images/TL-332-c2.webp"
+    },
+    {
+     "name_ar": "أخضر",
+     "hex": "#1E7B4F",
+     "image": "images/TL-332-c3.webp"
+    },
+    {
+     "name_ar": "أسود",
+     "hex": "#2B2F36",
+     "image": "images/TL-332-c4.webp"
+    }
+   ],
+   "multicolor": false,
+   "dimensions_mm": [
+    150,
+    150,
+    140
+   ],
+   "weight_g": 113.5,
+   "print_time_min": 294,
+   "price_sar": 44,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-332-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "source": {
+    "type": "licensed",
+    "license": "CC BY-SA 4.0",
+    "author": "Catdad Workshop",
+    "url": "https://www.printables.com/model/148052"
+   },
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 32,
+   "note_ar": null
+  },
+  {
+   "id": "TL-333",
+   "slug": "ext-coffee-tamper",
+   "name_ar": "تامبر قهوة 50 مم",
+   "name_en": "Coffee tamper 50 mm",
+   "category": "cafes",
+   "description_ar": "تامبر لكبس قهوة الإسبريسو بقطر 50 مم، يناسب سلال 51 مم. يطبع من PETG. التصميم: Schnellermann — ترخيص CC BY-SA 4.0 (Printables).",
+   "tags": [
+    "المقاهي",
+    "طوال السنة"
+   ],
+   "occasions": [
+    "everyday"
+   ],
+   "material": "PETG",
+   "materials_allowed": [
+    "PETG"
+   ],
+   "colors": [
+    {
+     "name_ar": "أسود",
+     "hex": "#2B2F36",
+     "image": "images/TL-333-c0.webp"
+    },
+    {
+     "name_ar": "فضي سيلك",
+     "hex": "#B8BEC6",
+     "image": "images/TL-333-c1.webp"
+    },
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-333-c2.webp"
+    },
+    {
+     "name_ar": "بني خشبي",
+     "hex": "#7A4E2D",
+     "image": "images/TL-333-c3.webp"
+    }
+   ],
+   "multicolor": false,
+   "dimensions_mm": [
+    50,
+    50,
+    84
+   ],
+   "weight_g": 23.3,
+   "print_time_min": 79,
+   "price_sar": 14,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-333-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "source": {
+    "type": "licensed",
+    "license": "CC BY-SA 4.0",
+    "author": "Schnellermann",
+    "url": "https://www.printables.com/model/127770"
+   },
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 33,
+   "note_ar": null
+  },
+  {
+   "id": "TL-334",
+   "slug": "ext-cruise-ship",
+   "name_ar": "مجسم سفينة سياحية",
+   "name_en": "Cruise ship model",
+   "category": "models_ships",
+   "description_ar": "مجسم سفينة رحلات بحرية بطول 24 سم تقريبًا، بتفاصيل الطوابق والمداخن. التصميم: Mikyner — ترخيص CC BY-SA 4.0 (Printables).",
+   "tags": [
+    "مجسمات: سفن بحرية",
+    "طوال السنة"
+   ],
+   "occasions": [
+    "everyday"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PLA Silk"
+   ],
+   "colors": [
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-334-c0.webp"
+    },
+    {
+     "name_ar": "فضي سيلك",
+     "hex": "#B8BEC6",
+     "image": "images/TL-334-c1.webp"
+    },
+    {
+     "name_ar": "كحلي فاتح",
+     "hex": "#34557F",
+     "image": "images/TL-334-c2.webp"
+    },
+    {
+     "name_ar": "سماوي",
+     "hex": "#7FA7D6",
+     "image": "images/TL-334-c3.webp"
+    }
+   ],
+   "multicolor": false,
+   "dimensions_mm": [
+    298,
+    40,
+    70
+   ],
+   "weight_g": 118.6,
+   "print_time_min": 303,
+   "price_sar": 45,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-334-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "source": {
+    "type": "licensed",
+    "license": "CC BY-SA 4.0",
+    "author": "Mikyner",
+    "url": "https://www.printables.com/model/1055076"
+   },
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 34,
+   "note_ar": null
+  },
+  {
+   "id": "TL-335",
+   "slug": "ext-napkin-holder",
+   "name_ar": "حامل مناديل للطاولة",
+   "name_en": "Decorative napkin holder",
+   "category": "restaurants",
+   "description_ar": "حامل مناديل بتصميم متموّج لطاولات المطاعم والمقاهي والبيت. التصميم: Ilgaz AYCAN — ترخيص CC BY-SA 4.0 (Printables).",
+   "tags": [
+    "المطاعم",
+    "طوال السنة"
+   ],
+   "occasions": [
+    "everyday"
+   ],
+   "material": "PETG",
+   "materials_allowed": [
+    "PETG",
+    "PLA"
+   ],
+   "colors": [
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-335-c0.webp"
+    },
+    {
+     "name_ar": "أسود",
+     "hex": "#2B2F36",
+     "image": "images/TL-335-c1.webp"
+    },
+    {
+     "name_ar": "بيج",
+     "hex": "#E8DCC4",
+     "image": "images/TL-335-c2.webp"
+    },
+    {
+     "name_ar": "طيني",
+     "hex": "#C98A55",
+     "image": "images/TL-335-c3.webp"
+    }
+   ],
+   "multicolor": false,
+   "dimensions_mm": [
+    201,
+    32,
+    82
+   ],
+   "weight_g": 66.6,
+   "print_time_min": 193,
+   "price_sar": 29,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-335-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "source": {
+    "type": "licensed",
+    "license": "CC BY-SA 4.0",
+    "author": "Ilgaz AYCAN",
+    "url": "https://www.printables.com/model/1798866"
+   },
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 35,
+   "note_ar": null
+  },
+  {
+   "id": "TL-336",
+   "slug": "ext-succulent-pot",
+   "name_ar": "حوض صبار صغير مع قاعدة",
+   "name_en": "Succulent pot with stand",
+   "category": "planters",
+   "description_ar": "حوض صغير بطابع ياباني للصبار والنباتات الصغيرة، مع قاعدة بأرجل (قطعتين). التصميم: Layers Studio — ترخيص GPL 2.0 (Printables).",
+   "tags": [
+    "أحواض زراعية",
+    "طوال السنة"
+   ],
+   "occasions": [
+    "everyday"
+   ],
+   "material": "PETG",
+   "materials_allowed": [
+    "PETG",
+    "PLA"
+   ],
+   "colors": [
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-336-c0.webp"
+    },
+    {
+     "name_ar": "طيني",
+     "hex": "#C98A55",
+     "image": "images/TL-336-c1.webp"
+    },
+    {
+     "name_ar": "أخضر",
+     "hex": "#1E7B4F",
+     "image": "images/TL-336-c2.webp"
+    },
+    {
+     "name_ar": "أسود",
+     "hex": "#2B2F36",
+     "image": "images/TL-336-c3.webp"
+    },
+    {
+     "name_ar": "بيج",
+     "hex": "#E8DCC4",
+     "image": "images/TL-336-c4.webp"
+    }
+   ],
+   "multicolor": false,
+   "dimensions_mm": [
+    151,
+    78,
+    55
+   ],
+   "weight_g": 41.8,
+   "print_time_min": 131,
+   "price_sar": 20,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-336-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "source": {
+    "type": "licensed",
+    "license": "GPL 2.0",
+    "author": "Layers Studio",
+    "url": "https://www.printables.com/model/98588"
+   },
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 36,
+   "note_ar": null
+  },
+  {
    "id": "TL-056",
    "slug": "desk-name-plate",
    "name_ar": "لوحة اسم للمكتب",
@@ -2222,7 +2651,7 @@
    "gallery": [],
    "price_from": false,
    "featured": true,
-   "rank": 31,
+   "rank": 37,
    "note_ar": null
   },
   {
@@ -2284,7 +2713,7 @@
    "gallery": [],
    "price_from": false,
    "featured": false,
-   "rank": 32,
+   "rank": 38,
    "note_ar": null
   },
   {
@@ -2345,7 +2774,7 @@
    "gallery": [],
    "price_from": false,
    "featured": false,
-   "rank": 33,
+   "rank": 39,
    "note_ar": null
   },
   {
@@ -2406,7 +2835,7 @@
    "gallery": [],
    "price_from": false,
    "featured": true,
-   "rank": 34,
+   "rank": 40,
    "note_ar": null
   },
   {
@@ -2468,7 +2897,7 @@
    "gallery": [],
    "price_from": false,
    "featured": false,
-   "rank": 35,
+   "rank": 41,
    "note_ar": null
   },
   {
@@ -2530,7 +2959,7 @@
    "gallery": [],
    "price_from": false,
    "featured": false,
-   "rank": 36,
+   "rank": 42,
    "note_ar": null
   },
   {
@@ -2598,7 +3027,7 @@
    "gallery": [],
    "price_from": false,
    "featured": false,
-   "rank": 37,
+   "rank": 43,
    "note_ar": null
   },
   {
@@ -2659,7 +3088,7 @@
    "gallery": [],
    "price_from": false,
    "featured": false,
-   "rank": 38,
+   "rank": 44,
    "note_ar": null
   },
   {
@@ -2721,7 +3150,7 @@
    "gallery": [],
    "price_from": false,
    "featured": false,
-   "rank": 39,
+   "rank": 45,
    "note_ar": null
   },
   {
@@ -2787,7 +3216,7 @@
    "gallery": [],
    "price_from": false,
    "featured": true,
-   "rank": 40,
+   "rank": 46,
    "note_ar": null
   },
   {
@@ -2849,7 +3278,7 @@
    "gallery": [],
    "price_from": false,
    "featured": false,
-   "rank": 41,
+   "rank": 47,
    "note_ar": null
   },
   {
@@ -2911,7 +3340,7 @@
    "gallery": [],
    "price_from": false,
    "featured": false,
-   "rank": 42,
+   "rank": 48,
    "note_ar": null
   },
   {
@@ -2968,7 +3397,7 @@
    "gallery": [],
    "price_from": false,
    "featured": false,
-   "rank": 43,
+   "rank": 49,
    "note_ar": null
   },
   {
@@ -3025,7 +3454,7 @@
    "gallery": [],
    "price_from": false,
    "featured": false,
-   "rank": 44,
+   "rank": 50,
    "note_ar": null
   },
   {
@@ -3112,7 +3541,7 @@
    ],
    "price_from": true,
    "featured": true,
-   "rank": 45,
+   "rank": 51,
    "note_ar": "ستاند عام يتوافق مع يد PS5 وPS4 وXbox. ما عليه أسماء ألعاب ولا شعاراتها."
   },
   {
@@ -3179,7 +3608,7 @@
    "gallery": [],
    "price_from": true,
    "featured": false,
-   "rank": 46,
+   "rank": 52,
    "note_ar": "ستاند عام يتوافق مع يد PS5 وPS4 وXbox. ما عليه أسماء ألعاب ولا شعاراتها."
   },
   {
@@ -3246,7 +3675,7 @@
    "gallery": [],
    "price_from": true,
    "featured": true,
-   "rank": 47,
+   "rank": 53,
    "note_ar": null
   },
   {
@@ -3312,7 +3741,7 @@
    "gallery": [],
    "price_from": false,
    "featured": true,
-   "rank": 48,
+   "rank": 54,
    "note_ar": null
   },
   {
@@ -3374,7 +3803,7 @@
    "gallery": [],
    "price_from": false,
    "featured": false,
-   "rank": 49,
+   "rank": 55,
    "note_ar": null
   },
   {
@@ -3440,7 +3869,7 @@
    "gallery": [],
    "price_from": false,
    "featured": false,
-   "rank": 50,
+   "rank": 56,
    "note_ar": null
   },
   {
@@ -3497,7 +3926,7 @@
    "gallery": [],
    "price_from": false,
    "featured": false,
-   "rank": 51,
+   "rank": 57,
    "note_ar": null
   },
   {
@@ -3563,7 +3992,7 @@
    "gallery": [],
    "price_from": false,
    "featured": true,
-   "rank": 52,
+   "rank": 58,
    "note_ar": null
   },
   {
@@ -3624,7 +4053,7 @@
    "gallery": [],
    "price_from": false,
    "featured": true,
-   "rank": 53,
+   "rank": 59,
    "note_ar": null
   },
   {
@@ -3690,7 +4119,7 @@
    "gallery": [],
    "price_from": false,
    "featured": false,
-   "rank": 54,
+   "rank": 60,
    "note_ar": "يركب على المفاتيح الميكانيكية بنوع Cherry MX"
   },
   {
@@ -3756,7 +4185,7 @@
    "gallery": [],
    "price_from": false,
    "featured": true,
-   "rank": 55,
+   "rank": 61,
    "note_ar": null
   },
   {
@@ -3822,7 +4251,7 @@
    "gallery": [],
    "price_from": false,
    "featured": false,
-   "rank": 56,
+   "rank": 62,
    "note_ar": null
   },
   {
@@ -3884,7 +4313,7 @@
    "gallery": [],
    "price_from": false,
    "featured": false,
-   "rank": 57,
+   "rank": 63,
    "note_ar": null
   },
   {
@@ -3946,7 +4375,7 @@
    "gallery": [],
    "price_from": false,
    "featured": false,
-   "rank": 58,
+   "rank": 64,
    "note_ar": null
   },
   {
@@ -4003,7 +4432,7 @@
    "gallery": [],
    "price_from": false,
    "featured": false,
-   "rank": 59,
+   "rank": 65,
    "note_ar": null
   },
   {
@@ -4069,7 +4498,7 @@
    "gallery": [],
    "price_from": false,
    "featured": true,
-   "rank": 60,
+   "rank": 66,
    "note_ar": null
   },
   {
@@ -4135,7 +4564,7 @@
    "gallery": [],
    "price_from": false,
    "featured": false,
-   "rank": 61,
+   "rank": 67,
    "note_ar": null
   },
   {
@@ -4192,7 +4621,7 @@
    "gallery": [],
    "price_from": false,
    "featured": false,
-   "rank": 62,
+   "rank": 68,
    "note_ar": null
   },
   {
@@ -4253,7 +4682,7 @@
    "gallery": [],
    "price_from": false,
    "featured": false,
-   "rank": 63,
+   "rank": 69,
    "note_ar": null
   },
   {
@@ -4319,7 +4748,7 @@
    "gallery": [],
    "price_from": false,
    "featured": true,
-   "rank": 64,
+   "rank": 70,
    "note_ar": null
   },
   {
@@ -4380,7 +4809,7 @@
    "gallery": [],
    "price_from": false,
    "featured": false,
-   "rank": 65,
+   "rank": 71,
    "note_ar": null
   },
   {
@@ -4447,7 +4876,7 @@
    "gallery": [],
    "price_from": true,
    "featured": true,
-   "rank": 66,
+   "rank": 72,
    "note_ar": null
   },
   {
@@ -4514,7 +4943,7 @@
    "gallery": [],
    "price_from": true,
    "featured": true,
-   "rank": 67,
+   "rank": 73,
    "note_ar": "للمبات LED فقط (حتى 9 واط). يركب على دواية E27 العادية. من PETG أو PLA."
   },
   {
@@ -4576,7 +5005,7 @@
    "gallery": [],
    "price_from": false,
    "featured": true,
-   "rank": 68,
+   "rank": 74,
    "note_ar": "المقاسات: سويتش وOLED (242×102×13.9 مم) وسويتش 2 (272×116×13.9 مم)، وسماكة لين 20 مم مع الكفر"
   },
   {
@@ -4638,7 +5067,7 @@
    "gallery": [],
    "price_from": false,
    "featured": true,
-   "rank": 69,
+   "rank": 75,
    "note_ar": null
   },
   {
@@ -4710,7 +5139,7 @@
    "gallery": [],
    "price_from": false,
    "featured": true,
-   "rank": 70,
+   "rank": 76,
    "note_ar": "عرض 17 سم تقريبًا. تنطبع على ظهرها مع دعامات بسيطة تحت الكفرات. الأجزاء الملونة تنطبع لحالها وتتركب، عشان التفاصيل تطلع أنظف والسعر أقل."
   },
   {
@@ -4782,7 +5211,7 @@
    "gallery": [],
    "price_from": false,
    "featured": false,
-   "rank": 71,
+   "rank": 77,
    "note_ar": "الأجزاء الملونة تنطبع لحالها وتتركب، عشان التفاصيل تطلع أنظف والسعر أقل."
   },
   {
@@ -4853,7 +5282,7 @@
    "gallery": [],
    "price_from": false,
    "featured": false,
-   "rank": 72,
+   "rank": 78,
    "note_ar": "تجي مع خيط تعليق."
   },
   {
@@ -4914,7 +5343,7 @@
    "gallery": [],
    "price_from": false,
    "featured": false,
-   "rank": 73,
+   "rank": 79,
    "note_ar": null
   },
   {
@@ -4975,7 +5404,7 @@
    "gallery": [],
    "price_from": false,
    "featured": false,
-   "rank": 74,
+   "rank": 80,
    "note_ar": "يجي مع 3 قطع لباد. يناسب نفس فتحات حامل المكيف المغناطيسي."
   },
   {
