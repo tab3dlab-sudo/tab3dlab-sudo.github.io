@@ -589,6 +589,8 @@ const ART={
  toys:c=>`<svg viewBox="0 0 120 120">${[0,1,2,3,4,5,6].map(i=>`<rect x="${18+i*12}" y="${54-Math.sin(i/1.2)*10}" width="11" height="22" rx="4" fill="${c}"/>`).join("")}<path d="M96 40 L112 46 L98 54 Z" fill="${c}"/><circle cx="100" cy="46" r="2" fill="#fff"/><path d="M14 66 L4 62 L10 72 Z" fill="${c}"/></svg>`
 };
 const art=(p,ci=0)=>{const c=p.colors?.[ci]?.hex||"#34557F";const f=ART[p.category]||ART.desk;const cc=/^#F[0-9A-F]{5}$/i.test(c)?"#C9CED6":c;return f(cc)};
+function fmtTime(t){t=Math.round(+t||0);if(t<60)return t+" دقيقة";let h=Math.floor(t/60),m=Math.round((t%60)/5)*5;if(m===60){h++;m=0}
+const hs=h===1?"ساعة":h===2?"ساعتين":(h<=10?h+" ساعات":h+" ساعة");return m?hs+" و"+m+" دقيقة":hs}
 const pic=(src,alt="",st="")=>{const m=/^(.*)#(\d+)\/(\d+)$/.exec(src||"");if(!m)return `<img src="catalog/${esc(src)}" alt="${esc(alt)}" loading="lazy"${st?` style="${st}"`:""}>`;const i=+m[2],n=+m[3];return `<span class="spr" role="img" aria-label="${esc(alt)}" style="background-image:url('catalog/${esc(m[1])}');background-size:${n*100}% 100%;background-position:${n>1?i/(n-1)*100:0}% 0;${st}"></span>`};
 const pimg=(p,ci)=>p.image&&!p.image_is_placeholder?pic(p.image,p.name_ar):art(p,ci);
 
@@ -643,9 +645,8 @@ function openProduct(id){
  $("#dpT").textContent=p.name_ar;
  const mats=p.materials_allowed||[p.material];
  const mq=Math.max(1,Number(p.min_qty)||1);
- const hrs=p.print_time_min?Math.max(1,Math.round(p.print_time_min/60)):null;
  $("#dpB").innerHTML=`<div class="pview"><div class="ph" id="dpArt">${pimg(p)}</div><div><p>${esc(p.description_ar)}</p>${p.source?.type==="licensed"&&/^https:\/\//.test(p.source.url||"")?`<p class="meta" style="margin-top:6px;font-size:13px">التصميم: <a href="${esc(p.source.url)}" target="_blank" rel="noopener">${esc(p.source.author)}</a> (${esc(p.source.license)})، مطبوع ومجهز من طبع 3D لاب</p>`:""}
-  <p class="note" style="margin-top:8px">${p.dimensions_mm?`المقاس تقريباً ${p.dimensions_mm.map(n=>+(n/10).toFixed(1)).join(" × ")} سم`:""}${p.print_time_min?` · طباعة حوالي ${p.print_time_min<60?Math.round(p.print_time_min)+" دقيقة":hrs+" ساعة"}`:""}</p>
+  <p class="note" style="margin-top:8px">${p.dimensions_mm?`المقاس تقريباً ${p.dimensions_mm.map(n=>+(n/10).toFixed(1)).join(" × ")} سم`:""}${p.print_time_min?` · طباعة حوالي ${fmtTime(p.print_time_min)}`:""}</p>
   <p class="price" style="margin-top:10px">${priceHtml(p)}${mq>1?`<small> · أقل كمية ${mq} ${esc(p.unit_ar||"قطعة")}</small>`:""}</p><p class="note" style="margin-top:6px">${isFrom(p)?"موعد التوصيل نحدده معك بعد اعتماد التصميم":"يوصلك تقريباً بين "+ETA()}</p>${isFrom(p)?'<p class="note" style="margin-top:4px">السعر النهائي نرسله لك بعد ما نشوف طلبك.</p>':""}${p.note_ar?`<p class="warn" style="margin:10px 0 0">${esc(p.note_ar)}</p>`:""}</div></div>
   ${p.gallery?.length?`<p class="lbl" style="margin-top:14px">أمثلة على التصاميم</p><div class="thumbs">${[p.image,...p.gallery].map((g,i)=>`<button type="button" data-g="${esc(g)}" aria-label="مثال ${i+1}">${pic(g)}</button>`).join("")}</div>`:""}
   <form id="addF" style="margin-top:16px">

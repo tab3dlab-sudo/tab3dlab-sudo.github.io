@@ -95,7 +95,7 @@ input:focus,select:focus,textarea:focus{outline:2px solid var(--sky);border-colo
  <button class="btn sec" id="addColor" type="button">+ لون</button>
  <div class="grid2">
   <div><label for="fDim">المقاس (سم) <span class="hint">طول × عرض × ارتفاع</span></label><input type="text" id="fDim" placeholder="10 × 6 × 3" dir="ltr"></div>
-  <div><label for="fTime">مدة الطباعة (دقيقة)</label><input type="number" id="fTime" min="0" inputmode="numeric"></div>
+  <div><label for="fTime">مدة الطباعة (بالساعات، مثل 4.5)</label><input type="number" id="fTime" min="0" step="0.25" inputmode="decimal"></div>
  </div>
  <div class="grid2">
   <div><label for="fPers">التخصيص</label><select id="fPers"><option value="">بدون</option><option value="text">الزبون يكتب اسم أو نص</option><option value="image">الزبون يرفع شعار أو صورة</option><option value="brief">الزبون يوصف فكرته (طلب مخصص)</option></select></div>
@@ -170,7 +170,7 @@ function openEdit(p){
  pics=p?[p.image,...(p.gallery||[])].filter(x=>x&&!cimgs.includes(x)).map(src=>({src})):[];
  colors=p?(p.colors||[]).map(c=>({name_ar:c.name_ar,hex:c.hex||"#34557F",src:c.image||null})):[{name_ar:"أسود",hex:"#2B2F36"},{name_ar:"أبيض",hex:"#F5F5F2"}];
  const d=p?.dimensions_mm;$("#fDim").value=Array.isArray(d)?d.map(x=>+(x/10).toFixed(1)).join(" × "):"";
- $("#fTime").value=p?.print_time_min||"";
+ $("#fTime").value=p?.print_time_min?+(p.print_time_min/60).toFixed(2):"";
  $("#fPers").value=p?.personalization?.type||"";$("#fPersL").value=p?.personalization?.label_ar||"";
  $("#fMin").value=p?.min_qty||1;$("#fNote").value=p?.note_ar||"";
  $("#del").classList.toggle("hide",!p);
@@ -213,7 +213,7 @@ async function save(){
    name_ar:name,category:cat,price_sar:price,price_from:$("#fFrom").checked||pt==="brief",featured:$("#fFeat").checked,
    description_ar:$("#fDesc").value.trim(),materials_allowed:mats,material:mats[0],colors:cs,
    image:ps[0]||cs.find(c=>c.image)?.image||null,gallery:ps.slice(1),image_is_placeholder:false,image_note_ar:null,
-   dimensions_mm:dim.length===3?dim:(cur?.dimensions_mm||null),print_time_min:+$("#fTime").value||cur?.print_time_min||null,
+   dimensions_mm:dim.length===3?dim:(cur?.dimensions_mm||null),print_time_min:$("#fTime").value?Math.round(+$("#fTime").value*60):(cur?.print_time_min||null),
    personalization:pt?{type:pt,label_ar:$("#fPersL").value.trim()||(pt==="text"?"الاسم":pt==="image"?"الشعار":"وش فكرتك؟"),max_chars:pt==="text"?20:null,allow_images:pt!=="text"}:null,
    min_qty:Math.max(1,+$("#fMin").value||1),note_ar:$("#fNote").value.trim()||null});
   if(!p.gallery.length)delete p.gallery;
