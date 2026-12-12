@@ -1,7 +1,7 @@
 {
  "version": 1,
  "currency": "SAR",
- "generated": "2026-12-12T11:36:00.783Z",
+ "generated": "2026-12-12T11:42:02.294Z",
  "categories": [
   {
    "id": "desk",
@@ -5123,6 +5123,38 @@
     150
    ],
    "print_time_min": 8,
+   "personalization": null,
+   "min_qty": 1,
+   "note_ar": null
+  },
+  {
+   "id": "U-003",
+   "rank": 999,
+   "name_ar": "مجسم العرش الحديدي (Iron Throne)",
+   "category": "cmxkc43y9",
+   "price_sar": 90,
+   "price_from": false,
+   "featured": false,
+   "description_ar": "مجسم للعرش الحديدي من Game of Thrones بتفاصيل السيوف المتشابكة. حجمه حلو كديكور للمكتب، وتقدر بعد تستخدمه كستاند للجوال.",
+   "materials_allowed": [
+    "PLA"
+   ],
+   "material": "PLA",
+   "colors": [
+    {
+     "name_ar": "فضي معدني",
+     "hex": "#828487"
+    }
+   ],
+   "image": null,
+   "image_is_placeholder": false,
+   "image_note_ar": null,
+   "dimensions_mm": [
+    98,
+    99,
+    140
+   ],
+   "print_time_min": 9,
    "personalization": null,
    "min_qty": 1,
    "note_ar": null
