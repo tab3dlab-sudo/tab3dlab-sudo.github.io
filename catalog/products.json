@@ -1,7 +1,7 @@
 {
  "version": 1,
  "currency": "SAR",
- "generated": "2026-12-11",
+ "generated": "2026-12-12T11:31:41.320Z",
  "categories": [
   {
    "id": "desk",
@@ -98,6 +98,10 @@
    "name_ar": "فانتازيا وأفلام",
    "name_en": "Fantasy & cinema",
    "icon": "dragon"
+  },
+  {
+   "id": "cmxkc43y9",
+   "name_ar": "Game of Thrones"
   }
  ],
  "products": [
@@ -737,7 +741,7 @@
     33,
     40
    ],
-   "weight_g": 8.0,
+   "weight_g": 8,
    "print_time_min": 32,
    "price_sar": 10,
    "min_qty": 1,
@@ -2275,7 +2279,7 @@
     34,
     50
    ],
-   "weight_g": 49.0,
+   "weight_g": 49,
    "print_time_min": 148,
    "price_sar": 28,
    "min_qty": 1,
@@ -2778,7 +2782,7 @@
     120,
     130
    ],
-   "weight_g": 129.0,
+   "weight_g": 129,
    "print_time_min": 323,
    "price_sar": 52,
    "min_qty": 1,
@@ -3298,7 +3302,7 @@
     116,
     244
    ],
-   "weight_g": 110.0,
+   "weight_g": 110,
    "print_time_min": 287,
    "price_sar": 50,
    "min_qty": 1,
@@ -3616,7 +3620,7 @@
     16,
     4
    ],
-   "weight_g": 7.0,
+   "weight_g": 7,
    "print_time_min": 26,
    "price_sar": 12,
    "min_qty": 1,
@@ -3743,7 +3747,7 @@
     18,
     10
    ],
-   "weight_g": 3.0,
+   "weight_g": 3,
    "print_time_min": 14,
    "price_sar": 12,
    "min_qty": 1,
@@ -5046,6 +5050,46 @@
    "featured": false,
    "rank": 74,
    "note_ar": "يجي مع 3 قطع لباد. يناسب نفس فتحات حامل المكيف المغناطيسي."
+  },
+  {
+   "id": "U-001",
+   "rank": 999,
+   "name_ar": "مجسم التنين Drogon",
+   "category": "cmxkc43y9",
+   "price_sar": 31,
+   "price_from": false,
+   "featured": false,
+   "description_ar": "مجسم رهيب للتنين دروغون من مسلسل Game of Thrones بتفاصيل حراشف وأجنحة دقيقة. يجي بقاعدة مسطحة عشان يثبت معك بسهولة على المكتب أو الرف.",
+   "materials_allowed": [
+    "PLA Matte"
+   ],
+   "material": "PLA Matte",
+   "colors": [
+    {
+     "name_ar": "أسود مطفي",
+     "hex": "#2b2b2c"
+    },
+    {
+     "name_ar": "أحمر داكن",
+     "hex": "#8e0108"
+    },
+    {
+     "name_ar": "أحمر لامع",
+     "hex": "#f9061f"
+    }
+   ],
+   "image": "images/U-U-001-p0-mxkc43ya.jpg",
+   "image_is_placeholder": false,
+   "image_note_ar": null,
+   "dimensions_mm": [
+    135,
+    140,
+    53
+   ],
+   "print_time_min": 4,
+   "personalization": null,
+   "min_qty": 1,
+   "note_ar": null
   }
  ]
 }
