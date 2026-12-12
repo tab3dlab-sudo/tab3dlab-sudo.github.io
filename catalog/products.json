@@ -1,0 +1,2926 @@
+{
+ "version": 1,
+ "currency": "SAR",
+ "generated": "2026-12-11",
+ "categories": [
+  {
+   "id": "desk",
+   "name_ar": "المكتب والعمل",
+   "name_en": "Desk & office",
+   "icon": "desk"
+  },
+  {
+   "id": "tech",
+   "name_ar": "الجوال والتقنية",
+   "name_en": "Phone & tech",
+   "icon": "phone"
+  },
+  {
+   "id": "car",
+   "name_ar": "السيارة",
+   "name_en": "Car",
+   "icon": "car"
+  },
+  {
+   "id": "kids",
+   "name_ar": "الأطفال والتعليم",
+   "name_en": "Kids & learning",
+   "icon": "kid"
+  },
+  {
+   "id": "fidget",
+   "name_ar": "ألعاب التوتر والألغاز",
+   "name_en": "Fidget & puzzle toys",
+   "icon": "spinner"
+  },
+  {
+   "id": "gaming",
+   "name_ar": "القيمرز والشباب",
+   "name_en": "Gaming & youth",
+   "icon": "gamepad"
+  },
+  {
+   "id": "cafes",
+   "name_ar": "المقاهي",
+   "name_en": "Cafes",
+   "icon": "cup"
+  },
+  {
+   "id": "restaurants",
+   "name_ar": "المطاعم",
+   "name_en": "Restaurants",
+   "icon": "dish"
+  },
+  {
+   "id": "shops",
+   "name_ar": "المحلات التجارية",
+   "name_en": "Shops & retail",
+   "icon": "store"
+  },
+  {
+   "id": "landmarks_models",
+   "name_ar": "معالم حول العالم: مجسمات",
+   "name_en": "World landmarks: models",
+   "icon": "landmark"
+  },
+  {
+   "id": "landmarks_keychains",
+   "name_ar": "معالم حول العالم: ميداليات",
+   "name_en": "World landmarks: keychains",
+   "icon": "key"
+  },
+  {
+   "id": "models_cars",
+   "name_ar": "مجسمات: سيارات",
+   "name_en": "Models: cars",
+   "icon": "car"
+  },
+  {
+   "id": "models_space",
+   "name_ar": "مجسمات: كواكب وفضاء",
+   "name_en": "Models: space",
+   "icon": "planet"
+  },
+  {
+   "id": "models_planes",
+   "name_ar": "مجسمات: طائرات",
+   "name_en": "Models: airplanes",
+   "icon": "plane"
+  },
+  {
+   "id": "models_ships",
+   "name_ar": "مجسمات: سفن بحرية",
+   "name_en": "Models: ships",
+   "icon": "ship"
+  },
+  {
+   "id": "fantasy",
+   "name_ar": "فانتازيا وأفلام",
+   "name_en": "Fantasy & cinema",
+   "icon": "dragon"
+  }
+ ],
+ "products": [
+  {
+   "id": "TL-056",
+   "slug": "desk-name-plate",
+   "name_ar": "لوحة اسم للمكتب",
+   "name_en": "Desk name plate",
+   "category": "desk",
+   "description_ar": "لوحة مكتب بالاسم والمسمى الوظيفي، بلونين.",
+   "tags": [
+    "المكتب والعمل",
+    "طوال السنة",
+    "تخرج"
+   ],
+   "occasions": [
+    "everyday",
+    "graduation"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PETG"
+   ],
+   "colors": [
+    {
+     "name_ar": "كحلي غامق",
+     "hex": "#16263F",
+     "image": "images/TL-056-c0.webp"
+    },
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-056-c1.webp"
+    },
+    {
+     "name_ar": "أسود",
+     "hex": "#2B2F36",
+     "image": "images/TL-056-c2.webp"
+    },
+    {
+     "name_ar": "ذهبي سيلك",
+     "hex": "#C9A54A",
+     "image": "images/TL-056-c3.webp"
+    }
+   ],
+   "multicolor": true,
+   "dimensions_mm": [
+    180,
+    34,
+    50
+   ],
+   "weight_g": 49.0,
+   "print_time_min": 148,
+   "price_sar": 28,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": {
+    "type": "text",
+    "label_ar": "الاسم والمسمى",
+    "max_chars": 30
+   },
+   "image": "images/TL-056-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 15,
+   "note_ar": null
+  },
+  {
+   "id": "TL-057",
+   "slug": "hex-pen-holder",
+   "name_ar": "مقلمة سداسية ملتوية",
+   "name_en": "Twisted hex pen holder",
+   "category": "desk",
+   "description_ar": "مقلمة مكتب سداسية بلفة خفيفة، شكل عصري.",
+   "tags": [
+    "المكتب والعمل",
+    "طوال السنة"
+   ],
+   "occasions": [
+    "everyday"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PETG"
+   ],
+   "colors": [
+    {
+     "name_ar": "كحلي فاتح",
+     "hex": "#34557F",
+     "image": "images/TL-057-c0.webp"
+    },
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-057-c1.webp"
+    },
+    {
+     "name_ar": "سماوي",
+     "hex": "#7FA7D6",
+     "image": "images/TL-057-c2.webp"
+    },
+    {
+     "name_ar": "أسود",
+     "hex": "#2B2F36",
+     "image": "images/TL-057-c3.webp"
+    }
+   ],
+   "multicolor": false,
+   "dimensions_mm": [
+    82,
+    82,
+    100
+   ],
+   "weight_g": 62.4,
+   "print_time_min": 183,
+   "price_sar": 30,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-057-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "gallery": [],
+   "price_from": false,
+   "featured": false,
+   "rank": 66,
+   "note_ar": null
+  },
+  {
+   "id": "TL-058",
+   "slug": "business-card-holder",
+   "name_ar": "حامل بطاقات أعمال",
+   "name_en": "Business card holder",
+   "category": "desk",
+   "description_ar": "حامل لبطاقات العمل على الكاونتر أو المكتب، تقدر تضيف شعار نشاطك.",
+   "tags": [
+    "المكتب والعمل",
+    "طوال السنة"
+   ],
+   "occasions": [
+    "everyday"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PETG"
+   ],
+   "colors": [
+    {
+     "name_ar": "كحلي فاتح",
+     "hex": "#34557F",
+     "image": "images/TL-058-c0.webp"
+    },
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-058-c1.webp"
+    },
+    {
+     "name_ar": "أسود",
+     "hex": "#2B2F36",
+     "image": "images/TL-058-c2.webp"
+    }
+   ],
+   "multicolor": true,
+   "dimensions_mm": [
+    96,
+    31,
+    26
+   ],
+   "weight_g": 39.8,
+   "print_time_min": 110,
+   "price_sar": 19,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": {
+    "type": "text",
+    "label_ar": "الاسم أو النشاط",
+    "max_chars": 16
+   },
+   "image": "images/TL-058-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "gallery": [],
+   "price_from": false,
+   "featured": false,
+   "rank": 67,
+   "note_ar": null
+  },
+  {
+   "id": "TL-059",
+   "slug": "qr-payment-stand",
+   "name_ar": "ستاند باركود QR للمحلات",
+   "name_en": "QR code counter stand",
+   "category": "desk",
+   "description_ar": "ستاند للكاشير أو الطاولة تلصق عليه باركود الدفع أو المنيو. مطلوب كثير عند المحلات والكافيهات.",
+   "tags": [
+    "المكتب والعمل",
+    "طوال السنة"
+   ],
+   "occasions": [
+    "everyday"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PETG"
+   ],
+   "colors": [
+    {
+     "name_ar": "كحلي فاتح",
+     "hex": "#34557F",
+     "image": "images/TL-059-c0.webp"
+    },
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-059-c1.webp"
+    },
+    {
+     "name_ar": "أسود",
+     "hex": "#2B2F36",
+     "image": "images/TL-059-c2.webp"
+    }
+   ],
+   "multicolor": true,
+   "dimensions_mm": [
+    90,
+    30,
+    120
+   ],
+   "weight_g": 49.8,
+   "print_time_min": 151,
+   "price_sar": 26,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": {
+    "type": "text",
+    "label_ar": "العبارة",
+    "max_chars": 16
+   },
+   "image": "images/TL-059-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 16,
+   "note_ar": null
+  },
+  {
+   "id": "TL-061",
+   "slug": "desk-organizer-tray",
+   "name_ar": "منظم مكتب ثلاث خانات",
+   "name_en": "3-compartment desk tray",
+   "category": "desk",
+   "description_ar": "منظم للأقلام والمشابك والجوال على المكتب.",
+   "tags": [
+    "المكتب والعمل",
+    "طوال السنة"
+   ],
+   "occasions": [
+    "everyday"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PETG"
+   ],
+   "colors": [
+    {
+     "name_ar": "كحلي فاتح",
+     "hex": "#34557F",
+     "image": "images/TL-061-c0.webp"
+    },
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-061-c1.webp"
+    },
+    {
+     "name_ar": "أسود",
+     "hex": "#2B2F36",
+     "image": "images/TL-061-c2.webp"
+    },
+    {
+     "name_ar": "سماوي",
+     "hex": "#7FA7D6",
+     "image": "images/TL-061-c3.webp"
+    }
+   ],
+   "multicolor": false,
+   "dimensions_mm": [
+    200,
+    110,
+    28
+   ],
+   "weight_g": 95.4,
+   "print_time_min": 257,
+   "price_sar": 43,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-061-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "gallery": [],
+   "price_from": false,
+   "featured": false,
+   "rank": 69,
+   "note_ar": null
+  },
+  {
+   "id": "TL-062",
+   "slug": "headphone-stand",
+   "name_ar": "ستاند سماعة رأس",
+   "name_en": "Headphone stand",
+   "category": "desk",
+   "description_ar": "ستاند سماعة بعمود ملتوي وسرج منحني على شكل رأس السماعة. يناسب سماعات الرأس الكبيرة لين طول 23 سم.",
+   "tags": [
+    "المكتب والعمل",
+    "طوال السنة"
+   ],
+   "occasions": [
+    "everyday"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PETG"
+   ],
+   "colors": [
+    {
+     "name_ar": "كحلي غامق",
+     "hex": "#16263F",
+     "image": "images/TL-062-c0.webp"
+    },
+    {
+     "name_ar": "أسود",
+     "hex": "#2B2F36",
+     "image": "images/TL-062-c1.webp"
+    },
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-062-c2.webp"
+    },
+    {
+     "name_ar": "سماوي",
+     "hex": "#7FA7D6",
+     "image": "images/TL-062-c3.webp"
+    }
+   ],
+   "multicolor": true,
+   "dimensions_mm": [
+    116,
+    116,
+    244
+   ],
+   "weight_g": 109.3,
+   "print_time_min": 286,
+   "price_sar": 50,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-062-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "gallery": [],
+   "price_from": false,
+   "featured": false,
+   "rank": 70,
+   "note_ar": null
+  },
+  {
+   "id": "TL-063",
+   "slug": "name-bookmark",
+   "name_ar": "فاصل كتاب بالاسم",
+   "name_en": "Name bookmark",
+   "category": "desk",
+   "description_ar": "فاصل كتاب خفيف ورقيق بالاسم.",
+   "tags": [
+    "المكتب والعمل",
+    "طوال السنة",
+    "تخرج"
+   ],
+   "occasions": [
+    "everyday",
+    "graduation"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PETG"
+   ],
+   "colors": [
+    {
+     "name_ar": "كحلي فاتح",
+     "hex": "#34557F",
+     "image": "images/TL-063-c0.webp"
+    },
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-063-c1.webp"
+    },
+    {
+     "name_ar": "ذهبي سيلك",
+     "hex": "#C9A54A",
+     "image": "images/TL-063-c2.webp"
+    },
+    {
+     "name_ar": "وردي",
+     "hex": "#E8A0B4",
+     "image": "images/TL-063-c3.webp"
+    }
+   ],
+   "multicolor": true,
+   "dimensions_mm": [
+    40,
+    140,
+    2
+   ],
+   "weight_g": 12.1,
+   "print_time_min": 43,
+   "price_sar": 12,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": {
+    "type": "text",
+    "label_ar": "الاسم أو العبارة",
+    "max_chars": 16
+   },
+   "image": "images/TL-063-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "gallery": [],
+   "price_from": false,
+   "featured": false,
+   "rank": 71,
+   "note_ar": null
+  },
+  {
+   "id": "TL-065",
+   "slug": "wall-key-holder",
+   "name_ar": "معلّقة مفاتيح «مفاتيح البيت»",
+   "name_en": "Wall key holder",
+   "category": "desk",
+   "description_ar": "معلّقة جدار بأربع خطافات للمفاتيح عند المدخل.",
+   "tags": [
+    "المكتب والعمل",
+    "طوال السنة"
+   ],
+   "occasions": [
+    "everyday"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PETG"
+   ],
+   "colors": [
+    {
+     "name_ar": "كحلي فاتح",
+     "hex": "#34557F",
+     "image": "images/TL-065-c0.webp"
+    },
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-065-c1.webp"
+    },
+    {
+     "name_ar": "أسود",
+     "hex": "#2B2F36",
+     "image": "images/TL-065-c2.webp"
+    }
+   ],
+   "multicolor": true,
+   "dimensions_mm": [
+    160,
+    70,
+    27
+   ],
+   "weight_g": 77.6,
+   "print_time_min": 204,
+   "price_sar": 34,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": {
+    "type": "text",
+    "label_ar": "العبارة",
+    "max_chars": 14
+   },
+   "image": "images/TL-065-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "gallery": [],
+   "price_from": false,
+   "featured": false,
+   "rank": 73,
+   "note_ar": null
+  },
+  {
+   "id": "TL-066",
+   "slug": "tablet-stand",
+   "name_ar": "ستاند آيباد وتابلت",
+   "name_en": "Tablet stand",
+   "category": "tech",
+   "description_ar": "ستاند آيباد (ميني، إير، برو 11 و13) وتابلت سامسونج، بالطول أو بالعرض. يناسب سماكة لين 16 مم مع الكفر، وفيه فتحة للشاحن.",
+   "tags": [
+    "الجوال والتقنية",
+    "طوال السنة"
+   ],
+   "occasions": [
+    "everyday"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PETG"
+   ],
+   "colors": [
+    {
+     "name_ar": "كحلي غامق",
+     "hex": "#16263F",
+     "image": "images/TL-066-c0.webp"
+    },
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-066-c1.webp"
+    },
+    {
+     "name_ar": "أسود",
+     "hex": "#2B2F36",
+     "image": "images/TL-066-c2.webp"
+    },
+    {
+     "name_ar": "سماوي",
+     "hex": "#7FA7D6",
+     "image": "images/TL-066-c3.webp"
+    }
+   ],
+   "multicolor": false,
+   "dimensions_mm": [
+    125,
+    120,
+    130
+   ],
+   "weight_g": 129.0,
+   "print_time_min": 323,
+   "price_sar": 52,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-066-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "gallery": [],
+   "price_from": false,
+   "featured": false,
+   "rank": 74,
+   "note_ar": null
+  },
+  {
+   "id": "TL-067",
+   "slug": "phone-stand-name",
+   "name_ar": "ستاند جوال بالاسم",
+   "name_en": "Phone stand with name",
+   "category": "tech",
+   "description_ar": "ستاند جوال بزاوية مريحة واسمك على الحافة الأمامية. يناسب كل الجوالات (آيفون، سامسونج، أندرويد) لين عرض 80 مم، وسماكة لين 15 مم مع الكفر، وفيه فتحة للشاحن.",
+   "tags": [
+    "الجوال والتقنية",
+    "طوال السنة"
+   ],
+   "occasions": [
+    "everyday"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PETG"
+   ],
+   "colors": [
+    {
+     "name_ar": "كحلي فاتح",
+     "hex": "#34557F",
+     "image": "images/TL-067-c0.webp"
+    },
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-067-c1.webp"
+    },
+    {
+     "name_ar": "أسود",
+     "hex": "#2B2F36",
+     "image": "images/TL-067-c2.webp"
+    },
+    {
+     "name_ar": "سماوي",
+     "hex": "#7FA7D6",
+     "image": "images/TL-067-c3.webp"
+    }
+   ],
+   "multicolor": true,
+   "dimensions_mm": [
+    94,
+    78,
+    94
+   ],
+   "weight_g": 74.6,
+   "print_time_min": 209,
+   "price_sar": 33,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": {
+    "type": "text",
+    "label_ar": "الاسم",
+    "max_chars": 10
+   },
+   "image": "images/TL-067-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 17,
+   "note_ar": null
+  },
+  {
+   "id": "TL-068",
+   "slug": "phone-stand-minimal",
+   "name_ar": "ستاند جوال عالمي",
+   "name_en": "Universal phone stand",
+   "category": "tech",
+   "description_ar": "ستاند جوال بخطوط ناعمة وفتحة في الظهر تخفف الوزن. يناسب كل الجوالات (آيفون، سامسونج، أندرويد) لين عرض 80 مم، وسماكة لين 15 مم مع الكفر، وفيه فتحة للشاحن.",
+   "tags": [
+    "الجوال والتقنية",
+    "طوال السنة"
+   ],
+   "occasions": [
+    "everyday"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PETG"
+   ],
+   "colors": [
+    {
+     "name_ar": "أسود",
+     "hex": "#2B2F36",
+     "image": "images/TL-068-c0.webp"
+    },
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-068-c1.webp"
+    },
+    {
+     "name_ar": "كحلي فاتح",
+     "hex": "#34557F",
+     "image": "images/TL-068-c2.webp"
+    },
+    {
+     "name_ar": "سماوي",
+     "hex": "#7FA7D6",
+     "image": "images/TL-068-c3.webp"
+    }
+   ],
+   "multicolor": false,
+   "dimensions_mm": [
+    92,
+    78,
+    94
+   ],
+   "weight_g": 60.5,
+   "print_time_min": 179,
+   "price_sar": 29,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-068-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "gallery": [],
+   "price_from": false,
+   "featured": false,
+   "rank": 75,
+   "note_ar": null
+  },
+  {
+   "id": "TL-069",
+   "slug": "cable-winders",
+   "name_ar": "لفافات سلك الشاحن (3 قطع)",
+   "name_en": "Cable winders (3 pcs)",
+   "category": "tech",
+   "description_ar": "تلف عليها سلك الشاحن أو السماعة عشان ما يتعقد في الشنطة.",
+   "tags": [
+    "الجوال والتقنية",
+    "طوال السنة"
+   ],
+   "occasions": [
+    "everyday"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PETG"
+   ],
+   "colors": [
+    {
+     "name_ar": "كحلي فاتح",
+     "hex": "#34557F",
+     "image": "images/TL-069-c0.webp"
+    },
+    {
+     "name_ar": "سماوي",
+     "hex": "#7FA7D6",
+     "image": "images/TL-069-c1.webp"
+    },
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-069-c2.webp"
+    },
+    {
+     "name_ar": "أسود",
+     "hex": "#2B2F36",
+     "image": "images/TL-069-c3.webp"
+    }
+   ],
+   "multicolor": false,
+   "dimensions_mm": [
+    60,
+    78,
+    3
+   ],
+   "weight_g": 9.2,
+   "print_time_min": 36,
+   "price_sar": 10,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-069-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "gallery": [],
+   "price_from": false,
+   "featured": false,
+   "rank": 76,
+   "note_ar": null
+  },
+  {
+   "id": "TL-070",
+   "slug": "controller-stand",
+   "name_ar": "ستاند يد PS5 / Xbox",
+   "name_en": "Game controller stand",
+   "category": "tech",
+   "description_ar": "ستاند عرض أنيق ليد التحكم. مصمم على مقاسات يد PS5 DualSense (160×66×106 مم) وPS4 ويد Xbox Series (153×61×102 مم). يد التحكم تقعد بالحوض ومسنودة على اللوحة الخلفية.",
+   "tags": [
+    "الجوال والتقنية",
+    "طوال السنة"
+   ],
+   "occasions": [
+    "everyday"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PETG"
+   ],
+   "colors": [
+    {
+     "name_ar": "أسود",
+     "hex": "#2B2F36",
+     "image": "images/TL-070-c0.webp"
+    },
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-070-c1.webp"
+    },
+    {
+     "name_ar": "كحلي فاتح",
+     "hex": "#34557F",
+     "image": "images/TL-070-c2.webp"
+    }
+   ],
+   "multicolor": true,
+   "dimensions_mm": [
+    182,
+    96,
+    108
+   ],
+   "weight_g": 125.1,
+   "print_time_min": 315,
+   "price_sar": 48,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-070-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "gallery": [],
+   "price_from": false,
+   "featured": false,
+   "rank": 77,
+   "note_ar": null
+  },
+  {
+   "id": "TL-071",
+   "slug": "laptop-risers",
+   "name_ar": "ستاند لابتوب منحوت (قطعتين)",
+   "name_en": "Sculpted laptop stand (pair)",
+   "category": "tech",
+   "description_ar": "قطعتين منحوتة ترفع اللابتوب 7 سم من ورا بزاوية 12 درجة للتهوية وراحة الرقبة، وفيها حافة أمامية تمنع الانزلاق. تناسب لابتوبات 13 إلى 16 إنش.",
+   "tags": [
+    "الجوال والتقنية",
+    "طوال السنة"
+   ],
+   "occasions": [
+    "everyday"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PETG"
+   ],
+   "colors": [
+    {
+     "name_ar": "كحلي غامق",
+     "hex": "#16263F",
+     "image": "images/TL-071-c0.webp"
+    },
+    {
+     "name_ar": "أسود",
+     "hex": "#2B2F36",
+     "image": "images/TL-071-c1.webp"
+    },
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-071-c2.webp"
+    }
+   ],
+   "multicolor": false,
+   "dimensions_mm": [
+    230,
+    164,
+    72
+   ],
+   "weight_g": 119.2,
+   "print_time_min": 304,
+   "price_sar": 47,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-071-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "gallery": [],
+   "price_from": false,
+   "featured": false,
+   "rank": 78,
+   "note_ar": null
+  },
+  {
+   "id": "TL-101",
+   "slug": "custom-controller-stand",
+   "name_ar": "ستاند يد تحكم (مخصص)",
+   "name_en": "Custom controller stand",
+   "category": "gaming",
+   "description_ar": "ستاند يد PS5 أو PS4 أو Xbox نصممه لك من الصفر. اكتب الفايب أو اللعبة أو الشكل اللي في بالك وأرفق صور، ونسوي لك لوحة بارزة بألوانك واسمك في اللعب. الصور اللي تشوفها أمثلة من شغلنا. مصمم على مقاسات يد PS5 DualSense (160×66×106 مم) وPS4 ويد Xbox Series (153×61×102 مم). يد التحكم تقعد بالحوض ومسنودة على اللوحة الخلفية.",
+   "tags": [
+    "القيمرز والشباب",
+    "طوال السنة"
+   ],
+   "occasions": [
+    "everyday"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PETG"
+   ],
+   "colors": [
+    {
+     "name_ar": "كحلي غامق",
+     "hex": "#16263F",
+     "image": "images/TL-101-c0.webp"
+    },
+    {
+     "name_ar": "أسود",
+     "hex": "#2B2F36",
+     "image": "images/TL-101-c1.webp"
+    },
+    {
+     "name_ar": "كحلي فاتح",
+     "hex": "#34557F",
+     "image": "images/TL-101-c2.webp"
+    },
+    {
+     "name_ar": "سماوي",
+     "hex": "#7FA7D6",
+     "image": "images/TL-101-c3.webp"
+    },
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-101-c4.webp"
+    },
+    {
+     "name_ar": "أحمر",
+     "hex": "#C0392B",
+     "image": "images/TL-101-c5.webp"
+    }
+   ],
+   "multicolor": true,
+   "dimensions_mm": [
+    198,
+    96,
+    98
+   ],
+   "weight_g": 163.9,
+   "print_time_min": 401,
+   "price_sar": 66,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": {
+    "type": "brief",
+    "label_ar": "اكتب الفايب أو الشكل اللي تبيه (اللعبة، الألوان، الاسم...)",
+    "allow_images": true,
+    "max_chars": 500
+   },
+   "image": "images/TL-101-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "gallery": [
+    "images/TL-101-g1.webp",
+    "images/TL-101-g2.webp",
+    "images/TL-101-g3.webp",
+    "images/TL-101-g4.webp",
+    "images/TL-101-g5.webp",
+    "images/TL-101-g6.webp",
+    "images/TL-101-g7.webp",
+    "images/TL-101-g8.webp",
+    "images/TL-101-g9.webp"
+   ],
+   "price_from": true,
+   "featured": true,
+   "rank": 101,
+   "note_ar": "ستاند عام يتوافق مع يد PS5 وPS4 وXbox. ما عليه أسماء ألعاب ولا شعاراتها."
+  },
+  {
+   "id": "TL-110",
+   "slug": "dual-controller-stand",
+   "name_ar": "ستاند يدّين (مخصص)",
+   "name_en": "Custom dual controller stand",
+   "category": "gaming",
+   "description_ar": "ستاند يحمل يدّين مع بعض بتصميم خاص فيك. اكتب الفايب اللي تبيه ونصممه لك. يناسب يد PS5 وXbox.",
+   "tags": [
+    "القيمرز والشباب",
+    "طوال السنة"
+   ],
+   "occasions": [
+    "everyday"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PETG"
+   ],
+   "colors": [
+    {
+     "name_ar": "كحلي غامق",
+     "hex": "#16263F",
+     "image": "images/TL-110-c0.webp"
+    },
+    {
+     "name_ar": "أسود",
+     "hex": "#2B2F36",
+     "image": "images/TL-110-c1.webp"
+    },
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-110-c2.webp"
+    },
+    {
+     "name_ar": "سماوي",
+     "hex": "#7FA7D6",
+     "image": "images/TL-110-c3.webp"
+    }
+   ],
+   "multicolor": true,
+   "dimensions_mm": [
+    326,
+    96,
+    98
+   ],
+   "weight_g": 234.7,
+   "print_time_min": 519,
+   "price_sar": 90,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": {
+    "type": "brief",
+    "label_ar": "اكتب الفايب أو الشكل اللي تبيه (اللعبة، الألوان، الاسم...)",
+    "allow_images": true,
+    "max_chars": 500
+   },
+   "image": "images/TL-110-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "gallery": [],
+   "price_from": true,
+   "featured": false,
+   "rank": 147,
+   "note_ar": "ستاند عام يتوافق مع يد PS5 وPS4 وXbox. ما عليه أسماء ألعاب ولا شعاراتها."
+  },
+  {
+   "id": "TL-111",
+   "slug": "headset-stand-tag",
+   "name_ar": "ستاند سماعة (مخصص)",
+   "name_en": "Custom headset stand",
+   "category": "gaming",
+   "description_ar": "ستاند سماعة قيمنق بشكل وفايب تختاره أنت. اكتب اللعبة أو الألوان أو الشكل، ونصممه لك مع اسمك.",
+   "tags": [
+    "القيمرز والشباب",
+    "طوال السنة"
+   ],
+   "occasions": [
+    "everyday"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PETG"
+   ],
+   "colors": [
+    {
+     "name_ar": "أسود",
+     "hex": "#2B2F36",
+     "image": "images/TL-111-c0.webp"
+    },
+    {
+     "name_ar": "سماوي",
+     "hex": "#7FA7D6",
+     "image": "images/TL-111-c1.webp"
+    },
+    {
+     "name_ar": "كحلي غامق",
+     "hex": "#16263F",
+     "image": "images/TL-111-c2.webp"
+    },
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-111-c3.webp"
+    }
+   ],
+   "multicolor": true,
+   "dimensions_mm": [
+    116,
+    116,
+    244
+   ],
+   "weight_g": 110.0,
+   "print_time_min": 287,
+   "price_sar": 50,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": {
+    "type": "brief",
+    "label_ar": "اكتب الفايب أو الشكل اللي تبيه (اللعبة، الألوان، الاسم...)",
+    "allow_images": true,
+    "max_chars": 500
+   },
+   "image": "images/TL-111-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "gallery": [],
+   "price_from": true,
+   "featured": true,
+   "rank": 102,
+   "note_ar": null
+  },
+  {
+   "id": "TL-112",
+   "slug": "gamertag-desk-sign",
+   "name_ar": "لوحة اسمك في اللعب للمكتب",
+   "name_en": "Gamertag desk sign",
+   "category": "gaming",
+   "description_ar": "لوحة لاسمك في اللعب بمنظار تصويب، تزيّن ركن القيمنق وتطلع حلوة في البث.",
+   "tags": [
+    "القيمرز والشباب",
+    "طوال السنة"
+   ],
+   "occasions": [
+    "everyday"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PETG"
+   ],
+   "colors": [
+    {
+     "name_ar": "أسود",
+     "hex": "#2B2F36",
+     "image": "images/TL-112-c0.webp"
+    },
+    {
+     "name_ar": "سماوي",
+     "hex": "#7FA7D6",
+     "image": "images/TL-112-c1.webp"
+    },
+    {
+     "name_ar": "أحمر",
+     "hex": "#C0392B",
+     "image": "images/TL-112-c2.webp"
+    },
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-112-c3.webp"
+    }
+   ],
+   "multicolor": true,
+   "dimensions_mm": [
+    190,
+    30,
+    60
+   ],
+   "weight_g": 57.4,
+   "print_time_min": 169,
+   "price_sar": 28,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": {
+    "type": "text",
+    "label_ar": "اسمك في اللعب (Gamertag)",
+    "max_chars": 14
+   },
+   "image": "images/TL-112-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 103,
+   "note_ar": null
+  },
+  {
+   "id": "TL-113",
+   "slug": "controller-wall-mount",
+   "name_ar": "حامل يد على الجدار (2)",
+   "name_en": "Controller wall mounts (2)",
+   "category": "gaming",
+   "description_ar": "قطعتين على الجدار تعلّق عليها اليد، يرتب الجدار جنب الشاشة.",
+   "tags": [
+    "القيمرز والشباب",
+    "طوال السنة"
+   ],
+   "occasions": [
+    "everyday"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PETG"
+   ],
+   "colors": [
+    {
+     "name_ar": "أسود",
+     "hex": "#2B2F36",
+     "image": "images/TL-113-c0.webp"
+    },
+    {
+     "name_ar": "سماوي",
+     "hex": "#7FA7D6",
+     "image": "images/TL-113-c1.webp"
+    },
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-113-c2.webp"
+    },
+    {
+     "name_ar": "أحمر",
+     "hex": "#C0392B",
+     "image": "images/TL-113-c3.webp"
+    }
+   ],
+   "multicolor": false,
+   "dimensions_mm": [
+    160,
+    40,
+    45
+   ],
+   "weight_g": 23.8,
+   "print_time_min": 80,
+   "price_sar": 14,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-113-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "gallery": [],
+   "price_from": false,
+   "featured": false,
+   "rank": 148,
+   "note_ar": null
+  },
+  {
+   "id": "TL-114",
+   "slug": "game-disc-rack",
+   "name_ar": "رف أشرطة الألعاب (10)",
+   "name_en": "Game case rack (10)",
+   "category": "gaming",
+   "description_ar": "رف يرتب 10 علب ألعاب بلوراي، وعليه اسمك.",
+   "tags": [
+    "القيمرز والشباب",
+    "طوال السنة"
+   ],
+   "occasions": [
+    "everyday"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PETG"
+   ],
+   "colors": [
+    {
+     "name_ar": "كحلي غامق",
+     "hex": "#16263F",
+     "image": "images/TL-114-c0.webp"
+    },
+    {
+     "name_ar": "أسود",
+     "hex": "#2B2F36",
+     "image": "images/TL-114-c1.webp"
+    },
+    {
+     "name_ar": "سماوي",
+     "hex": "#7FA7D6",
+     "image": "images/TL-114-c2.webp"
+    },
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-114-c3.webp"
+    }
+   ],
+   "multicolor": true,
+   "dimensions_mm": [
+    171,
+    120,
+    41
+   ],
+   "weight_g": 180.4,
+   "print_time_min": 437,
+   "price_sar": 71,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": {
+    "type": "text",
+    "label_ar": "اسمك في اللعب (Gamertag)",
+    "max_chars": 14
+   },
+   "image": "images/TL-114-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "gallery": [],
+   "price_from": false,
+   "featured": false,
+   "rank": 149,
+   "note_ar": null
+  },
+  {
+   "id": "TL-115",
+   "slug": "rank-badges-keychains",
+   "name_ar": "ميداليات الرتب (برونز، فضي، ذهبي)",
+   "name_en": "Rank badge keychains (3)",
+   "category": "gaming",
+   "description_ar": "3 ميداليات بشكل درع ورتب، برونزي وفضي وذهبي. هدية للأصحاب أو جوائز للبطولات.",
+   "tags": [
+    "القيمرز والشباب",
+    "طوال السنة"
+   ],
+   "occasions": [
+    "everyday"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PLA Silk"
+   ],
+   "colors": [
+    {
+     "name_ar": "ذهبي سيلك",
+     "hex": "#C9A54A",
+     "image": "images/TL-115-c0.webp"
+    },
+    {
+     "name_ar": "فضي سيلك",
+     "hex": "#B8BEC6",
+     "image": "images/TL-115-c1.webp"
+    },
+    {
+     "name_ar": "كحلي غامق",
+     "hex": "#16263F",
+     "image": "images/TL-115-c2.webp"
+    }
+   ],
+   "multicolor": true,
+   "dimensions_mm": [
+    130,
+    43,
+    4
+   ],
+   "weight_g": 18.1,
+   "print_time_min": 56,
+   "price_sar": 10,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-115-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "gallery": [],
+   "price_from": false,
+   "featured": false,
+   "rank": 150,
+   "note_ar": null
+  },
+  {
+   "id": "TL-116",
+   "slug": "gamer-keychain",
+   "name_ar": "ميدالية اسمك في اللعب",
+   "name_en": "Gamertag keychain",
+   "category": "gaming",
+   "description_ar": "اسمك في اللعب بخط عريض بارز بلونين.",
+   "tags": [
+    "القيمرز والشباب",
+    "طوال السنة"
+   ],
+   "occasions": [
+    "everyday"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PETG"
+   ],
+   "colors": [
+    {
+     "name_ar": "أسود",
+     "hex": "#2B2F36",
+     "image": "images/TL-116-c0.webp"
+    },
+    {
+     "name_ar": "سماوي",
+     "hex": "#7FA7D6",
+     "image": "images/TL-116-c1.webp"
+    },
+    {
+     "name_ar": "أحمر",
+     "hex": "#C0392B",
+     "image": "images/TL-116-c2.webp"
+    },
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-116-c3.webp"
+    }
+   ],
+   "multicolor": true,
+   "dimensions_mm": [
+    90,
+    16,
+    4
+   ],
+   "weight_g": 7.0,
+   "print_time_min": 26,
+   "price_sar": 12,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": {
+    "type": "text",
+    "label_ar": "اسمك في اللعب (Gamertag)",
+    "max_chars": 14
+   },
+   "image": "images/TL-116-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 104,
+   "note_ar": null
+  },
+  {
+   "id": "TL-117",
+   "slug": "tournament-trophy",
+   "name_ar": "كأس بطولة بالاسم",
+   "name_en": "Tournament trophy",
+   "category": "gaming",
+   "description_ar": "كأس لبطولات الديوانية والاستراحة، عليه اسم البطولة أو الفائز.",
+   "tags": [
+    "القيمرز والشباب",
+    "طوال السنة"
+   ],
+   "occasions": [
+    "everyday"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PLA Silk"
+   ],
+   "colors": [
+    {
+     "name_ar": "ذهبي سيلك",
+     "hex": "#C9A54A",
+     "image": "images/TL-117-c0.webp"
+    },
+    {
+     "name_ar": "فضي سيلك",
+     "hex": "#B8BEC6",
+     "image": "images/TL-117-c1.webp"
+    },
+    {
+     "name_ar": "كحلي غامق",
+     "hex": "#16263F",
+     "image": "images/TL-117-c2.webp"
+    }
+   ],
+   "multicolor": true,
+   "dimensions_mm": [
+    82,
+    60,
+    110
+   ],
+   "weight_g": 64.9,
+   "print_time_min": 184,
+   "price_sar": 33,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": {
+    "type": "text",
+    "label_ar": "اسم البطولة أو الفائز",
+    "max_chars": 16
+   },
+   "image": "images/TL-117-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 105,
+   "note_ar": null
+  },
+  {
+   "id": "TL-118",
+   "slug": "name-keycap",
+   "name_ar": "زر كيبورد بحرفك",
+   "name_en": "Custom keycap",
+   "category": "gaming",
+   "description_ar": "زر كيبورد ميكانيكي (MX) بحرف أو رمز تختاره. يُطبع بدقة عالية.",
+   "tags": [
+    "القيمرز والشباب",
+    "طوال السنة"
+   ],
+   "occasions": [
+    "everyday"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PETG"
+   ],
+   "colors": [
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-118-c0.webp"
+    },
+    {
+     "name_ar": "كحلي فاتح",
+     "hex": "#34557F",
+     "image": "images/TL-118-c1.webp"
+    },
+    {
+     "name_ar": "أسود",
+     "hex": "#2B2F36",
+     "image": "images/TL-118-c2.webp"
+    },
+    {
+     "name_ar": "سماوي",
+     "hex": "#7FA7D6",
+     "image": "images/TL-118-c3.webp"
+    }
+   ],
+   "multicolor": true,
+   "dimensions_mm": [
+    18,
+    18,
+    10
+   ],
+   "weight_g": 3.0,
+   "print_time_min": 14,
+   "price_sar": 12,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": {
+    "type": "text",
+    "label_ar": "الحرف أو الرمز",
+    "max_chars": 2
+   },
+   "image": "images/TL-118-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "gallery": [],
+   "price_from": false,
+   "featured": false,
+   "rank": 151,
+   "note_ar": "يركب على المفاتيح الميكانيكية بنوع Cherry MX"
+  },
+  {
+   "id": "TL-120",
+   "slug": "table-numbers",
+   "name_ar": "أرقام طاولات واقفة",
+   "name_en": "Table number stands",
+   "category": "restaurants",
+   "description_ar": "رقم الطاولة مع اسم الكافيه، واقف وواضح. السعر للقطعة.",
+   "tags": [
+    "المطاعم",
+    "طوال السنة"
+   ],
+   "occasions": [
+    "everyday"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PETG"
+   ],
+   "colors": [
+    {
+     "name_ar": "أسود",
+     "hex": "#2B2F36",
+     "image": "images/TL-120-c0.webp"
+    },
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-120-c1.webp"
+    },
+    {
+     "name_ar": "بيج",
+     "hex": "#E8DCC4",
+     "image": "images/TL-120-c2.webp"
+    },
+    {
+     "name_ar": "ذهبي سيلك",
+     "hex": "#C9A54A",
+     "image": "images/TL-120-c3.webp"
+    }
+   ],
+   "multicolor": true,
+   "dimensions_mm": [
+    70,
+    24,
+    90
+   ],
+   "weight_g": 25.6,
+   "print_time_min": 83,
+   "price_sar": 12,
+   "min_qty": 10,
+   "unit_ar": "قطعة",
+   "personalization": {
+    "type": "text",
+    "label_ar": "اسم المحل أو العبارة",
+    "max_chars": 16
+   },
+   "image": "images/TL-120-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 106,
+   "note_ar": null
+  },
+  {
+   "id": "TL-121",
+   "slug": "menu-holder",
+   "name_ar": "حامل منيو للطاولة",
+   "name_en": "Table menu holder",
+   "category": "restaurants",
+   "description_ar": "حامل يثبت ورقة المنيو A5 أو A4 على الطاولة، وعليه اسم المحل.",
+   "tags": [
+    "المطاعم",
+    "طوال السنة"
+   ],
+   "occasions": [
+    "everyday"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PETG"
+   ],
+   "colors": [
+    {
+     "name_ar": "أسود",
+     "hex": "#2B2F36",
+     "image": "images/TL-121-c0.webp"
+    },
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-121-c1.webp"
+    },
+    {
+     "name_ar": "بيج",
+     "hex": "#E8DCC4",
+     "image": "images/TL-121-c2.webp"
+    },
+    {
+     "name_ar": "كحلي فاتح",
+     "hex": "#34557F",
+     "image": "images/TL-121-c3.webp"
+    }
+   ],
+   "multicolor": true,
+   "dimensions_mm": [
+    150,
+    35,
+    26
+   ],
+   "weight_g": 67.8,
+   "print_time_min": 189,
+   "price_sar": 28,
+   "min_qty": 5,
+   "unit_ar": "قطعة",
+   "personalization": {
+    "type": "text",
+    "label_ar": "اسم المحل أو العبارة",
+    "max_chars": 16
+   },
+   "image": "images/TL-121-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "gallery": [],
+   "price_from": false,
+   "featured": false,
+   "rank": 152,
+   "note_ar": null
+  },
+  {
+   "id": "TL-124",
+   "slug": "cafe-napkin-holder",
+   "name_ar": "حامل مناديل للطاولة",
+   "name_en": "Napkin holder",
+   "category": "restaurants",
+   "description_ar": "حامل مناديل بنقشة النجمة الثمانية.",
+   "tags": [
+    "المطاعم",
+    "طوال السنة"
+   ],
+   "occasions": [
+    "everyday"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PETG"
+   ],
+   "colors": [
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-124-c0.webp"
+    },
+    {
+     "name_ar": "كحلي فاتح",
+     "hex": "#34557F",
+     "image": "images/TL-124-c1.webp"
+    },
+    {
+     "name_ar": "أسود",
+     "hex": "#2B2F36",
+     "image": "images/TL-124-c2.webp"
+    },
+    {
+     "name_ar": "بيج",
+     "hex": "#E8DCC4",
+     "image": "images/TL-124-c3.webp"
+    }
+   ],
+   "multicolor": true,
+   "dimensions_mm": [
+    160,
+    70,
+    90
+   ],
+   "weight_g": 102.8,
+   "print_time_min": 273,
+   "price_sar": 41,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-124-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "gallery": [],
+   "price_from": false,
+   "featured": false,
+   "rank": 153,
+   "note_ar": null
+  },
+  {
+   "id": "TL-129",
+   "slug": "pickup-sign",
+   "name_ar": "لوحة «استلام الطلبات»",
+   "name_en": "Order pickup sign",
+   "category": "restaurants",
+   "description_ar": "لوحة تعلقها فوق مكان استلام الطلبات.",
+   "tags": [
+    "المطاعم",
+    "طوال السنة"
+   ],
+   "occasions": [
+    "everyday"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PETG"
+   ],
+   "colors": [
+    {
+     "name_ar": "أسود",
+     "hex": "#2B2F36",
+     "image": "images/TL-129-c0.webp"
+    },
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-129-c1.webp"
+    },
+    {
+     "name_ar": "بيج",
+     "hex": "#E8DCC4",
+     "image": "images/TL-129-c2.webp"
+    },
+    {
+     "name_ar": "كحلي فاتح",
+     "hex": "#34557F",
+     "image": "images/TL-129-c3.webp"
+    }
+   ],
+   "multicolor": true,
+   "dimensions_mm": [
+    220,
+    70,
+    5
+   ],
+   "weight_g": 52.5,
+   "print_time_min": 156,
+   "price_sar": 26,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-129-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "gallery": [],
+   "price_from": false,
+   "featured": false,
+   "rank": 154,
+   "note_ar": null
+  },
+  {
+   "id": "TL-130",
+   "slug": "reserved-sign",
+   "name_ar": "لوحة «محجوز» للطاولة",
+   "name_en": "Reserved table sign",
+   "category": "restaurants",
+   "description_ar": "لوحة صغيرة «محجوز» تحطها على الطاولة.",
+   "tags": [
+    "المطاعم",
+    "طوال السنة"
+   ],
+   "occasions": [
+    "everyday"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PETG"
+   ],
+   "colors": [
+    {
+     "name_ar": "أسود",
+     "hex": "#2B2F36",
+     "image": "images/TL-130-c0.webp"
+    },
+    {
+     "name_ar": "ذهبي سيلك",
+     "hex": "#C9A54A",
+     "image": "images/TL-130-c1.webp"
+    },
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-130-c2.webp"
+    }
+   ],
+   "multicolor": true,
+   "dimensions_mm": [
+    100,
+    22,
+    50
+   ],
+   "weight_g": 23.9,
+   "print_time_min": 79,
+   "price_sar": 11,
+   "min_qty": 4,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-130-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "gallery": [],
+   "price_from": false,
+   "featured": false,
+   "rank": 155,
+   "note_ar": null
+  },
+  {
+   "id": "TL-132",
+   "slug": "logo-counter-sign",
+   "name_ar": "لوحة كاونتر بشعار المحل",
+   "name_en": "Logo counter sign",
+   "category": "shops",
+   "description_ar": "لوحة واقفة على الكاونتر فيها شعار محلك واسمه بارزين بلونين.",
+   "tags": [
+    "المحلات التجارية",
+    "طوال السنة"
+   ],
+   "occasions": [
+    "everyday"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PETG"
+   ],
+   "colors": [
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-132-c0.webp"
+    },
+    {
+     "name_ar": "كحلي فاتح",
+     "hex": "#34557F",
+     "image": "images/TL-132-c1.webp"
+    },
+    {
+     "name_ar": "أسود",
+     "hex": "#2B2F36",
+     "image": "images/TL-132-c2.webp"
+    },
+    {
+     "name_ar": "ذهبي سيلك",
+     "hex": "#C9A54A",
+     "image": "images/TL-132-c3.webp"
+    }
+   ],
+   "multicolor": true,
+   "dimensions_mm": [
+    160,
+    30,
+    80
+   ],
+   "weight_g": 58.4,
+   "print_time_min": 171,
+   "price_sar": 28,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": {
+    "type": "image",
+    "label_ar": "ارفع شعار محلك (بصيغة PNG أو SVG)",
+    "max_chars": 0
+   },
+   "image": "images/TL-132-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 107,
+   "note_ar": null
+  },
+  {
+   "id": "TL-133",
+   "slug": "thanks-social-sign",
+   "name_ar": "لوحة «شكرًا لزيارتكم» وحسابك",
+   "name_en": "Thank-you + social sign",
+   "category": "shops",
+   "description_ar": "لوحة للكاونتر فيها شكر للزبائن واسم حسابك في السوشال.",
+   "tags": [
+    "المحلات التجارية",
+    "طوال السنة"
+   ],
+   "occasions": [
+    "everyday"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PETG"
+   ],
+   "colors": [
+    {
+     "name_ar": "كحلي فاتح",
+     "hex": "#34557F",
+     "image": "images/TL-133-c0.webp"
+    },
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-133-c1.webp"
+    },
+    {
+     "name_ar": "أسود",
+     "hex": "#2B2F36",
+     "image": "images/TL-133-c2.webp"
+    },
+    {
+     "name_ar": "ذهبي سيلك",
+     "hex": "#C9A54A",
+     "image": "images/TL-133-c3.webp"
+    }
+   ],
+   "multicolor": true,
+   "dimensions_mm": [
+    150,
+    26,
+    70
+   ],
+   "weight_g": 44.7,
+   "print_time_min": 137,
+   "price_sar": 21,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": {
+    "type": "text",
+    "label_ar": "اسم المحل أو العبارة",
+    "max_chars": 20
+   },
+   "image": "images/TL-133-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "gallery": [],
+   "price_from": false,
+   "featured": false,
+   "rank": 156,
+   "note_ar": null
+  },
+  {
+   "id": "TL-136",
+   "slug": "glasses-stand",
+   "name_ar": "ستاند نظارات",
+   "name_en": "Glasses display stand",
+   "category": "shops",
+   "description_ar": "ستاند عرض للنظارات الشمسية والطبية، للمحل أو للبيت.",
+   "tags": [
+    "المحلات التجارية",
+    "طوال السنة"
+   ],
+   "occasions": [
+    "everyday"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PETG"
+   ],
+   "colors": [
+    {
+     "name_ar": "أسود",
+     "hex": "#2B2F36",
+     "image": "images/TL-136-c0.webp"
+    },
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-136-c1.webp"
+    },
+    {
+     "name_ar": "بيج",
+     "hex": "#E8DCC4",
+     "image": "images/TL-136-c2.webp"
+    }
+   ],
+   "multicolor": false,
+   "dimensions_mm": [
+    70,
+    70,
+    106
+   ],
+   "weight_g": 25.9,
+   "print_time_min": 87,
+   "price_sar": 15,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-136-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "gallery": [],
+   "price_from": false,
+   "featured": false,
+   "rank": 157,
+   "note_ar": null
+  },
+  {
+   "id": "TL-137",
+   "slug": "no-smoking-sign",
+   "name_ar": "لوحة «ممنوع التدخين»",
+   "name_en": "No smoking sign",
+   "category": "shops",
+   "description_ar": "لوحة جدار برمز منع التدخين، وتقدر تضيف اسم المحل تحت.",
+   "tags": [
+    "المحلات التجارية",
+    "طوال السنة"
+   ],
+   "occasions": [
+    "everyday"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PETG"
+   ],
+   "colors": [
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-137-c0.webp"
+    },
+    {
+     "name_ar": "أحمر",
+     "hex": "#C0392B",
+     "image": "images/TL-137-c1.webp"
+    },
+    {
+     "name_ar": "أسود",
+     "hex": "#2B2F36",
+     "image": "images/TL-137-c2.webp"
+    }
+   ],
+   "multicolor": true,
+   "dimensions_mm": [
+    140,
+    170,
+    6
+   ],
+   "weight_g": 73.6,
+   "print_time_min": 209,
+   "price_sar": 31,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": {
+    "type": "text",
+    "label_ar": "اسم المحل أو العبارة",
+    "max_chars": 16
+   },
+   "image": "images/TL-137-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "gallery": [],
+   "price_from": false,
+   "featured": false,
+   "rank": 158,
+   "note_ar": null
+  },
+  {
+   "id": "TL-138",
+   "slug": "logo-keychains-bulk",
+   "name_ar": "ميداليات بشعار المحل (جملة)",
+   "name_en": "Logo keychains (bulk)",
+   "category": "shops",
+   "description_ar": "ميداليات باسم محلك أو شعاره، هدايا للزبائن. السعر للقطعة.",
+   "tags": [
+    "المحلات التجارية",
+    "طوال السنة"
+   ],
+   "occasions": [
+    "everyday"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PETG"
+   ],
+   "colors": [
+    {
+     "name_ar": "أسود",
+     "hex": "#2B2F36",
+     "image": "images/TL-138-c0.webp"
+    },
+    {
+     "name_ar": "ذهبي سيلك",
+     "hex": "#C9A54A",
+     "image": "images/TL-138-c1.webp"
+    },
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-138-c2.webp"
+    },
+    {
+     "name_ar": "كحلي فاتح",
+     "hex": "#34557F",
+     "image": "images/TL-138-c3.webp"
+    }
+   ],
+   "multicolor": true,
+   "dimensions_mm": [
+    50,
+    26,
+    4
+   ],
+   "weight_g": 5.1,
+   "print_time_min": 21,
+   "price_sar": 3,
+   "min_qty": 25,
+   "unit_ar": "قطعة",
+   "personalization": {
+    "type": "image",
+    "label_ar": "ارفع شعار محلك (بصيغة PNG أو SVG)",
+    "max_chars": 0
+   },
+   "image": "images/TL-138-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 108,
+   "note_ar": null
+  },
+  {
+   "id": "TL-139",
+   "slug": "pos-terminal-stand",
+   "name_ar": "ستاند جهاز الشبكة (مدى)",
+   "name_en": "Card terminal stand",
+   "category": "shops",
+   "description_ar": "ستاند مائل لجهاز الدفع على الكاونتر، عليه اسم المحل.",
+   "tags": [
+    "المحلات التجارية",
+    "طوال السنة"
+   ],
+   "occasions": [
+    "everyday"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PETG"
+   ],
+   "colors": [
+    {
+     "name_ar": "أسود",
+     "hex": "#2B2F36",
+     "image": "images/TL-139-c0.webp"
+    },
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-139-c1.webp"
+    },
+    {
+     "name_ar": "كحلي فاتح",
+     "hex": "#34557F",
+     "image": "images/TL-139-c2.webp"
+    }
+   ],
+   "multicolor": true,
+   "dimensions_mm": [
+    102,
+    95,
+    83
+   ],
+   "weight_g": 84.5,
+   "print_time_min": 232,
+   "price_sar": 36,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": {
+    "type": "text",
+    "label_ar": "اسم المحل أو العبارة",
+    "max_chars": 10
+   },
+   "image": "images/TL-139-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "gallery": [],
+   "price_from": false,
+   "featured": false,
+   "rank": 159,
+   "note_ar": null
+  },
+  {
+   "id": "TL-145",
+   "slug": "custom-qr-stand-restaurant",
+   "name_ar": "ستاند QR مخصص بشعار المطعم",
+   "name_en": "Custom restaurant QR stand",
+   "category": "restaurants",
+   "description_ar": "ستاند فاخر للمنيو أو الدفع بشكل وهوية مطعمك. ترسل الشعار والألوان، ونصمم ستاند ما يشبه غيره.",
+   "tags": [
+    "المطاعم",
+    "طوال السنة"
+   ],
+   "occasions": [
+    "everyday"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PETG"
+   ],
+   "colors": [
+    {
+     "name_ar": "أسود",
+     "hex": "#2B2F36",
+     "image": "images/TL-145-c0.webp"
+    },
+    {
+     "name_ar": "ذهبي سيلك",
+     "hex": "#C9A54A",
+     "image": "images/TL-145-c1.webp"
+    },
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-145-c2.webp"
+    },
+    {
+     "name_ar": "كحلي غامق",
+     "hex": "#16263F",
+     "image": "images/TL-145-c3.webp"
+    }
+   ],
+   "multicolor": true,
+   "dimensions_mm": [
+    100,
+    30,
+    140
+   ],
+   "weight_g": 49.4,
+   "print_time_min": 150,
+   "price_sar": 23,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": {
+    "type": "brief",
+    "label_ar": "اكتب الفكرة وارفق شعار المطعم",
+    "allow_images": true,
+    "max_chars": 500
+   },
+   "image": "images/TL-145-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "gallery": [],
+   "price_from": true,
+   "featured": true,
+   "rank": 109,
+   "note_ar": null
+  },
+  {
+   "id": "TL-146",
+   "slug": "custom-lampshade-restaurant",
+   "name_ar": "أباجورة أو غطاء لمبة مخصص للمطعم",
+   "name_en": "Custom restaurant lampshade",
+   "category": "restaurants",
+   "description_ar": "غطاء يركب على اللمبة أو الأباجورة ويغير شكل المكان كله. نصممه على هوية مطعمك: موج أو مشربية أو أضلاع أو شعارك.",
+   "tags": [
+    "المطاعم",
+    "طوال السنة"
+   ],
+   "occasions": [
+    "everyday"
+   ],
+   "material": "PETG",
+   "materials_allowed": [
+    "PETG",
+    "PLA"
+   ],
+   "colors": [
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-146-c0.webp"
+    },
+    {
+     "name_ar": "ذهبي سيلك",
+     "hex": "#C9A54A",
+     "image": "images/TL-146-c1.webp"
+    },
+    {
+     "name_ar": "أسود",
+     "hex": "#2B2F36",
+     "image": "images/TL-146-c2.webp"
+    },
+    {
+     "name_ar": "بيج",
+     "hex": "#E8DCC4",
+     "image": "images/TL-146-c3.webp"
+    }
+   ],
+   "multicolor": false,
+   "dimensions_mm": [
+    183,
+    183,
+    150
+   ],
+   "weight_g": 137.5,
+   "print_time_min": 338,
+   "price_sar": 61,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": {
+    "type": "brief",
+    "label_ar": "اكتب الفكرة والمقاس وارفق صور المكان",
+    "allow_images": true,
+    "max_chars": 500
+   },
+   "image": "images/TL-146-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "gallery": [],
+   "price_from": true,
+   "featured": true,
+   "rank": 110,
+   "note_ar": "للمبات LED فقط (حتى 9 واط). يركب على دواية E27 العادية. من PETG أو PLA."
+  },
+  {
+   "id": "TL-153",
+   "slug": "nintendo-switch-stand",
+   "name_ar": "ستاند نينتندو سويتش",
+   "name_en": "Nintendo Switch stand",
+   "category": "gaming",
+   "description_ar": "ستاند لجهاز السويتش والسويتش OLED والسويتش 2، تقدر تلعب عليه وهو يشحن من فتحة الشاحن اللي تحت.",
+   "tags": [
+    "القيمرز والشباب",
+    "طوال السنة"
+   ],
+   "occasions": [
+    "everyday"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PETG"
+   ],
+   "colors": [
+    {
+     "name_ar": "أحمر",
+     "hex": "#C0392B",
+     "image": "images/TL-153-c0.webp"
+    },
+    {
+     "name_ar": "سماوي",
+     "hex": "#7FA7D6",
+     "image": "images/TL-153-c1.webp"
+    },
+    {
+     "name_ar": "أسود",
+     "hex": "#2B2F36",
+     "image": "images/TL-153-c2.webp"
+    },
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-153-c3.webp"
+    }
+   ],
+   "multicolor": false,
+   "dimensions_mm": [
+    100,
+    130,
+    77
+   ],
+   "weight_g": 91.6,
+   "print_time_min": 249,
+   "price_sar": 38,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-153-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 111,
+   "note_ar": "المقاسات: سويتش وOLED (242×102×13.9 مم) وسويتش 2 (272×116×13.9 مم)، وسماكة لين 20 مم مع الكفر"
+  },
+  {
+   "id": "TL-154",
+   "slug": "laptop-vertical-dock",
+   "name_ar": "ستاند لابتوب عمودي",
+   "name_en": "Vertical laptop dock",
+   "category": "tech",
+   "description_ar": "يوقف اللابتوب بالطول ويوفر مساحة المكتب. فيه فتحة للابتوب (14 إلى 22 مم) وفتحة للآيباد أو الجوال.",
+   "tags": [
+    "الجوال والتقنية",
+    "طوال السنة"
+   ],
+   "occasions": [
+    "everyday"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PETG"
+   ],
+   "colors": [
+    {
+     "name_ar": "كحلي غامق",
+     "hex": "#16263F",
+     "image": "images/TL-154-c0.webp"
+    },
+    {
+     "name_ar": "سماوي",
+     "hex": "#7FA7D6",
+     "image": "images/TL-154-c1.webp"
+    },
+    {
+     "name_ar": "أسود",
+     "hex": "#2B2F36",
+     "image": "images/TL-154-c2.webp"
+    },
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-154-c3.webp"
+    }
+   ],
+   "multicolor": true,
+   "dimensions_mm": [
+    125,
+    92,
+    62
+   ],
+   "weight_g": 105.4,
+   "print_time_min": 278,
+   "price_sar": 46,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-154-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 112,
+   "note_ar": null
+  },
+  {
+   "id": "TL-176",
+   "slug": "car-rear-key-holder",
+   "name_ar": "علاقة مفاتيح بشكل خلفية سيارة رياضية",
+   "name_en": "Sports car rear key holder",
+   "category": "car",
+   "description_ar": "علاقة مفاتيح للجدار بشكل خلفية سيارة رياضية مجسمة: جناح خلفي، شريط إضاءة أحمر، دفيوزر، شكمانين، وكفرات بجنوط. فيها 5 كلاليب للمفاتيح، وتتعلق بمسمارين من ورا. تصميمنا الخاص بدون شعارات أو أسماء ماركات.",
+   "tags": [
+    "السيارة",
+    "طوال السنة"
+   ],
+   "occasions": [
+    "everyday"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PLA Silk"
+   ],
+   "colors": [
+    {
+     "name_ar": "فضي سيلك",
+     "hex": "#B8BEC6",
+     "image": "images/TL-176-c0.webp"
+    },
+    {
+     "name_ar": "أسود",
+     "hex": "#2B2F36",
+     "image": "images/TL-176-c1.webp"
+    },
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-176-c2.webp"
+    },
+    {
+     "name_ar": "أحمر",
+     "hex": "#C0392B",
+     "image": "images/TL-176-c3.webp"
+    },
+    {
+     "name_ar": "كحلي فاتح",
+     "hex": "#34557F",
+     "image": "images/TL-176-c4.webp"
+    },
+    {
+     "name_ar": "ذهبي سيلك",
+     "hex": "#C9A54A",
+     "image": "images/TL-176-c5.webp"
+    }
+   ],
+   "multicolor": true,
+   "dimensions_mm": [
+    169,
+    56,
+    125
+   ],
+   "weight_g": 188.4,
+   "print_time_min": 428,
+   "price_sar": 70,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-176-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 122,
+   "note_ar": "عرض 17 سم تقريبًا. تنطبع على ظهرها مع دعامات بسيطة تحت الكفرات. الأجزاء الملونة تنطبع لحالها وتتركب، عشان التفاصيل تطلع أنظف والسعر أقل."
+  },
+  {
+   "id": "TL-177",
+   "slug": "car-front-key-holder",
+   "name_ar": "علاقة مفاتيح بشكل مقدمة سيارة رياضية",
+   "name_en": "Sports car front key holder",
+   "category": "car",
+   "description_ar": "علاقة مفاتيح للجدار بشكل مقدمة سيارة رياضية: كبوت منحني، شمعات، فتحات هواء، وكفرات بارزة. فيها 5 كلاليب وتتعلق بمسمارين. بدون شعارات أو أسماء ماركات.",
+   "tags": [
+    "السيارة",
+    "طوال السنة"
+   ],
+   "occasions": [
+    "everyday"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PLA Silk"
+   ],
+   "colors": [
+    {
+     "name_ar": "أحمر",
+     "hex": "#C0392B",
+     "image": "images/TL-177-c0.webp"
+    },
+    {
+     "name_ar": "فضي سيلك",
+     "hex": "#B8BEC6",
+     "image": "images/TL-177-c1.webp"
+    },
+    {
+     "name_ar": "أسود",
+     "hex": "#2B2F36",
+     "image": "images/TL-177-c2.webp"
+    },
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-177-c3.webp"
+    },
+    {
+     "name_ar": "كحلي فاتح",
+     "hex": "#34557F",
+     "image": "images/TL-177-c4.webp"
+    },
+    {
+     "name_ar": "ذهبي سيلك",
+     "hex": "#C9A54A",
+     "image": "images/TL-177-c5.webp"
+    }
+   ],
+   "multicolor": true,
+   "dimensions_mm": [
+    169,
+    63,
+    100
+   ],
+   "weight_g": 143.4,
+   "print_time_min": 358,
+   "price_sar": 57,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-177-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "gallery": [],
+   "price_from": false,
+   "featured": false,
+   "rank": 169,
+   "note_ar": "الأجزاء الملونة تنطبع لحالها وتتركب، عشان التفاصيل تطلع أنظف والسعر أقل."
+  },
+  {
+   "id": "TL-178",
+   "slug": "car-mirror-plaque",
+   "name_ar": "تعليقة مراية: دعاء الركوب",
+   "name_en": "Rear-view mirror plaque",
+   "category": "car",
+   "description_ar": "تعليقة أنيقة للمراية مكتوب عليها «سبحان الذي سخر لنا هذا وما كنا له مقرنين» بإطار بارز. تقدر تغير النص لاسمك أو أي عبارة.",
+   "tags": [
+    "السيارة",
+    "طوال السنة"
+   ],
+   "occasions": [
+    "everyday"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PLA Silk"
+   ],
+   "colors": [
+    {
+     "name_ar": "ذهبي سيلك",
+     "hex": "#C9A54A",
+     "image": "images/TL-178-c0.webp"
+    },
+    {
+     "name_ar": "فضي سيلك",
+     "hex": "#B8BEC6",
+     "image": "images/TL-178-c1.webp"
+    },
+    {
+     "name_ar": "كحلي غامق",
+     "hex": "#16263F",
+     "image": "images/TL-178-c2.webp"
+    },
+    {
+     "name_ar": "أسود",
+     "hex": "#2B2F36",
+     "image": "images/TL-178-c3.webp"
+    },
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-178-c4.webp"
+    }
+   ],
+   "multicolor": true,
+   "dimensions_mm": [
+    80,
+    63,
+    4
+   ],
+   "weight_g": 18.8,
+   "print_time_min": 59,
+   "price_sar": 12,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": {
+    "type": "text",
+    "label_ar": "النص",
+    "max_chars": 40
+   },
+   "image": "images/TL-178-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "gallery": [],
+   "price_from": false,
+   "featured": false,
+   "rank": 170,
+   "note_ar": "تجي مع خيط تعليق."
+  },
+  {
+   "id": "TL-179",
+   "slug": "car-visor-clip",
+   "name_ar": "حامل نظارة شمسية للشمسية",
+   "name_en": "Sun-visor sunglasses clip",
+   "category": "car",
+   "description_ar": "كليب يركب على شمسية السيارة (سماكة 16 إلى 26 مم) ويمسك النظارة من الذراع، ومعه مكان لبطاقة. يناسب أغلب السيارات.",
+   "tags": [
+    "السيارة",
+    "طوال السنة"
+   ],
+   "occasions": [
+    "everyday"
+   ],
+   "material": "PETG",
+   "materials_allowed": [
+    "PETG"
+   ],
+   "colors": [
+    {
+     "name_ar": "أسود",
+     "hex": "#2B2F36",
+     "image": "images/TL-179-c0.webp"
+    },
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-179-c1.webp"
+    },
+    {
+     "name_ar": "كحلي غامق",
+     "hex": "#16263F",
+     "image": "images/TL-179-c2.webp"
+    },
+    {
+     "name_ar": "أحمر",
+     "hex": "#C0392B",
+     "image": "images/TL-179-c3.webp"
+    }
+   ],
+   "multicolor": false,
+   "dimensions_mm": [
+    29,
+    24,
+    55
+   ],
+   "weight_g": 8.6,
+   "print_time_min": 34,
+   "price_sar": 10,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-179-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "gallery": [],
+   "price_from": false,
+   "featured": false,
+   "rank": 171,
+   "note_ar": null
+  },
+  {
+   "id": "TL-180",
+   "slug": "car-vent-freshener",
+   "name_ar": "حامل معطر للمكيف",
+   "name_en": "Vent air-freshener holder",
+   "category": "car",
+   "description_ar": "علبة سداسية تركب على فتحة المكيف بنفس كلّاب الحامل، تحط فيها قطعة لباد وتعطرها بعطرك أو عودك، وهوا المكيف يوزع الريحة. غطاؤها بنقشة شبكة.",
+   "tags": [
+    "السيارة",
+    "طوال السنة"
+   ],
+   "occasions": [
+    "everyday"
+   ],
+   "material": "PETG",
+   "materials_allowed": [
+    "PETG"
+   ],
+   "colors": [
+    {
+     "name_ar": "أسود",
+     "hex": "#2B2F36",
+     "image": "images/TL-180-c0.webp"
+    },
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-180-c1.webp"
+    },
+    {
+     "name_ar": "كحلي غامق",
+     "hex": "#16263F",
+     "image": "images/TL-180-c2.webp"
+    },
+    {
+     "name_ar": "ذهبي سيلك",
+     "hex": "#C9A54A",
+     "image": "images/TL-180-c3.webp"
+    }
+   ],
+   "multicolor": true,
+   "dimensions_mm": [
+    42,
+    48,
+    56
+   ],
+   "weight_g": 13.8,
+   "print_time_min": 49,
+   "price_sar": 11,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-180-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "gallery": [],
+   "price_from": false,
+   "featured": false,
+   "rank": 172,
+   "note_ar": "يجي مع 3 قطع لباد. يناسب نفس فتحات حامل المكيف المغناطيسي."
+  }
+ ]
+}
