@@ -186,7 +186,7 @@ async function shrink(file){
  const buf=new Uint8Array(await blob.arrayBuffer());let s="";for(let i=0;i<buf.length;i+=32768)s+=String.fromCharCode(...buf.subarray(i,i+32768));
  return btoa(s);
 }
-function nextId(){const n=Math.max(0,...DATA.products.map(p=>+String(p.id).replace(/\D/g,"")||0));return "TL-"+String(n+1).padStart(3,"0")}
+function nextId(){const n=Math.max(0,...DATA.products.filter(p=>/^U-/.test(p.id)).map(p=>+p.id.slice(2)||0));return "U-"+String(n+1).padStart(3,"0")}
 async function upload(item,id,tag){
  if(!item.file)return item.src;
  const path=`images/U-${id}-${tag}-${Date.now().toString(36)}.jpg`;

@@ -644,7 +644,7 @@ function openProduct(id){
  const mats=p.materials_allowed||[p.material];
  const mq=Math.max(1,Number(p.min_qty)||1);
  const hrs=p.print_time_min?Math.max(1,Math.round(p.print_time_min/60)):null;
- $("#dpB").innerHTML=`<div class="pview"><div class="ph" id="dpArt">${pimg(p)}</div><div><p>${esc(p.description_ar)}</p>
+ $("#dpB").innerHTML=`<div class="pview"><div class="ph" id="dpArt">${pimg(p)}</div><div><p>${esc(p.description_ar)}</p>${p.source?.type==="licensed"&&/^https:\/\//.test(p.source.url||"")?`<p class="meta" style="margin-top:6px;font-size:13px">التصميم: <a href="${esc(p.source.url)}" target="_blank" rel="noopener">${esc(p.source.author)}</a> (${esc(p.source.license)})، مطبوع ومجهز من طبع 3D لاب</p>`:""}
   <p class="note" style="margin-top:8px">${p.dimensions_mm?`المقاس تقريباً ${p.dimensions_mm.map(n=>+(n/10).toFixed(1)).join(" × ")} سم`:""}${p.print_time_min?` · طباعة حوالي ${p.print_time_min<60?Math.round(p.print_time_min)+" دقيقة":hrs+" ساعة"}`:""}</p>
   <p class="price" style="margin-top:10px">${priceHtml(p)}${mq>1?`<small> · أقل كمية ${mq} ${esc(p.unit_ar||"قطعة")}</small>`:""}</p><p class="note" style="margin-top:6px">${isFrom(p)?"موعد التوصيل نحدده معك بعد اعتماد التصميم":"يوصلك تقريباً بين "+ETA()}</p>${isFrom(p)?'<p class="note" style="margin-top:4px">السعر النهائي نرسله لك بعد ما نشوف طلبك.</p>':""}${p.note_ar?`<p class="warn" style="margin:10px 0 0">${esc(p.note_ar)}</p>`:""}</div></div>
   ${p.gallery?.length?`<p class="lbl" style="margin-top:14px">أمثلة على التصاميم</p><div class="thumbs">${[p.image,...p.gallery].map((g,i)=>`<button type="button" data-g="${esc(g)}" aria-label="مثال ${i+1}">${pic(g)}</button>`).join("")}</div>`:""}

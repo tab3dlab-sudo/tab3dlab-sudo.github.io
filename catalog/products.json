@@ -102,6 +102,2131 @@
  ],
  "products": [
   {
+   "id": "TL-301",
+   "slug": "ext-bone-dragon",
+   "name_ar": "تنين عظمي مفصلي",
+   "name_en": "Articulated bone dragon",
+   "category": "fidget",
+   "description_ar": "تنين بهيكل عظمي، ينطبع قطعة وحدة وكل فقراته تتحرك. من أشهر ألعاب الفدجت. التصميم: kh4rj0 — ترخيص CC BY-SA 4.0 (Printables).",
+   "tags": [
+    "ألعاب التوتر والألغاز",
+    "طوال السنة"
+   ],
+   "occasions": [
+    "everyday"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PLA Silk"
+   ],
+   "colors": [
+    {
+     "name_ar": "عاجي",
+     "hex": "#E6DCC6",
+     "image": "images/TL-301-c0.webp"
+    },
+    {
+     "name_ar": "أسود",
+     "hex": "#2B2F36",
+     "image": "images/TL-301-c1.webp"
+    },
+    {
+     "name_ar": "فضي سيلك",
+     "hex": "#B8BEC6",
+     "image": "images/TL-301-c2.webp"
+    },
+    {
+     "name_ar": "ذهبي سيلك",
+     "hex": "#C9A54A",
+     "image": "images/TL-301-c3.webp"
+    },
+    {
+     "name_ar": "أخضر",
+     "hex": "#1E7B4F",
+     "image": "images/TL-301-c4.webp"
+    }
+   ],
+   "multicolor": false,
+   "dimensions_mm": [
+    223,
+    228,
+    42
+   ],
+   "weight_g": 102.6,
+   "print_time_min": 272,
+   "price_sar": 40,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-301-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "source": {
+    "type": "licensed",
+    "license": "CC BY-SA 4.0",
+    "author": "kh4rj0",
+    "url": "https://www.printables.com/model/538160"
+   },
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 1,
+   "note_ar": null
+  },
+  {
+   "id": "TL-302",
+   "slug": "ext-crystal-dragon",
+   "name_ar": "تنين كريستالي مفصلي",
+   "name_en": "Articulated crystal dragon",
+   "category": "fidget",
+   "description_ar": "تنين بحراشف كريستالية وذيل محسّن، ينطبع جاهز ويتحرك بالكامل. التصميم: Martin — ترخيص CC BY-SA 4.0 (Printables).",
+   "tags": [
+    "ألعاب التوتر والألغاز",
+    "طوال السنة"
+   ],
+   "occasions": [
+    "everyday"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PLA Silk"
+   ],
+   "colors": [
+    {
+     "name_ar": "سماوي",
+     "hex": "#7FA7D6",
+     "image": "images/TL-302-c0.webp"
+    },
+    {
+     "name_ar": "كحلي غامق",
+     "hex": "#16263F",
+     "image": "images/TL-302-c1.webp"
+    },
+    {
+     "name_ar": "ذهبي سيلك",
+     "hex": "#C9A54A",
+     "image": "images/TL-302-c2.webp"
+    },
+    {
+     "name_ar": "فضي سيلك",
+     "hex": "#B8BEC6",
+     "image": "images/TL-302-c3.webp"
+    },
+    {
+     "name_ar": "أحمر",
+     "hex": "#C0392B",
+     "image": "images/TL-302-c4.webp"
+    },
+    {
+     "name_ar": "أخضر",
+     "hex": "#1E7B4F",
+     "image": "images/TL-302-c5.webp"
+    }
+   ],
+   "multicolor": false,
+   "dimensions_mm": [
+    236,
+    232,
+    49
+   ],
+   "weight_g": 146.7,
+   "print_time_min": 353,
+   "price_sar": 53,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-302-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "source": {
+    "type": "licensed",
+    "license": "CC BY-SA 4.0",
+    "author": "Martin",
+    "url": "https://www.printables.com/model/831762"
+   },
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 2,
+   "note_ar": null
+  },
+  {
+   "id": "TL-303",
+   "slug": "ext-dragon-2",
+   "name_ar": "تنين مفصلي بأجنحة",
+   "name_en": "Articulated dragon",
+   "category": "fidget",
+   "description_ar": "تنين مفصلي بأجنحة، ينطبع جاهز بدون تركيب. التصميم: Jaroslav Ševčík — ترخيص ملكية عامة CC0 (Printables).",
+   "tags": [
+    "ألعاب التوتر والألغاز",
+    "طوال السنة"
+   ],
+   "occasions": [
+    "everyday"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PLA Silk"
+   ],
+   "colors": [
+    {
+     "name_ar": "أحمر",
+     "hex": "#C0392B",
+     "image": "images/TL-303-c0.webp"
+    },
+    {
+     "name_ar": "أسود",
+     "hex": "#2B2F36",
+     "image": "images/TL-303-c1.webp"
+    },
+    {
+     "name_ar": "أخضر",
+     "hex": "#1E7B4F",
+     "image": "images/TL-303-c2.webp"
+    },
+    {
+     "name_ar": "ذهبي سيلك",
+     "hex": "#C9A54A",
+     "image": "images/TL-303-c3.webp"
+    },
+    {
+     "name_ar": "كحلي فاتح",
+     "hex": "#34557F",
+     "image": "images/TL-303-c4.webp"
+    }
+   ],
+   "multicolor": false,
+   "dimensions_mm": [
+    197,
+    143,
+    23
+   ],
+   "weight_g": 41.4,
+   "print_time_min": 130,
+   "price_sar": 20,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-303-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "source": {
+    "type": "licensed",
+    "license": "CC0",
+    "author": "Jaroslav Ševčík",
+    "url": "https://www.printables.com/model/1148691"
+   },
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 3,
+   "note_ar": null
+  },
+  {
+   "id": "TL-304",
+   "slug": "ext-hydra",
+   "name_ar": "هيدرا مفصلية بثلاث رؤوس",
+   "name_en": "Articulated hydra",
+   "category": "fidget",
+   "description_ar": "هيدرا بثلاث رقاب ورؤوس متحركة، ينطبع قطعة وحدة. التصميم: Benjamin — ترخيص CC BY-SA 4.0 (Printables).",
+   "tags": [
+    "ألعاب التوتر والألغاز",
+    "طوال السنة"
+   ],
+   "occasions": [
+    "everyday"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PLA Silk"
+   ],
+   "colors": [
+    {
+     "name_ar": "أخضر",
+     "hex": "#1E7B4F",
+     "image": "images/TL-304-c0.webp"
+    },
+    {
+     "name_ar": "أسود",
+     "hex": "#2B2F36",
+     "image": "images/TL-304-c1.webp"
+    },
+    {
+     "name_ar": "أحمر",
+     "hex": "#C0392B",
+     "image": "images/TL-304-c2.webp"
+    },
+    {
+     "name_ar": "ذهبي سيلك",
+     "hex": "#C9A54A",
+     "image": "images/TL-304-c3.webp"
+    },
+    {
+     "name_ar": "سماوي",
+     "hex": "#7FA7D6",
+     "image": "images/TL-304-c4.webp"
+    }
+   ],
+   "multicolor": false,
+   "dimensions_mm": [
+    150,
+    150,
+    28
+   ],
+   "weight_g": 66.4,
+   "print_time_min": 193,
+   "price_sar": 29,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-304-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "source": {
+    "type": "licensed",
+    "license": "CC BY-SA 4.0",
+    "author": "Benjamin",
+    "url": "https://www.printables.com/model/816298"
+   },
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 4,
+   "note_ar": null
+  },
+  {
+   "id": "TL-305",
+   "slug": "ext-slug",
+   "name_ar": "دودة مفصلية لطيفة",
+   "name_en": "Friendly articulated slug",
+   "category": "fidget",
+   "description_ar": "دودة مفصلية لطيفة تتلوى بين الأصابع، من أكثر الفدجت انتشارًا. التصميم: Copper Keep — ترخيص CC BY-SA 4.0 (Printables).",
+   "tags": [
+    "ألعاب التوتر والألغاز",
+    "طوال السنة"
+   ],
+   "occasions": [
+    "everyday"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PLA Silk"
+   ],
+   "colors": [
+    {
+     "name_ar": "وردي",
+     "hex": "#E8A0B4",
+     "image": "images/TL-305-c0.webp"
+    },
+    {
+     "name_ar": "سماوي",
+     "hex": "#7FA7D6",
+     "image": "images/TL-305-c1.webp"
+    },
+    {
+     "name_ar": "أخضر",
+     "hex": "#1E7B4F",
+     "image": "images/TL-305-c2.webp"
+    },
+    {
+     "name_ar": "بيج",
+     "hex": "#E8DCC4",
+     "image": "images/TL-305-c3.webp"
+    },
+    {
+     "name_ar": "ذهبي سيلك",
+     "hex": "#C9A54A",
+     "image": "images/TL-305-c4.webp"
+    }
+   ],
+   "multicolor": false,
+   "dimensions_mm": [
+    89,
+    24,
+    23
+   ],
+   "weight_g": 13.6,
+   "print_time_min": 50,
+   "price_sar": 11,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-305-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "source": {
+    "type": "licensed",
+    "license": "CC BY-SA 4.0",
+    "author": "Copper Keep",
+    "url": "https://www.printables.com/model/229666"
+   },
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 5,
+   "note_ar": null
+  },
+  {
+   "id": "TL-306",
+   "slug": "ext-snake",
+   "name_ar": "ثعبان مفصلي",
+   "name_en": "Articulated snake",
+   "category": "fidget",
+   "description_ar": "ثعبان مفصلي طويل يتحرك مثل الحقيقي، ينطبع جاهز. التصميم: TechnicaL — ترخيص CC BY 4.0 (Printables).",
+   "tags": [
+    "ألعاب التوتر والألغاز",
+    "طوال السنة"
+   ],
+   "occasions": [
+    "everyday"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PLA Silk"
+   ],
+   "colors": [
+    {
+     "name_ar": "أخضر",
+     "hex": "#1E7B4F",
+     "image": "images/TL-306-c0.webp"
+    },
+    {
+     "name_ar": "أسود",
+     "hex": "#2B2F36",
+     "image": "images/TL-306-c1.webp"
+    },
+    {
+     "name_ar": "أحمر",
+     "hex": "#C0392B",
+     "image": "images/TL-306-c2.webp"
+    },
+    {
+     "name_ar": "ذهبي سيلك",
+     "hex": "#C9A54A",
+     "image": "images/TL-306-c3.webp"
+    },
+    {
+     "name_ar": "رملي",
+     "hex": "#D9B98C",
+     "image": "images/TL-306-c4.webp"
+    }
+   ],
+   "multicolor": false,
+   "dimensions_mm": [
+    119,
+    146,
+    14
+   ],
+   "weight_g": 42.2,
+   "print_time_min": 132,
+   "price_sar": 20,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-306-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "source": {
+    "type": "licensed",
+    "license": "CC BY 4.0",
+    "author": "TechnicaL",
+    "url": "https://www.printables.com/model/195000"
+   },
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 6,
+   "note_ar": null
+  },
+  {
+   "id": "TL-307",
+   "slug": "ext-infinity-cube",
+   "name_ar": "مكعب لانهائي",
+   "name_en": "Fidget infinity cube",
+   "category": "fidget",
+   "description_ar": "مكعب ينطوي وينفتح بلا نهاية، ينطبع جاهز بمفصلاته. التصميم: Austin Vojta — ترخيص CC BY-SA 4.0 (Printables).",
+   "tags": [
+    "ألعاب التوتر والألغاز",
+    "طوال السنة"
+   ],
+   "occasions": [
+    "everyday"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PLA Silk"
+   ],
+   "colors": [
+    {
+     "name_ar": "أسود",
+     "hex": "#2B2F36",
+     "image": "images/TL-307-c0.webp"
+    },
+    {
+     "name_ar": "كحلي فاتح",
+     "hex": "#34557F",
+     "image": "images/TL-307-c1.webp"
+    },
+    {
+     "name_ar": "أحمر",
+     "hex": "#C0392B",
+     "image": "images/TL-307-c2.webp"
+    },
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-307-c3.webp"
+    },
+    {
+     "name_ar": "ذهبي سيلك",
+     "hex": "#C9A54A",
+     "image": "images/TL-307-c4.webp"
+    }
+   ],
+   "multicolor": false,
+   "dimensions_mm": [
+    81,
+    40,
+    20
+   ],
+   "weight_g": 31.1,
+   "print_time_min": 101,
+   "price_sar": 17,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-307-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "source": {
+    "type": "licensed",
+    "license": "CC BY-SA 4.0",
+    "author": "Austin Vojta",
+    "url": "https://www.printables.com/model/928"
+   },
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 7,
+   "note_ar": null
+  },
+  {
+   "id": "TL-308",
+   "slug": "ext-spiral-cone",
+   "name_ar": "مخروط حلزوني فدجت",
+   "name_en": "Spiral cone fidget",
+   "category": "fidget",
+   "description_ar": "قطعتين حلزونيتين تنزلق وحدة داخل الثانية بشكل مريح جدًا. التصميم: Krakka10 — ترخيص CC BY-SA 4.0 (Printables).",
+   "tags": [
+    "ألعاب التوتر والألغاز",
+    "طوال السنة"
+   ],
+   "occasions": [
+    "everyday"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PLA Silk"
+   ],
+   "colors": [
+    {
+     "name_ar": "كحلي فاتح",
+     "hex": "#34557F",
+     "image": "images/TL-308-c0.webp"
+    },
+    {
+     "name_ar": "ذهبي سيلك",
+     "hex": "#C9A54A",
+     "image": "images/TL-308-c1.webp"
+    },
+    {
+     "name_ar": "أسود",
+     "hex": "#2B2F36",
+     "image": "images/TL-308-c2.webp"
+    },
+    {
+     "name_ar": "سماوي",
+     "hex": "#7FA7D6",
+     "image": "images/TL-308-c3.webp"
+    },
+    {
+     "name_ar": "أخضر",
+     "hex": "#1E7B4F",
+     "image": "images/TL-308-c4.webp"
+    }
+   ],
+   "multicolor": false,
+   "dimensions_mm": [
+    80,
+    80,
+    110
+   ],
+   "weight_g": 99.7,
+   "print_time_min": 266,
+   "price_sar": 40,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-308-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "source": {
+    "type": "licensed",
+    "license": "CC BY-SA 4.0",
+    "author": "Krakka10",
+    "url": "https://www.printables.com/model/927393"
+   },
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 8,
+   "note_ar": null
+  },
+  {
+   "id": "TL-309",
+   "slug": "ext-gear-shift",
+   "name_ar": "فدجت عصا القير",
+   "name_en": "Gear shift fidget",
+   "category": "fidget",
+   "description_ar": "عصا قير صغيرة تتنقل بين الغيارات بصوت كليك، ينطبع جاهز. التصميم: Jerryie — ترخيص CC BY 4.0 (Printables).",
+   "tags": [
+    "ألعاب التوتر والألغاز",
+    "طوال السنة"
+   ],
+   "occasions": [
+    "everyday"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PLA Silk"
+   ],
+   "colors": [
+    {
+     "name_ar": "أسود",
+     "hex": "#2B2F36",
+     "image": "images/TL-309-c0.webp"
+    },
+    {
+     "name_ar": "فضي سيلك",
+     "hex": "#B8BEC6",
+     "image": "images/TL-309-c1.webp"
+    },
+    {
+     "name_ar": "أحمر",
+     "hex": "#C0392B",
+     "image": "images/TL-309-c2.webp"
+    },
+    {
+     "name_ar": "كحلي فاتح",
+     "hex": "#34557F",
+     "image": "images/TL-309-c3.webp"
+    }
+   ],
+   "multicolor": false,
+   "dimensions_mm": [
+    33,
+    33,
+    40
+   ],
+   "weight_g": 8.0,
+   "print_time_min": 32,
+   "price_sar": 10,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-309-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "source": {
+    "type": "licensed",
+    "license": "CC BY 4.0",
+    "author": "Jerryie",
+    "url": "https://www.printables.com/model/1340477"
+   },
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 9,
+   "note_ar": null
+  },
+  {
+   "id": "TL-310",
+   "slug": "ext-sphere-octahedron",
+   "name_ar": "كرة دوّارة داخل مجسم",
+   "name_en": "Spinning sphere in octahedron",
+   "category": "fidget",
+   "description_ar": "كرة تدور بحرية داخل مجسم هندسي، تنطبع جاهزة. التصميم: Endless Design Lab — ترخيص CC BY-SA 4.0 (Printables).",
+   "tags": [
+    "ألعاب التوتر والألغاز",
+    "طوال السنة"
+   ],
+   "occasions": [
+    "everyday"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PLA Silk"
+   ],
+   "colors": [
+    {
+     "name_ar": "ذهبي سيلك",
+     "hex": "#C9A54A",
+     "image": "images/TL-310-c0.webp"
+    },
+    {
+     "name_ar": "فضي سيلك",
+     "hex": "#B8BEC6",
+     "image": "images/TL-310-c1.webp"
+    },
+    {
+     "name_ar": "كحلي فاتح",
+     "hex": "#34557F",
+     "image": "images/TL-310-c2.webp"
+    },
+    {
+     "name_ar": "أسود",
+     "hex": "#2B2F36",
+     "image": "images/TL-310-c3.webp"
+    }
+   ],
+   "multicolor": false,
+   "dimensions_mm": [
+    50,
+    58,
+    42
+   ],
+   "weight_g": 22.8,
+   "print_time_min": 78,
+   "price_sar": 14,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-310-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "source": {
+    "type": "licensed",
+    "license": "CC BY-SA 4.0",
+    "author": "Endless Design Lab",
+    "url": "https://www.printables.com/model/1336609"
+   },
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 10,
+   "note_ar": null
+  },
+  {
+   "id": "TL-311",
+   "slug": "ext-rotating-rings",
+   "name_ar": "حلقات دوّارة",
+   "name_en": "Rotating rings toy",
+   "category": "kids",
+   "description_ar": "حلقات متداخلة تدور بحرية، تنطبع قطعة وحدة. محبوبة عند الصغار والكبار. التصميم: Marvin — ترخيص CC BY-SA 4.0 (Printables).",
+   "tags": [
+    "الأطفال والتعليم",
+    "طوال السنة"
+   ],
+   "occasions": [
+    "everyday"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PLA Silk"
+   ],
+   "colors": [
+    {
+     "name_ar": "سماوي",
+     "hex": "#7FA7D6",
+     "image": "images/TL-311-c0.webp"
+    },
+    {
+     "name_ar": "وردي",
+     "hex": "#E8A0B4",
+     "image": "images/TL-311-c1.webp"
+    },
+    {
+     "name_ar": "أخضر",
+     "hex": "#1E7B4F",
+     "image": "images/TL-311-c2.webp"
+    },
+    {
+     "name_ar": "ذهبي سيلك",
+     "hex": "#C9A54A",
+     "image": "images/TL-311-c3.webp"
+    },
+    {
+     "name_ar": "كحلي فاتح",
+     "hex": "#34557F",
+     "image": "images/TL-311-c4.webp"
+    }
+   ],
+   "multicolor": false,
+   "dimensions_mm": [
+    60,
+    60,
+    16
+   ],
+   "weight_g": 26.7,
+   "print_time_min": 89,
+   "price_sar": 15,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-311-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "source": {
+    "type": "licensed",
+    "license": "CC BY-SA 4.0",
+    "author": "Marvin",
+    "url": "https://www.printables.com/model/7876"
+   },
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 11,
+   "note_ar": null
+  },
+  {
+   "id": "TL-312",
+   "slug": "ext-cute-dino",
+   "name_ar": "ديناصور كيوت",
+   "name_en": "Cute stylized dinosaur",
+   "category": "kids",
+   "description_ar": "ديناصور كيوت مفصلي، رجوله ورقبته تتحرك. التصميم: BMoArtist — ترخيص CC BY 4.0 (Printables).",
+   "tags": [
+    "الأطفال والتعليم",
+    "طوال السنة"
+   ],
+   "occasions": [
+    "everyday"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PLA Silk"
+   ],
+   "colors": [
+    {
+     "name_ar": "أخضر",
+     "hex": "#1E7B4F",
+     "image": "images/TL-312-c0.webp"
+    },
+    {
+     "name_ar": "سماوي",
+     "hex": "#7FA7D6",
+     "image": "images/TL-312-c1.webp"
+    },
+    {
+     "name_ar": "وردي",
+     "hex": "#E8A0B4",
+     "image": "images/TL-312-c2.webp"
+    },
+    {
+     "name_ar": "بيج",
+     "hex": "#E8DCC4",
+     "image": "images/TL-312-c3.webp"
+    },
+    {
+     "name_ar": "أحمر",
+     "hex": "#C0392B",
+     "image": "images/TL-312-c4.webp"
+    }
+   ],
+   "multicolor": false,
+   "dimensions_mm": [
+    78,
+    254,
+    196
+   ],
+   "weight_g": 163.7,
+   "print_time_min": 381,
+   "price_sar": 60,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-312-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "source": {
+    "type": "licensed",
+    "license": "CC BY 4.0",
+    "author": "BMoArtist",
+    "url": "https://www.printables.com/model/489585"
+   },
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 12,
+   "note_ar": null
+  },
+  {
+   "id": "TL-313",
+   "slug": "ext-claw-grabber",
+   "name_ar": "ماسك ألعاب (مخلب)",
+   "name_en": "Claw grabber toy",
+   "category": "kids",
+   "description_ar": "مخلب بثلاث أصابع، تضغط المقبض ويمسك الأغراض. ينطبع جاهز بدون تركيب. التصميم: Cisco3D — ترخيص CC BY 4.0 (Printables).",
+   "tags": [
+    "الأطفال والتعليم",
+    "طوال السنة"
+   ],
+   "occasions": [
+    "everyday"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PLA Silk"
+   ],
+   "colors": [
+    {
+     "name_ar": "أحمر",
+     "hex": "#C0392B",
+     "image": "images/TL-313-c0.webp"
+    },
+    {
+     "name_ar": "سماوي",
+     "hex": "#7FA7D6",
+     "image": "images/TL-313-c1.webp"
+    },
+    {
+     "name_ar": "أخضر",
+     "hex": "#1E7B4F",
+     "image": "images/TL-313-c2.webp"
+    },
+    {
+     "name_ar": "كحلي فاتح",
+     "hex": "#34557F",
+     "image": "images/TL-313-c3.webp"
+    },
+    {
+     "name_ar": "وردي",
+     "hex": "#E8A0B4",
+     "image": "images/TL-313-c4.webp"
+    }
+   ],
+   "multicolor": false,
+   "dimensions_mm": [
+    103,
+    93,
+    12
+   ],
+   "weight_g": 26.2,
+   "print_time_min": 87,
+   "price_sar": 15,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-313-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "source": {
+    "type": "licensed",
+    "license": "CC BY 4.0",
+    "author": "Cisco3D",
+    "url": "https://www.printables.com/model/5895"
+   },
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 13,
+   "note_ar": null
+  },
+  {
+   "id": "TL-314",
+   "slug": "ext-dragon-skull",
+   "name_ar": "جمجمة تنين",
+   "name_en": "Dragon skull",
+   "category": "fantasy",
+   "description_ar": "جمجمة تنين بتفاصيل دقيقة جدًا، قطعة ديكور فخمة. التصميم: Printed Into Existence — ترخيص CC BY 4.0 (Printables).",
+   "tags": [
+    "فانتازيا وأفلام",
+    "طوال السنة"
+   ],
+   "occasions": [
+    "everyday"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PLA Silk"
+   ],
+   "colors": [
+    {
+     "name_ar": "عاجي",
+     "hex": "#E6DCC6",
+     "image": "images/TL-314-c0.webp"
+    },
+    {
+     "name_ar": "أسود",
+     "hex": "#2B2F36",
+     "image": "images/TL-314-c1.webp"
+    },
+    {
+     "name_ar": "برونزي",
+     "hex": "#7A5C3E",
+     "image": "images/TL-314-c2.webp"
+    },
+    {
+     "name_ar": "حجري",
+     "hex": "#CDBFA6",
+     "image": "images/TL-314-c3.webp"
+    },
+    {
+     "name_ar": "ذهبي سيلك",
+     "hex": "#C9A54A",
+     "image": "images/TL-314-c4.webp"
+    }
+   ],
+   "multicolor": false,
+   "dimensions_mm": [
+    186,
+    198,
+    137
+   ],
+   "weight_g": 245.4,
+   "print_time_min": 532,
+   "price_sar": 84,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-314-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "source": {
+    "type": "licensed",
+    "license": "CC BY 4.0",
+    "author": "Printed Into Existence",
+    "url": "https://www.printables.com/model/249411"
+   },
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 14,
+   "note_ar": null
+  },
+  {
+   "id": "TL-315",
+   "slug": "ext-viking-helmet",
+   "name_ar": "خوذة فايكنغ",
+   "name_en": "Viking helmet",
+   "category": "fantasy",
+   "description_ar": "خوذة فايكنغ بقرون، ديكور مكتبي. التصميم: MightyStudios — ترخيص ملكية عامة CC0 (Printables).",
+   "tags": [
+    "فانتازيا وأفلام",
+    "طوال السنة"
+   ],
+   "occasions": [
+    "everyday"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PLA Silk"
+   ],
+   "colors": [
+    {
+     "name_ar": "فضي سيلك",
+     "hex": "#B8BEC6",
+     "image": "images/TL-315-c0.webp"
+    },
+    {
+     "name_ar": "برونزي",
+     "hex": "#7A5C3E",
+     "image": "images/TL-315-c1.webp"
+    },
+    {
+     "name_ar": "أسود",
+     "hex": "#2B2F36",
+     "image": "images/TL-315-c2.webp"
+    },
+    {
+     "name_ar": "ذهبي سيلك",
+     "hex": "#C9A54A",
+     "image": "images/TL-315-c3.webp"
+    }
+   ],
+   "multicolor": false,
+   "dimensions_mm": [
+    208,
+    244,
+    131
+   ],
+   "weight_g": 267.3,
+   "print_time_min": 579,
+   "price_sar": 90,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-315-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "source": {
+    "type": "licensed",
+    "license": "CC0",
+    "author": "MightyStudios",
+    "url": "https://www.printables.com/model/534124"
+   },
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 15,
+   "note_ar": null
+  },
+  {
+   "id": "TL-316",
+   "slug": "ext-eiffel",
+   "name_ar": "مجسم برج إيفل",
+   "name_en": "Eiffel Tower model",
+   "category": "landmarks_models",
+   "description_ar": "مجسم برج إيفل بتفاصيل الشبك الحديدي. التصميم: Michal Fanta — ترخيص ملكية عامة CC0 (Printables).",
+   "tags": [
+    "معالم حول العالم: مجسمات",
+    "طوال السنة"
+   ],
+   "occasions": [
+    "everyday"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PLA Silk"
+   ],
+   "colors": [
+    {
+     "name_ar": "برونزي",
+     "hex": "#7A5C3E",
+     "image": "images/TL-316-c0.webp"
+    },
+    {
+     "name_ar": "أسود",
+     "hex": "#2B2F36",
+     "image": "images/TL-316-c1.webp"
+    },
+    {
+     "name_ar": "فضي سيلك",
+     "hex": "#B8BEC6",
+     "image": "images/TL-316-c2.webp"
+    },
+    {
+     "name_ar": "ذهبي سيلك",
+     "hex": "#C9A54A",
+     "image": "images/TL-316-c3.webp"
+    },
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-316-c4.webp"
+    }
+   ],
+   "multicolor": false,
+   "dimensions_mm": [
+    55,
+    55,
+    121
+   ],
+   "weight_g": 11.6,
+   "print_time_min": 43,
+   "price_sar": 10,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-316-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "source": {
+    "type": "licensed",
+    "license": "CC0",
+    "author": "Michal Fanta",
+    "url": "https://www.printables.com/model/572"
+   },
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 16,
+   "note_ar": null
+  },
+  {
+   "id": "TL-317",
+   "slug": "ext-statue-liberty",
+   "name_ar": "مجسم تمثال الحرية",
+   "name_en": "Statue of Liberty model",
+   "category": "landmarks_models",
+   "description_ar": "مجسم تمثال الحرية بتفاصيله. التصميم: The Kracken — ترخيص CC BY 4.0 (Printables).",
+   "tags": [
+    "معالم حول العالم: مجسمات",
+    "طوال السنة"
+   ],
+   "occasions": [
+    "everyday"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PLA Silk"
+   ],
+   "colors": [
+    {
+     "name_ar": "أخضر",
+     "hex": "#1E7B4F",
+     "image": "images/TL-317-c0.webp"
+    },
+    {
+     "name_ar": "حجري",
+     "hex": "#CDBFA6",
+     "image": "images/TL-317-c1.webp"
+    },
+    {
+     "name_ar": "برونزي",
+     "hex": "#7A5C3E",
+     "image": "images/TL-317-c2.webp"
+    },
+    {
+     "name_ar": "ذهبي سيلك",
+     "hex": "#C9A54A",
+     "image": "images/TL-317-c3.webp"
+    },
+    {
+     "name_ar": "فضي سيلك",
+     "hex": "#B8BEC6",
+     "image": "images/TL-317-c4.webp"
+    }
+   ],
+   "multicolor": false,
+   "dimensions_mm": [
+    71,
+    71,
+    235
+   ],
+   "weight_g": 61.7,
+   "print_time_min": 182,
+   "price_sar": 27,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-317-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "source": {
+    "type": "licensed",
+    "license": "CC BY 4.0",
+    "author": "The Kracken",
+    "url": "https://www.printables.com/model/31771"
+   },
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 17,
+   "note_ar": null
+  },
+  {
+   "id": "TL-318",
+   "slug": "ext-space-shuttle",
+   "name_ar": "مجسم مكوك فضاء",
+   "name_en": "Space shuttle model",
+   "category": "models_space",
+   "description_ar": "مجسم مكوك فضاء بتفاصيل البلاط الحراري. التصميم: Martin — ترخيص CC BY 4.0 (Printables).",
+   "tags": [
+    "مجسمات: كواكب وفضاء",
+    "طوال السنة"
+   ],
+   "occasions": [
+    "everyday"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PLA Silk"
+   ],
+   "colors": [
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-318-c0.webp"
+    },
+    {
+     "name_ar": "أسود",
+     "hex": "#2B2F36",
+     "image": "images/TL-318-c1.webp"
+    },
+    {
+     "name_ar": "فضي سيلك",
+     "hex": "#B8BEC6",
+     "image": "images/TL-318-c2.webp"
+    },
+    {
+     "name_ar": "كحلي فاتح",
+     "hex": "#34557F",
+     "image": "images/TL-318-c3.webp"
+    }
+   ],
+   "multicolor": false,
+   "dimensions_mm": [
+    280,
+    161,
+    107
+   ],
+   "weight_g": 283.5,
+   "print_time_min": 614,
+   "price_sar": 95,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-318-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "source": {
+    "type": "licensed",
+    "license": "CC BY 4.0",
+    "author": "Martin",
+    "url": "https://www.printables.com/model/628010"
+   },
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 18,
+   "note_ar": null
+  },
+  {
+   "id": "TL-319",
+   "slug": "ext-pirate-ship",
+   "name_ar": "مجسم سفينة قراصنة",
+   "name_en": "Pirate ship model",
+   "category": "models_ships",
+   "description_ar": "سفينة قراصنة بأشرعتها وصواريها. التصميم: SirPrintsALot — ترخيص ملكية عامة CC0 (Printables).",
+   "tags": [
+    "مجسمات: سفن بحرية",
+    "طوال السنة"
+   ],
+   "occasions": [
+    "everyday"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PLA Silk"
+   ],
+   "colors": [
+    {
+     "name_ar": "بني خشبي",
+     "hex": "#7A4E2D",
+     "image": "images/TL-319-c0.webp"
+    },
+    {
+     "name_ar": "أسود",
+     "hex": "#2B2F36",
+     "image": "images/TL-319-c1.webp"
+    },
+    {
+     "name_ar": "برونزي",
+     "hex": "#7A5C3E",
+     "image": "images/TL-319-c2.webp"
+    },
+    {
+     "name_ar": "أحمر",
+     "hex": "#C0392B",
+     "image": "images/TL-319-c3.webp"
+    }
+   ],
+   "multicolor": false,
+   "dimensions_mm": [
+    148,
+    76,
+    111
+   ],
+   "weight_g": 62.5,
+   "print_time_min": 184,
+   "price_sar": 28,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-319-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "source": {
+    "type": "licensed",
+    "license": "CC0",
+    "author": "SirPrintsALot",
+    "url": "https://www.printables.com/model/237085"
+   },
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 19,
+   "note_ar": null
+  },
+  {
+   "id": "TL-320",
+   "slug": "ext-engine-v6",
+   "name_ar": "مجسم محرك V6",
+   "name_en": "V6 engine block model",
+   "category": "models_cars",
+   "description_ar": "مجسم محرك V6 كبير بتفاصيله، قطعة عرض لعشاق السيارات. التصميم: Prusa Research — ترخيص GPL 2.0 (Printables).",
+   "tags": [
+    "مجسمات: سيارات",
+    "طوال السنة"
+   ],
+   "occasions": [
+    "everyday"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PLA Silk"
+   ],
+   "colors": [
+    {
+     "name_ar": "فضي سيلك",
+     "hex": "#B8BEC6",
+     "image": "images/TL-320-c0.webp"
+    },
+    {
+     "name_ar": "أسود",
+     "hex": "#2B2F36",
+     "image": "images/TL-320-c1.webp"
+    },
+    {
+     "name_ar": "أحمر",
+     "hex": "#C0392B",
+     "image": "images/TL-320-c2.webp"
+    },
+    {
+     "name_ar": "برونزي",
+     "hex": "#7A5C3E",
+     "image": "images/TL-320-c3.webp"
+    }
+   ],
+   "multicolor": false,
+   "dimensions_mm": [
+    283,
+    213,
+    174
+   ],
+   "weight_g": 1153.3,
+   "print_time_min": 2477,
+   "price_sar": 367,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-320-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "source": {
+    "type": "licensed",
+    "license": "GPL 2.0",
+    "author": "Prusa Research",
+    "url": "https://www.printables.com/model/555441"
+   },
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 20,
+   "note_ar": null
+  },
+  {
+   "id": "TL-321",
+   "slug": "ext-v8-engine",
+   "name_ar": "محرك V8 يطبع جاهز",
+   "name_en": "Print-in-place V8 engine",
+   "category": "models_cars",
+   "description_ar": "محرك V8 صغير ينطبع جاهز وأجزاؤه تتحرك. التصميم: SunShine — ترخيص CC BY 4.0 (Printables).",
+   "tags": [
+    "مجسمات: سيارات",
+    "طوال السنة"
+   ],
+   "occasions": [
+    "everyday"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PLA Silk"
+   ],
+   "colors": [
+    {
+     "name_ar": "فضي سيلك",
+     "hex": "#B8BEC6",
+     "image": "images/TL-321-c0.webp"
+    },
+    {
+     "name_ar": "أسود",
+     "hex": "#2B2F36",
+     "image": "images/TL-321-c1.webp"
+    },
+    {
+     "name_ar": "أحمر",
+     "hex": "#C0392B",
+     "image": "images/TL-321-c2.webp"
+    },
+    {
+     "name_ar": "ذهبي سيلك",
+     "hex": "#C9A54A",
+     "image": "images/TL-321-c3.webp"
+    }
+   ],
+   "multicolor": false,
+   "dimensions_mm": [
+    27,
+    40,
+    15
+   ],
+   "weight_g": 5.3,
+   "print_time_min": 23,
+   "price_sar": 10,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-321-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "source": {
+    "type": "licensed",
+    "license": "CC BY 4.0",
+    "author": "SunShine",
+    "url": "https://www.printables.com/model/212985"
+   },
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 21,
+   "note_ar": null
+  },
+  {
+   "id": "TL-322",
+   "slug": "ext-f35-phone",
+   "name_ar": "ستاند جوال بشكل طائرة F-35",
+   "name_en": "F-35 desk phone stand",
+   "category": "tech",
+   "description_ar": "ستاند جوال للمكتب بشكل طائرة مقاتلة. التصميم: Dallatorre — ترخيص CC BY-SA 4.0 (Printables).",
+   "tags": [
+    "الجوال والتقنية",
+    "طوال السنة"
+   ],
+   "occasions": [
+    "everyday"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PETG"
+   ],
+   "colors": [
+    {
+     "name_ar": "أسود",
+     "hex": "#2B2F36",
+     "image": "images/TL-322-c0.webp"
+    },
+    {
+     "name_ar": "فضي سيلك",
+     "hex": "#B8BEC6",
+     "image": "images/TL-322-c1.webp"
+    },
+    {
+     "name_ar": "كحلي فاتح",
+     "hex": "#34557F",
+     "image": "images/TL-322-c2.webp"
+    },
+    {
+     "name_ar": "زيتي",
+     "hex": "#4B5320",
+     "image": "images/TL-322-c3.webp"
+    }
+   ],
+   "multicolor": false,
+   "dimensions_mm": [
+    106,
+    124,
+    152
+   ],
+   "weight_g": 77.2,
+   "print_time_min": 218,
+   "price_sar": 32,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-322-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "source": {
+    "type": "licensed",
+    "license": "CC BY-SA 4.0",
+    "author": "Dallatorre",
+    "url": "https://www.printables.com/model/1046719"
+   },
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 22,
+   "note_ar": null
+  },
+  {
+   "id": "TL-323",
+   "slug": "ext-card-phone-stand",
+   "name_ar": "ستاند جوال بحجم البطاقة",
+   "name_en": "Credit-card phone stand",
+   "category": "tech",
+   "description_ar": "ستاند جوال رفيع بحجم البطاقة، يدخل في المحفظة وينفتح. التصميم: GiskardReventlov — ترخيص CC BY-SA 4.0 (Printables).",
+   "tags": [
+    "الجوال والتقنية",
+    "طوال السنة"
+   ],
+   "occasions": [
+    "everyday"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PETG"
+   ],
+   "colors": [
+    {
+     "name_ar": "أسود",
+     "hex": "#2B2F36",
+     "image": "images/TL-323-c0.webp"
+    },
+    {
+     "name_ar": "كحلي فاتح",
+     "hex": "#34557F",
+     "image": "images/TL-323-c1.webp"
+    },
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-323-c2.webp"
+    },
+    {
+     "name_ar": "ذهبي سيلك",
+     "hex": "#C9A54A",
+     "image": "images/TL-323-c3.webp"
+    }
+   ],
+   "multicolor": false,
+   "dimensions_mm": [
+    53,
+    84,
+    1
+   ],
+   "weight_g": 5.5,
+   "print_time_min": 24,
+   "price_sar": 10,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-323-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "source": {
+    "type": "licensed",
+    "license": "CC BY-SA 4.0",
+    "author": "GiskardReventlov",
+    "url": "https://www.printables.com/model/683312"
+   },
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 23,
+   "note_ar": null
+  },
+  {
+   "id": "TL-324",
+   "slug": "ext-keychain-phone-stand",
+   "name_ar": "ميدالية ستاند جوال",
+   "name_en": "Keychain phone stand",
+   "category": "tech",
+   "description_ar": "ميدالية مفاتيح تنفتح وتصير ستاند جوال. التصميم: Infill 3D — ترخيص CC BY 4.0 (Printables).",
+   "tags": [
+    "الجوال والتقنية",
+    "طوال السنة"
+   ],
+   "occasions": [
+    "everyday"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PETG"
+   ],
+   "colors": [
+    {
+     "name_ar": "أسود",
+     "hex": "#2B2F36",
+     "image": "images/TL-324-c0.webp"
+    },
+    {
+     "name_ar": "كحلي فاتح",
+     "hex": "#34557F",
+     "image": "images/TL-324-c1.webp"
+    },
+    {
+     "name_ar": "أحمر",
+     "hex": "#C0392B",
+     "image": "images/TL-324-c2.webp"
+    },
+    {
+     "name_ar": "سماوي",
+     "hex": "#7FA7D6",
+     "image": "images/TL-324-c3.webp"
+    },
+    {
+     "name_ar": "ذهبي سيلك",
+     "hex": "#C9A54A",
+     "image": "images/TL-324-c4.webp"
+    }
+   ],
+   "multicolor": false,
+   "dimensions_mm": [
+    70,
+    20,
+    4
+   ],
+   "weight_g": 3.6,
+   "print_time_min": 18,
+   "price_sar": 10,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-324-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "source": {
+    "type": "licensed",
+    "license": "CC BY 4.0",
+    "author": "Infill 3D",
+    "url": "https://www.printables.com/model/749005"
+   },
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 24,
+   "note_ar": null
+  },
+  {
+   "id": "TL-325",
+   "slug": "ext-tablet-stand",
+   "name_ar": "ستاند آيباد",
+   "name_en": "Tablet stand",
+   "category": "tech",
+   "description_ar": "ستاند للآيباد والتابلت بزاوية مريحة. التصميم: vilerage — ترخيص CC BY 4.0 (Printables).",
+   "tags": [
+    "الجوال والتقنية",
+    "طوال السنة"
+   ],
+   "occasions": [
+    "everyday"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PETG"
+   ],
+   "colors": [
+    {
+     "name_ar": "أسود",
+     "hex": "#2B2F36",
+     "image": "images/TL-325-c0.webp"
+    },
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-325-c1.webp"
+    },
+    {
+     "name_ar": "كحلي فاتح",
+     "hex": "#34557F",
+     "image": "images/TL-325-c2.webp"
+    },
+    {
+     "name_ar": "فضي سيلك",
+     "hex": "#B8BEC6",
+     "image": "images/TL-325-c3.webp"
+    }
+   ],
+   "multicolor": false,
+   "dimensions_mm": [
+    155,
+    110,
+    14
+   ],
+   "weight_g": 46.7,
+   "print_time_min": 144,
+   "price_sar": 22,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-325-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "source": {
+    "type": "licensed",
+    "license": "CC BY 4.0",
+    "author": "vilerage",
+    "url": "https://www.printables.com/model/376433"
+   },
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 25,
+   "note_ar": null
+  },
+  {
+   "id": "TL-326",
+   "slug": "ext-headphone-stand",
+   "name_ar": "ستاند سماعة",
+   "name_en": "Headphone stand",
+   "category": "gaming",
+   "description_ar": "ستاند سماعة رأس بتصميم انسيابي. التصميم: LordTalon34 — ترخيص CC BY-SA 4.0 (Printables).",
+   "tags": [
+    "القيمرز والشباب",
+    "طوال السنة"
+   ],
+   "occasions": [
+    "everyday"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PETG"
+   ],
+   "colors": [
+    {
+     "name_ar": "أسود",
+     "hex": "#2B2F36",
+     "image": "images/TL-326-c0.webp"
+    },
+    {
+     "name_ar": "كحلي فاتح",
+     "hex": "#34557F",
+     "image": "images/TL-326-c1.webp"
+    },
+    {
+     "name_ar": "أحمر",
+     "hex": "#C0392B",
+     "image": "images/TL-326-c2.webp"
+    },
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-326-c3.webp"
+    },
+    {
+     "name_ar": "فضي سيلك",
+     "hex": "#B8BEC6",
+     "image": "images/TL-326-c4.webp"
+    }
+   ],
+   "multicolor": false,
+   "dimensions_mm": [
+    192,
+    147,
+    236
+   ],
+   "weight_g": 92.2,
+   "print_time_min": 251,
+   "price_sar": 37,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-326-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "source": {
+    "type": "licensed",
+    "license": "CC BY-SA 4.0",
+    "author": "LordTalon34",
+    "url": "https://www.printables.com/model/179001"
+   },
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 26,
+   "note_ar": null
+  },
+  {
+   "id": "TL-327",
+   "slug": "ext-controller-stand",
+   "name_ar": "ستاند يد تحكم عام",
+   "name_en": "Universal controller stand",
+   "category": "gaming",
+   "description_ar": "ستاند يناسب أغلب أيادي التحكم (PS5 وXbox وغيرها). التصميم: Cade Wierck — ترخيص ملكية عامة CC0 (Printables).",
+   "tags": [
+    "القيمرز والشباب",
+    "طوال السنة"
+   ],
+   "occasions": [
+    "everyday"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PETG"
+   ],
+   "colors": [
+    {
+     "name_ar": "أسود",
+     "hex": "#2B2F36",
+     "image": "images/TL-327-c0.webp"
+    },
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-327-c1.webp"
+    },
+    {
+     "name_ar": "كحلي فاتح",
+     "hex": "#34557F",
+     "image": "images/TL-327-c2.webp"
+    },
+    {
+     "name_ar": "أحمر",
+     "hex": "#C0392B",
+     "image": "images/TL-327-c3.webp"
+    }
+   ],
+   "multicolor": false,
+   "dimensions_mm": [
+    86,
+    48,
+    74
+   ],
+   "weight_g": 38.7,
+   "print_time_min": 122,
+   "price_sar": 19,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-327-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "source": {
+    "type": "licensed",
+    "license": "CC0",
+    "author": "Cade Wierck",
+    "url": "https://www.printables.com/model/501176"
+   },
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 27,
+   "note_ar": null
+  },
+  {
+   "id": "TL-328",
+   "slug": "ext-ps5-mount",
+   "name_ar": "ستاند يد تحكم متوافق مع PS5",
+   "name_en": "Minimalist controller stand (PS5-compatible)",
+   "category": "gaming",
+   "description_ar": "ستاند بسيط وأنيق ليد التحكم، مقاسه متوافق مع يد PS5. التصميم: Hazzardness — ترخيص CC BY 4.0 (Printables).",
+   "tags": [
+    "القيمرز والشباب",
+    "طوال السنة"
+   ],
+   "occasions": [
+    "everyday"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PETG"
+   ],
+   "colors": [
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-328-c0.webp"
+    },
+    {
+     "name_ar": "أسود",
+     "hex": "#2B2F36",
+     "image": "images/TL-328-c1.webp"
+    },
+    {
+     "name_ar": "كحلي فاتح",
+     "hex": "#34557F",
+     "image": "images/TL-328-c2.webp"
+    },
+    {
+     "name_ar": "سماوي",
+     "hex": "#7FA7D6",
+     "image": "images/TL-328-c3.webp"
+    }
+   ],
+   "multicolor": false,
+   "dimensions_mm": [
+    177,
+    94,
+    73
+   ],
+   "weight_g": 108.6,
+   "print_time_min": 284,
+   "price_sar": 42,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-328-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "source": {
+    "type": "licensed",
+    "license": "CC BY 4.0",
+    "author": "Hazzardness",
+    "url": "https://www.printables.com/model/459406"
+   },
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 28,
+   "note_ar": null
+  },
+  {
+   "id": "TL-329",
+   "slug": "ext-deskmate",
+   "name_ar": "منظّم مكتب Deskmate",
+   "name_en": "Deskmate modular organizer",
+   "category": "desk",
+   "description_ar": "منظّم مكتب فيه مكان للجوال والأقلام وفلاشات USB. التصميم: 3DFORGE — ترخيص CC BY 4.0 (Printables).",
+   "tags": [
+    "المكتب والعمل",
+    "طوال السنة"
+   ],
+   "occasions": [
+    "everyday"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PETG"
+   ],
+   "colors": [
+    {
+     "name_ar": "أسود",
+     "hex": "#2B2F36",
+     "image": "images/TL-329-c0.webp"
+    },
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-329-c1.webp"
+    },
+    {
+     "name_ar": "كحلي فاتح",
+     "hex": "#34557F",
+     "image": "images/TL-329-c2.webp"
+    },
+    {
+     "name_ar": "بيج",
+     "hex": "#E8DCC4",
+     "image": "images/TL-329-c3.webp"
+    }
+   ],
+   "multicolor": false,
+   "dimensions_mm": [
+    180,
+    90,
+    118
+   ],
+   "weight_g": 114.2,
+   "print_time_min": 295,
+   "price_sar": 44,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-329-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "source": {
+    "type": "licensed",
+    "license": "CC BY 4.0",
+    "author": "3DFORGE",
+    "url": "https://www.printables.com/model/1352081"
+   },
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 29,
+   "note_ar": null
+  },
+  {
+   "id": "TL-330",
+   "slug": "ext-card-holder",
+   "name_ar": "ستاند كروت شخصية",
+   "name_en": "Business card holder",
+   "category": "shops",
+   "description_ar": "ستاند عرض للكروت الشخصية على الكاونتر. التصميم: LOJIKnREEZON — ترخيص CC BY 4.0 (Printables).",
+   "tags": [
+    "المحلات التجارية",
+    "طوال السنة"
+   ],
+   "occasions": [
+    "everyday"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PETG"
+   ],
+   "colors": [
+    {
+     "name_ar": "أسود",
+     "hex": "#2B2F36",
+     "image": "images/TL-330-c0.webp"
+    },
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-330-c1.webp"
+    },
+    {
+     "name_ar": "كحلي فاتح",
+     "hex": "#34557F",
+     "image": "images/TL-330-c2.webp"
+    },
+    {
+     "name_ar": "ذهبي سيلك",
+     "hex": "#C9A54A",
+     "image": "images/TL-330-c3.webp"
+    }
+   ],
+   "multicolor": false,
+   "dimensions_mm": [
+    97,
+    39,
+    47
+   ],
+   "weight_g": 25.5,
+   "print_time_min": 85,
+   "price_sar": 15,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-330-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "source": {
+    "type": "licensed",
+    "license": "CC BY 4.0",
+    "author": "LOJIKnREEZON",
+    "url": "https://www.printables.com/model/180328"
+   },
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 30,
+   "note_ar": null
+  },
+  {
    "id": "TL-056",
    "slug": "desk-name-plate",
    "name_ar": "لوحة اسم للمكتب",
@@ -166,7 +2291,7 @@
    "gallery": [],
    "price_from": false,
    "featured": true,
-   "rank": 15,
+   "rank": 31,
    "note_ar": null
   },
   {
@@ -228,7 +2353,7 @@
    "gallery": [],
    "price_from": false,
    "featured": false,
-   "rank": 66,
+   "rank": 32,
    "note_ar": null
   },
   {
@@ -289,7 +2414,7 @@
    "gallery": [],
    "price_from": false,
    "featured": false,
-   "rank": 67,
+   "rank": 33,
    "note_ar": null
   },
   {
@@ -350,7 +2475,7 @@
    "gallery": [],
    "price_from": false,
    "featured": true,
-   "rank": 16,
+   "rank": 34,
    "note_ar": null
   },
   {
@@ -412,7 +2537,7 @@
    "gallery": [],
    "price_from": false,
    "featured": false,
-   "rank": 69,
+   "rank": 35,
    "note_ar": null
   },
   {
@@ -474,7 +2599,7 @@
    "gallery": [],
    "price_from": false,
    "featured": false,
-   "rank": 70,
+   "rank": 36,
    "note_ar": null
   },
   {
@@ -542,7 +2667,7 @@
    "gallery": [],
    "price_from": false,
    "featured": false,
-   "rank": 71,
+   "rank": 37,
    "note_ar": null
   },
   {
@@ -603,7 +2728,7 @@
    "gallery": [],
    "price_from": false,
    "featured": false,
-   "rank": 73,
+   "rank": 38,
    "note_ar": null
   },
   {
@@ -665,7 +2790,7 @@
    "gallery": [],
    "price_from": false,
    "featured": false,
-   "rank": 74,
+   "rank": 39,
    "note_ar": null
   },
   {
@@ -731,7 +2856,7 @@
    "gallery": [],
    "price_from": false,
    "featured": true,
-   "rank": 17,
+   "rank": 40,
    "note_ar": null
   },
   {
@@ -793,7 +2918,7 @@
    "gallery": [],
    "price_from": false,
    "featured": false,
-   "rank": 75,
+   "rank": 41,
    "note_ar": null
   },
   {
@@ -855,7 +2980,7 @@
    "gallery": [],
    "price_from": false,
    "featured": false,
-   "rank": 76,
+   "rank": 42,
    "note_ar": null
   },
   {
@@ -912,7 +3037,7 @@
    "gallery": [],
    "price_from": false,
    "featured": false,
-   "rank": 77,
+   "rank": 43,
    "note_ar": null
   },
   {
@@ -969,7 +3094,7 @@
    "gallery": [],
    "price_from": false,
    "featured": false,
-   "rank": 78,
+   "rank": 44,
    "note_ar": null
   },
   {
@@ -1056,7 +3181,7 @@
    ],
    "price_from": true,
    "featured": true,
-   "rank": 101,
+   "rank": 45,
    "note_ar": "ستاند عام يتوافق مع يد PS5 وPS4 وXbox. ما عليه أسماء ألعاب ولا شعاراتها."
   },
   {
@@ -1123,7 +3248,7 @@
    "gallery": [],
    "price_from": true,
    "featured": false,
-   "rank": 147,
+   "rank": 46,
    "note_ar": "ستاند عام يتوافق مع يد PS5 وPS4 وXbox. ما عليه أسماء ألعاب ولا شعاراتها."
   },
   {
@@ -1190,7 +3315,7 @@
    "gallery": [],
    "price_from": true,
    "featured": true,
-   "rank": 102,
+   "rank": 47,
    "note_ar": null
   },
   {
@@ -1256,7 +3381,7 @@
    "gallery": [],
    "price_from": false,
    "featured": true,
-   "rank": 103,
+   "rank": 48,
    "note_ar": null
   },
   {
@@ -1318,7 +3443,7 @@
    "gallery": [],
    "price_from": false,
    "featured": false,
-   "rank": 148,
+   "rank": 49,
    "note_ar": null
   },
   {
@@ -1384,7 +3509,7 @@
    "gallery": [],
    "price_from": false,
    "featured": false,
-   "rank": 149,
+   "rank": 50,
    "note_ar": null
   },
   {
@@ -1441,7 +3566,7 @@
    "gallery": [],
    "price_from": false,
    "featured": false,
-   "rank": 150,
+   "rank": 51,
    "note_ar": null
   },
   {
@@ -1507,7 +3632,7 @@
    "gallery": [],
    "price_from": false,
    "featured": true,
-   "rank": 104,
+   "rank": 52,
    "note_ar": null
   },
   {
@@ -1568,7 +3693,7 @@
    "gallery": [],
    "price_from": false,
    "featured": true,
-   "rank": 105,
+   "rank": 53,
    "note_ar": null
   },
   {
@@ -1634,7 +3759,7 @@
    "gallery": [],
    "price_from": false,
    "featured": false,
-   "rank": 151,
+   "rank": 54,
    "note_ar": "يركب على المفاتيح الميكانيكية بنوع Cherry MX"
   },
   {
@@ -1700,7 +3825,7 @@
    "gallery": [],
    "price_from": false,
    "featured": true,
-   "rank": 106,
+   "rank": 55,
    "note_ar": null
   },
   {
@@ -1766,7 +3891,7 @@
    "gallery": [],
    "price_from": false,
    "featured": false,
-   "rank": 152,
+   "rank": 56,
    "note_ar": null
   },
   {
@@ -1828,7 +3953,7 @@
    "gallery": [],
    "price_from": false,
    "featured": false,
-   "rank": 153,
+   "rank": 57,
    "note_ar": null
   },
   {
@@ -1890,7 +4015,7 @@
    "gallery": [],
    "price_from": false,
    "featured": false,
-   "rank": 154,
+   "rank": 58,
    "note_ar": null
   },
   {
@@ -1947,7 +4072,7 @@
    "gallery": [],
    "price_from": false,
    "featured": false,
-   "rank": 155,
+   "rank": 59,
    "note_ar": null
   },
   {
@@ -2013,7 +4138,7 @@
    "gallery": [],
    "price_from": false,
    "featured": true,
-   "rank": 107,
+   "rank": 60,
    "note_ar": null
   },
   {
@@ -2079,7 +4204,7 @@
    "gallery": [],
    "price_from": false,
    "featured": false,
-   "rank": 156,
+   "rank": 61,
    "note_ar": null
   },
   {
@@ -2136,7 +4261,7 @@
    "gallery": [],
    "price_from": false,
    "featured": false,
-   "rank": 157,
+   "rank": 62,
    "note_ar": null
   },
   {
@@ -2197,7 +4322,7 @@
    "gallery": [],
    "price_from": false,
    "featured": false,
-   "rank": 158,
+   "rank": 63,
    "note_ar": null
   },
   {
@@ -2263,7 +4388,7 @@
    "gallery": [],
    "price_from": false,
    "featured": true,
-   "rank": 108,
+   "rank": 64,
    "note_ar": null
   },
   {
@@ -2324,7 +4449,7 @@
    "gallery": [],
    "price_from": false,
    "featured": false,
-   "rank": 159,
+   "rank": 65,
    "note_ar": null
   },
   {
@@ -2391,7 +4516,7 @@
    "gallery": [],
    "price_from": true,
    "featured": true,
-   "rank": 109,
+   "rank": 66,
    "note_ar": null
   },
   {
@@ -2458,7 +4583,7 @@
    "gallery": [],
    "price_from": true,
    "featured": true,
-   "rank": 110,
+   "rank": 67,
    "note_ar": "للمبات LED فقط (حتى 9 واط). يركب على دواية E27 العادية. من PETG أو PLA."
   },
   {
@@ -2520,7 +4645,7 @@
    "gallery": [],
    "price_from": false,
    "featured": true,
-   "rank": 111,
+   "rank": 68,
    "note_ar": "المقاسات: سويتش وOLED (242×102×13.9 مم) وسويتش 2 (272×116×13.9 مم)، وسماكة لين 20 مم مع الكفر"
   },
   {
@@ -2582,7 +4707,7 @@
    "gallery": [],
    "price_from": false,
    "featured": true,
-   "rank": 112,
+   "rank": 69,
    "note_ar": null
   },
   {
@@ -2654,7 +4779,7 @@
    "gallery": [],
    "price_from": false,
    "featured": true,
-   "rank": 122,
+   "rank": 70,
    "note_ar": "عرض 17 سم تقريبًا. تنطبع على ظهرها مع دعامات بسيطة تحت الكفرات. الأجزاء الملونة تنطبع لحالها وتتركب، عشان التفاصيل تطلع أنظف والسعر أقل."
   },
   {
@@ -2726,7 +4851,7 @@
    "gallery": [],
    "price_from": false,
    "featured": false,
-   "rank": 169,
+   "rank": 71,
    "note_ar": "الأجزاء الملونة تنطبع لحالها وتتركب، عشان التفاصيل تطلع أنظف والسعر أقل."
   },
   {
@@ -2797,7 +4922,7 @@
    "gallery": [],
    "price_from": false,
    "featured": false,
-   "rank": 170,
+   "rank": 72,
    "note_ar": "تجي مع خيط تعليق."
   },
   {
@@ -2858,7 +4983,7 @@
    "gallery": [],
    "price_from": false,
    "featured": false,
-   "rank": 171,
+   "rank": 73,
    "note_ar": null
   },
   {
@@ -2919,7 +5044,7 @@
    "gallery": [],
    "price_from": false,
    "featured": false,
-   "rank": 172,
+   "rank": 74,
    "note_ar": "يجي مع 3 قطع لباد. يناسب نفس فتحات حامل المكيف المغناطيسي."
   }
  ]
