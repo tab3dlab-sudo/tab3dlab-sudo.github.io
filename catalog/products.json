@@ -1,7 +1,7 @@
 {
  "version": 1,
  "currency": "SAR",
- "generated": "2026-12-12T11:45:33.116Z",
+ "generated": "2026-12-12T11:45:59.479Z",
  "categories": [
   {
    "id": "desk",
@@ -5146,7 +5146,7 @@
      "hex": "#828487"
     }
    ],
-   "image": null,
+   "image": "images/U-U-003-p0-mxkcmimy.jpg",
    "image_is_placeholder": false,
    "image_note_ar": null,
    "dimensions_mm": [
