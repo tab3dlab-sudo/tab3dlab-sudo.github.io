@@ -1,7 +1,7 @@
 {
  "version": 1,
  "currency": "SAR",
- "generated": "2026-12-12T12:05:03.089Z",
+ "generated": "2026-12-12T12:08:39.321Z",
  "categories": [
   {
    "id": "desk",
@@ -5257,6 +5257,43 @@
    ],
    "print_time_min": 7,
    "personalization": null,
+   "min_qty": 1,
+   "note_ar": null
+  },
+  {
+   "id": "U-007",
+   "rank": 999,
+   "name_ar": "شعار الفورمولا 1 (F1 Logo) مع القاعدة",
+   "category": "gaming",
+   "price_sar": 55,
+   "price_from": false,
+   "featured": false,
+   "description_ar": "مجسم شعار F1 الرسمي بتصميم انسيابي، يجي مدموج مع قاعدته الخاصة عشان يوقف بشكل ثابت ومرتب على المكتب أو الرف لعشاق السباقات والسرعة.",
+   "materials_allowed": [
+    "PLA"
+   ],
+   "material": "PLA",
+   "colors": [
+    {
+     "name_ar": "احمر و ابيض و اسود",
+     "hex": "#ff0000"
+    }
+   ],
+   "image": "images/U-U-007-p0-mxkdfnho.jpg",
+   "image_is_placeholder": false,
+   "image_note_ar": null,
+   "dimensions_mm": [
+    171,
+    47,
+    25
+   ],
+   "print_time_min": 5,
+   "personalization": {
+    "type": "text",
+    "label_ar": "الاسم",
+    "max_chars": 20,
+    "allow_images": false
+   },
    "min_qty": 1,
    "note_ar": null
   }
