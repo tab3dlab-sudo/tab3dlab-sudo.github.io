@@ -1,7 +1,7 @@
 {
  "version": 1,
  "currency": "SAR",
- "generated": "2026-12-12T11:45:59.479Z",
+ "generated": "2026-12-12T11:52:51.141Z",
  "categories": [
   {
    "id": "desk",
@@ -5187,6 +5187,43 @@
     4
    ],
    "print_time_min": 5,
+   "personalization": null,
+   "min_qty": 1,
+   "note_ar": null
+  },
+  {
+   "id": "U-005",
+   "rank": 999,
+   "name_ar": "شعار عائلة Stark",
+   "category": "cmxkc43y9",
+   "price_sar": 22,
+   "price_from": false,
+   "featured": false,
+   "description_ar": "مجسم شعار الذئب لعائلة ستارك من Game of Thrones. تفاصيله حادة وأنيقة، يضبط كتعليقة جدارية أو ديكور على الطاولة.",
+   "materials_allowed": [
+    "PLA",
+    "PLA Matte"
+   ],
+   "material": "PLA",
+   "colors": [
+    {
+     "name_ar": "أسود",
+     "hex": "#2B2F36"
+    },
+    {
+     "name_ar": "فضي",
+     "hex": "#8d8d86"
+    }
+   ],
+   "image": "images/U-U-005-p0-mxkcvbda.jpg",
+   "image_is_placeholder": false,
+   "image_note_ar": null,
+   "dimensions_mm": [
+    82,
+    65,
+    8
+   ],
+   "print_time_min": 1,
    "personalization": null,
    "min_qty": 1,
    "note_ar": null
