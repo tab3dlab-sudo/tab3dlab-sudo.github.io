@@ -14552,6 +14552,526 @@
    "note_ar": null
   },
   {
+   "id": "TL-474",
+   "slug": "region-qassim-basket",
+   "name_ar": "مجسم سلة الخوص بالتمر (القصيم)",
+   "name_en": "Qassim dates basket",
+   "category": "season_regions",
+   "description_ar": "سلة خوص بأحزمة ملوّنة مليانة تمر، رمز تمور القصيم. تصميم أصلي. منطقة القصيم. القطع الملوّنة تُطبع منفصلة وتُركّب يدويًا.",
+   "tags": [
+    "مناطق المملكة",
+    "يوم التأسيس",
+    "اليوم الوطني",
+    "طوال السنة",
+    "القصيم"
+   ],
+   "occasions": [
+    "founding_day",
+    "national_day",
+    "everyday"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA"
+   ],
+   "colors": [
+    {
+     "name_ar": "ألوان التصميم التراثية",
+     "hex": "#C8A165",
+     "image": "images/TL-474-c0.webp"
+    }
+   ],
+   "multicolor": true,
+   "assembled": true,
+   "dimensions_mm": [
+    103,
+    103,
+    61
+   ],
+   "weight_g": 88.2,
+   "print_time_min": 250,
+   "price_sar": 41,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-474-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 318,
+   "note_ar": null
+  },
+  {
+   "id": "TL-475",
+   "slug": "region-qassim-kc",
+   "name_ar": "ميدالية تمر القصيم",
+   "name_en": "Qassim dates keychain",
+   "category": "season_regions",
+   "description_ar": "ميدالية سلة خوص بالتمر مكتوب عليها «القصيم». تصميم أصلي. منطقة القصيم.",
+   "tags": [
+    "مناطق المملكة",
+    "يوم التأسيس",
+    "اليوم الوطني",
+    "طوال السنة",
+    "القصيم"
+   ],
+   "occasions": [
+    "founding_day",
+    "national_day",
+    "everyday"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA"
+   ],
+   "colors": [
+    {
+     "name_ar": "ألوان التصميم التراثية",
+     "hex": "#E8DCC4",
+     "image": "images/TL-475-c0.webp"
+    }
+   ],
+   "multicolor": true,
+   "assembled": false,
+   "dimensions_mm": [
+    52,
+    68,
+    4
+   ],
+   "weight_g": 19.8,
+   "print_time_min": 45,
+   "price_sar": 11,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-475-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 319,
+   "note_ar": null
+  },
+  {
+   "id": "TL-476",
+   "slug": "region-tabuk-disah",
+   "name_ar": "مجسم أعمدة وادي الديسة (تبوك)",
+   "name_en": "Wadi Disah pillars model",
+   "category": "season_regions",
+   "description_ar": "أعمدة صخرية رملية بطبقاتها ونخيل الوادي، مستوحاة من وادي الديسة. تصميم أصلي. منطقة تبوك. القطع الملوّنة تُطبع منفصلة وتُركّب يدويًا.",
+   "tags": [
+    "مناطق المملكة",
+    "يوم التأسيس",
+    "اليوم الوطني",
+    "طوال السنة",
+    "تبوك"
+   ],
+   "occasions": [
+    "founding_day",
+    "national_day",
+    "everyday"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA"
+   ],
+   "colors": [
+    {
+     "name_ar": "ألوان التصميم التراثية",
+     "hex": "#B5653A",
+     "image": "images/TL-476-c0.webp"
+    }
+   ],
+   "multicolor": true,
+   "assembled": true,
+   "dimensions_mm": [
+    152,
+    95,
+    136
+   ],
+   "weight_g": 94.3,
+   "print_time_min": 263,
+   "price_sar": 42,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-476-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 320,
+   "note_ar": null
+  },
+  {
+   "id": "TL-477",
+   "slug": "region-tabuk-kc",
+   "name_ar": "ميدالية وادي الديسة",
+   "name_en": "Wadi Disah keychain",
+   "category": "season_regions",
+   "description_ar": "ميدالية أعمدة الديسة الصخرية مع نخلة، مكتوب عليها «تبوك». تصميم أصلي. منطقة تبوك.",
+   "tags": [
+    "مناطق المملكة",
+    "يوم التأسيس",
+    "اليوم الوطني",
+    "طوال السنة",
+    "تبوك"
+   ],
+   "occasions": [
+    "founding_day",
+    "national_day",
+    "everyday"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA"
+   ],
+   "colors": [
+    {
+     "name_ar": "ألوان التصميم التراثية",
+     "hex": "#F0D9B8",
+     "image": "images/TL-477-c0.webp"
+    }
+   ],
+   "multicolor": true,
+   "assembled": false,
+   "dimensions_mm": [
+    55,
+    66,
+    4
+   ],
+   "weight_g": 24.8,
+   "print_time_min": 51,
+   "price_sar": 12,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-477-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "gallery": [],
+   "price_from": false,
+   "featured": false,
+   "rank": 321,
+   "note_ar": null
+  },
+  {
+   "id": "TL-478",
+   "slug": "region-baha-village",
+   "name_ar": "مجسم القرية الحجرية على الجبل الأبيض (الباحة)",
+   "name_en": "Al-Baha marble-hill village",
+   "category": "season_regions",
+   "description_ar": "قرية بيوت حجرية متدرجة على جبل أبيض مع نخيل، مستوحاة من قرية ذي عين. تصميم أصلي. منطقة الباحة. القطع الملوّنة تُطبع منفصلة وتُركّب يدويًا.",
+   "tags": [
+    "مناطق المملكة",
+    "يوم التأسيس",
+    "اليوم الوطني",
+    "طوال السنة",
+    "الباحة"
+   ],
+   "occasions": [
+    "founding_day",
+    "national_day",
+    "everyday"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA"
+   ],
+   "colors": [
+    {
+     "name_ar": "ألوان التصميم التراثية",
+     "hex": "#EDEBE6",
+     "image": "images/TL-478-c0.webp"
+    }
+   ],
+   "multicolor": true,
+   "assembled": true,
+   "dimensions_mm": [
+    139,
+    92,
+    84
+   ],
+   "weight_g": 102.8,
+   "print_time_min": 281,
+   "price_sar": 45,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-478-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 322,
+   "note_ar": null
+  },
+  {
+   "id": "TL-479",
+   "slug": "region-baha-kc",
+   "name_ar": "ميدالية القرية الحجرية",
+   "name_en": "Al-Baha village keychain",
+   "category": "season_regions",
+   "description_ar": "ميدالية بيوت حجرية متدرجة على جبل أبيض، مكتوب عليها «الباحة». تصميم أصلي. منطقة الباحة.",
+   "tags": [
+    "مناطق المملكة",
+    "يوم التأسيس",
+    "اليوم الوطني",
+    "طوال السنة",
+    "الباحة"
+   ],
+   "occasions": [
+    "founding_day",
+    "national_day",
+    "everyday"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA"
+   ],
+   "colors": [
+    {
+     "name_ar": "ألوان التصميم التراثية",
+     "hex": "#E8DCC4",
+     "image": "images/TL-479-c0.webp"
+    }
+   ],
+   "multicolor": true,
+   "assembled": false,
+   "dimensions_mm": [
+    54,
+    70,
+    4
+   ],
+   "weight_g": 26.1,
+   "print_time_min": 55,
+   "price_sar": 13,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-479-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "gallery": [],
+   "price_from": false,
+   "featured": false,
+   "rank": 323,
+   "note_ar": null
+  },
+  {
+   "id": "TL-480",
+   "slug": "region-jouf-castle",
+   "name_ar": "مجسم القلعة الحجرية (الجوف)",
+   "name_en": "Al-Jouf stone castle",
+   "category": "season_regions",
+   "description_ar": "قلعة حجرية بأبراج وشرفات ومزاغل على تلّة، مستوحاة من قلاع الجوف القديمة. تصميم أصلي. منطقة الجوف. القطع الملوّنة تُطبع منفصلة وتُركّب يدويًا.",
+   "tags": [
+    "مناطق المملكة",
+    "يوم التأسيس",
+    "اليوم الوطني",
+    "طوال السنة",
+    "الجوف"
+   ],
+   "occasions": [
+    "founding_day",
+    "national_day",
+    "everyday"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA"
+   ],
+   "colors": [
+    {
+     "name_ar": "ألوان التصميم التراثية",
+     "hex": "#C8B08A",
+     "image": "images/TL-480-c0.webp"
+    }
+   ],
+   "multicolor": true,
+   "assembled": true,
+   "dimensions_mm": [
+    141,
+    102,
+    80
+   ],
+   "weight_g": 97.2,
+   "print_time_min": 269,
+   "price_sar": 43,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-480-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 324,
+   "note_ar": null
+  },
+  {
+   "id": "TL-481",
+   "slug": "region-jouf-kc",
+   "name_ar": "ميدالية قلعة الجوف",
+   "name_en": "Al-Jouf castle keychain",
+   "category": "season_regions",
+   "description_ar": "ميدالية قلعة حجرية بأبراجها، مكتوب عليها «الجوف». تصميم أصلي. منطقة الجوف.",
+   "tags": [
+    "مناطق المملكة",
+    "يوم التأسيس",
+    "اليوم الوطني",
+    "طوال السنة",
+    "الجوف"
+   ],
+   "occasions": [
+    "founding_day",
+    "national_day",
+    "everyday"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA"
+   ],
+   "colors": [
+    {
+     "name_ar": "ألوان التصميم التراثية",
+     "hex": "#E8DCC4",
+     "image": "images/TL-481-c0.webp"
+    }
+   ],
+   "multicolor": true,
+   "assembled": false,
+   "dimensions_mm": [
+    56,
+    70,
+    4
+   ],
+   "weight_g": 21.4,
+   "print_time_min": 50,
+   "price_sar": 12,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-481-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "gallery": [],
+   "price_from": false,
+   "featured": false,
+   "rank": 325,
+   "note_ar": null
+  },
+  {
+   "id": "TL-482",
+   "slug": "region-north-truffles",
+   "name_ar": "مجسم طبق الفقع (الحدود الشمالية)",
+   "name_en": "Northern desert truffles tray",
+   "category": "season_regions",
+   "description_ar": "طبق خوص فيه حبات الفقع (الكمأة) على رمل البر، من أشهر خيرات الشمال. تصميم أصلي. منطقة الحدود الشمالية. القطع الملوّنة تُطبع منفصلة وتُركّب يدويًا.",
+   "tags": [
+    "مناطق المملكة",
+    "يوم التأسيس",
+    "اليوم الوطني",
+    "طوال السنة",
+    "الحدود الشمالية"
+   ],
+   "occasions": [
+    "founding_day",
+    "national_day",
+    "everyday"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA"
+   ],
+   "colors": [
+    {
+     "name_ar": "ألوان التصميم التراثية",
+     "hex": "#8A6A4A",
+     "image": "images/TL-482-c0.webp"
+    }
+   ],
+   "multicolor": true,
+   "assembled": true,
+   "dimensions_mm": [
+    131,
+    131,
+    29
+   ],
+   "weight_g": 75.2,
+   "print_time_min": 221,
+   "price_sar": 37,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-482-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "gallery": [],
+   "price_from": false,
+   "featured": false,
+   "rank": 326,
+   "note_ar": null
+  },
+  {
+   "id": "TL-483",
+   "slug": "region-north-kc",
+   "name_ar": "ميدالية الفقع",
+   "name_en": "Desert truffle keychain",
+   "category": "season_regions",
+   "description_ar": "ميدالية حبات الفقع مع عشب البر، مكتوب عليها «الحدود الشمالية». تصميم أصلي. منطقة الحدود الشمالية.",
+   "tags": [
+    "مناطق المملكة",
+    "يوم التأسيس",
+    "اليوم الوطني",
+    "طوال السنة",
+    "الحدود الشمالية"
+   ],
+   "occasions": [
+    "founding_day",
+    "national_day",
+    "everyday"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA"
+   ],
+   "colors": [
+    {
+     "name_ar": "ألوان التصميم التراثية",
+     "hex": "#E8DCC4",
+     "image": "images/TL-483-c0.webp"
+    }
+   ],
+   "multicolor": true,
+   "assembled": false,
+   "dimensions_mm": [
+    52,
+    60,
+    4
+   ],
+   "weight_g": 24.6,
+   "print_time_min": 50,
+   "price_sar": 12,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-483-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "gallery": [],
+   "price_from": false,
+   "featured": false,
+   "rank": 327,
+   "note_ar": null
+  },
+  {
    "id": "U-001",
    "rank": 999,
    "name_ar": "مجسم التنين Drogon",
