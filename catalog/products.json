@@ -28,6 +28,12 @@
    "icon": "palm"
   },
   {
+   "id": "season_regions",
+   "name_ar": "مناطق المملكة",
+   "name_en": "Saudi regions",
+   "icon": "palm"
+  },
+  {
    "id": "desk",
    "name_ar": "المكتب والعمل",
    "name_en": "Desk & office",
@@ -13608,6 +13614,942 @@
    "featured": false,
    "rank": 195,
    "note_ar": "يجي مع 3 قطع لباد. يناسب نفس فتحات حامل المكيف المغناطيسي."
+  },
+  {
+   "id": "TL-456",
+   "slug": "region-najdi-door",
+   "name_ar": "مجسم الباب النجدي",
+   "name_en": "Najdi door model",
+   "category": "season_regions",
+   "description_ar": "لوحة مكتب واقفة لباب نجدي خشبي بنقوش ذهبية، على جدار طيني بشرفات مثلثة. تصميم أصلي من طبع 3D لاب. منطقة نجد. القطع الملوّنة تُطبع منفصلة وتُركّب يدويًا.",
+   "tags": [
+    "مناطق المملكة",
+    "يوم التأسيس",
+    "اليوم الوطني",
+    "طوال السنة",
+    "نجد"
+   ],
+   "occasions": [
+    "founding_day",
+    "national_day",
+    "everyday"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA"
+   ],
+   "colors": [
+    {
+     "name_ar": "ألوان التصميم التراثية",
+     "hex": "#D9B98C",
+     "image": "images/TL-456-c0.webp"
+    }
+   ],
+   "multicolor": true,
+   "assembled": true,
+   "dimensions_mm": [
+    130,
+    40,
+    172
+   ],
+   "weight_g": 89.3,
+   "print_time_min": 267,
+   "price_sar": 41,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-456-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 300,
+   "note_ar": null
+  },
+  {
+   "id": "TL-457",
+   "slug": "region-najdi-door-kc",
+   "name_ar": "ميدالية الباب النجدي",
+   "name_en": "Najdi door keychain",
+   "category": "season_regions",
+   "description_ar": "ميدالية الباب النجدي بنقشته المثلثة، مكتوب عليها «نجد». تصميم أصلي. منطقة نجد.",
+   "tags": [
+    "مناطق المملكة",
+    "يوم التأسيس",
+    "اليوم الوطني",
+    "طوال السنة",
+    "نجد"
+   ],
+   "occasions": [
+    "founding_day",
+    "national_day",
+    "everyday"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA"
+   ],
+   "colors": [
+    {
+     "name_ar": "ألوان التصميم التراثية",
+     "hex": "#D9B98C",
+     "image": "images/TL-457-c0.webp"
+    }
+   ],
+   "multicolor": true,
+   "assembled": false,
+   "dimensions_mm": [
+    34,
+    66,
+    4
+   ],
+   "weight_g": 10.7,
+   "print_time_min": 26,
+   "price_sar": 10,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-457-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 301,
+   "note_ar": null
+  },
+  {
+   "id": "TL-458",
+   "slug": "region-mud-tower",
+   "name_ar": "مجسم البرج الطيني (الدرعية)",
+   "name_en": "Diriyah mud tower model",
+   "category": "season_regions",
+   "description_ar": "مجسم برج طيني بطراز الدرعية: شرفات نجدية، فتحات مثلثة وخشب بارز. تصميم أصلي مستوحى من العمارة النجدية. منطقة الرياض. القطع الملوّنة تُطبع منفصلة وتُركّب يدويًا.",
+   "tags": [
+    "مناطق المملكة",
+    "يوم التأسيس",
+    "اليوم الوطني",
+    "طوال السنة",
+    "الرياض"
+   ],
+   "occasions": [
+    "founding_day",
+    "national_day",
+    "everyday"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA"
+   ],
+   "colors": [
+    {
+     "name_ar": "ألوان التصميم التراثية",
+     "hex": "#C98A55",
+     "image": "images/TL-458-c0.webp"
+    }
+   ],
+   "multicolor": true,
+   "assembled": true,
+   "dimensions_mm": [
+    66,
+    66,
+    182
+   ],
+   "weight_g": 126.5,
+   "print_time_min": 326,
+   "price_sar": 52,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-458-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 302,
+   "note_ar": null
+  },
+  {
+   "id": "TL-459",
+   "slug": "region-mud-tower-kc",
+   "name_ar": "ميدالية برج الدرعية",
+   "name_en": "Diriyah tower keychain",
+   "category": "season_regions",
+   "description_ar": "ميدالية برج طيني نجدي مكتوب عليها «الدرعية». تصميم أصلي. منطقة الرياض.",
+   "tags": [
+    "مناطق المملكة",
+    "يوم التأسيس",
+    "اليوم الوطني",
+    "طوال السنة",
+    "الرياض"
+   ],
+   "occasions": [
+    "founding_day",
+    "national_day",
+    "everyday"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA"
+   ],
+   "colors": [
+    {
+     "name_ar": "ألوان التصميم التراثية",
+     "hex": "#D9B98C",
+     "image": "images/TL-459-c0.webp"
+    }
+   ],
+   "multicolor": true,
+   "assembled": false,
+   "dimensions_mm": [
+    36,
+    70,
+    4
+   ],
+   "weight_g": 12.2,
+   "print_time_min": 31,
+   "price_sar": 10,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-459-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "gallery": [],
+   "price_from": false,
+   "featured": false,
+   "rank": 303,
+   "note_ar": null
+  },
+  {
+   "id": "TL-460",
+   "slug": "region-sadu-panel",
+   "name_ar": "لوحة السدو على نول خشبي",
+   "name_en": "Sadu weave panel",
+   "category": "season_regions",
+   "description_ar": "لوحة نقش السدو الأحمر بالأبيض والأسود على نول خشبي، تنحط على المكتب أو الرف. تصميم أصلي. منطقة حائل. القطع الملوّنة تُطبع منفصلة وتُركّب يدويًا.",
+   "tags": [
+    "مناطق المملكة",
+    "يوم التأسيس",
+    "اليوم الوطني",
+    "طوال السنة",
+    "حائل"
+   ],
+   "occasions": [
+    "founding_day",
+    "national_day",
+    "everyday"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA"
+   ],
+   "colors": [
+    {
+     "name_ar": "ألوان التصميم التراثية",
+     "hex": "#C0392B",
+     "image": "images/TL-460-c0.webp"
+    }
+   ],
+   "multicolor": true,
+   "assembled": true,
+   "dimensions_mm": [
+    142,
+    46,
+    119
+   ],
+   "weight_g": 53.4,
+   "print_time_min": 168,
+   "price_sar": 30,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-460-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 304,
+   "note_ar": null
+  },
+  {
+   "id": "TL-461",
+   "slug": "region-sadu-kc",
+   "name_ar": "ميدالية السدو",
+   "name_en": "Sadu keychain",
+   "category": "season_regions",
+   "description_ar": "ميدالية بنقش السدو مكتوب عليها «حائل». تصميم أصلي. منطقة حائل.",
+   "tags": [
+    "مناطق المملكة",
+    "يوم التأسيس",
+    "اليوم الوطني",
+    "طوال السنة",
+    "حائل"
+   ],
+   "occasions": [
+    "founding_day",
+    "national_day",
+    "everyday"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA"
+   ],
+   "colors": [
+    {
+     "name_ar": "ألوان التصميم التراثية",
+     "hex": "#C0392B",
+     "image": "images/TL-461-c0.webp"
+    }
+   ],
+   "multicolor": true,
+   "assembled": false,
+   "dimensions_mm": [
+    40,
+    56,
+    4
+   ],
+   "weight_g": 16.2,
+   "print_time_min": 34,
+   "price_sar": 10,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-461-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 305,
+   "note_ar": null
+  },
+  {
+   "id": "TL-462",
+   "slug": "region-roshan-house",
+   "name_ar": "مجسم بيت الرواشين (جدة التاريخية)",
+   "name_en": "Historic Jeddah roshan house",
+   "category": "season_regions",
+   "description_ar": "بيت حجازي أبيض برواشين خشبية بطراز جدة التاريخية. تصميم أصلي. منطقة مكة المكرمة. القطع الملوّنة تُطبع منفصلة وتُركّب يدويًا.",
+   "tags": [
+    "مناطق المملكة",
+    "يوم التأسيس",
+    "اليوم الوطني",
+    "طوال السنة",
+    "مكة المكرمة"
+   ],
+   "occasions": [
+    "founding_day",
+    "national_day",
+    "everyday"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA"
+   ],
+   "colors": [
+    {
+     "name_ar": "ألوان التصميم التراثية",
+     "hex": "#FFFFFF",
+     "image": "images/TL-462-c0.webp"
+    }
+   ],
+   "multicolor": true,
+   "assembled": true,
+   "dimensions_mm": [
+    90,
+    69,
+    160
+   ],
+   "weight_g": 179.6,
+   "print_time_min": 414,
+   "price_sar": 67,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-462-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 306,
+   "note_ar": null
+  },
+  {
+   "id": "TL-463",
+   "slug": "region-roshan-kc",
+   "name_ar": "ميدالية الروشان",
+   "name_en": "Roshan keychain",
+   "category": "season_regions",
+   "description_ar": "ميدالية روشان حجازي مكتوب عليها «جدة التاريخية». تصميم أصلي. منطقة مكة المكرمة.",
+   "tags": [
+    "مناطق المملكة",
+    "يوم التأسيس",
+    "اليوم الوطني",
+    "طوال السنة",
+    "مكة المكرمة"
+   ],
+   "occasions": [
+    "founding_day",
+    "national_day",
+    "everyday"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA"
+   ],
+   "colors": [
+    {
+     "name_ar": "ألوان التصميم التراثية",
+     "hex": "#FFFFFF",
+     "image": "images/TL-463-c0.webp"
+    }
+   ],
+   "multicolor": true,
+   "assembled": false,
+   "dimensions_mm": [
+    42,
+    66,
+    4
+   ],
+   "weight_g": 12.2,
+   "print_time_min": 31,
+   "price_sar": 10,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-463-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "gallery": [],
+   "price_from": false,
+   "featured": false,
+   "rank": 307,
+   "note_ar": null
+  },
+  {
+   "id": "TL-464",
+   "slug": "region-hegra-tomb",
+   "name_ar": "مجسم واجهة الحِجر (العلا)",
+   "name_en": "Hegra facade model",
+   "category": "season_regions",
+   "description_ar": "صخرة منحوت فيها واجهة نبطية بدرجات علوية، مستوحاة من مدافن الحِجر في العلا. تصميم أصلي. منطقة المدينة المنورة. القطع الملوّنة تُطبع منفصلة وتُركّب يدويًا.",
+   "tags": [
+    "مناطق المملكة",
+    "يوم التأسيس",
+    "اليوم الوطني",
+    "طوال السنة",
+    "المدينة المنورة"
+   ],
+   "occasions": [
+    "founding_day",
+    "national_day",
+    "everyday"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA"
+   ],
+   "colors": [
+    {
+     "name_ar": "ألوان التصميم التراثية",
+     "hex": "#C98A55",
+     "image": "images/TL-464-c0.webp"
+    }
+   ],
+   "multicolor": true,
+   "assembled": true,
+   "dimensions_mm": [
+    116,
+    72,
+    100
+   ],
+   "weight_g": 94.6,
+   "print_time_min": 264,
+   "price_sar": 43,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-464-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 308,
+   "note_ar": null
+  },
+  {
+   "id": "TL-465",
+   "slug": "region-hegra-kc",
+   "name_ar": "ميدالية الحِجر",
+   "name_en": "Hegra keychain",
+   "category": "season_regions",
+   "description_ar": "ميدالية واجهة نبطية مكتوب عليها «العلا». تصميم أصلي. منطقة المدينة المنورة.",
+   "tags": [
+    "مناطق المملكة",
+    "يوم التأسيس",
+    "اليوم الوطني",
+    "طوال السنة",
+    "المدينة المنورة"
+   ],
+   "occasions": [
+    "founding_day",
+    "national_day",
+    "everyday"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA"
+   ],
+   "colors": [
+    {
+     "name_ar": "ألوان التصميم التراثية",
+     "hex": "#E8DCC4",
+     "image": "images/TL-465-c0.webp"
+    }
+   ],
+   "multicolor": true,
+   "assembled": false,
+   "dimensions_mm": [
+    40,
+    72,
+    4
+   ],
+   "weight_g": 24.7,
+   "print_time_min": 51,
+   "price_sar": 12,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-465-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "gallery": [],
+   "price_from": false,
+   "featured": false,
+   "rank": 309,
+   "note_ar": null
+  },
+  {
+   "id": "TL-466",
+   "slug": "region-palm-bookend",
+   "name_ar": "مجسم نخلة الأحساء",
+   "name_en": "Al-Ahsa palm model",
+   "category": "season_regions",
+   "description_ar": "نخلة بعذوق تمر ذهبية على قاعدة رملية، رمز واحة الأحساء. تصميم أصلي. منطقة الشرقية. القطع الملوّنة تُطبع منفصلة وتُركّب يدويًا.",
+   "tags": [
+    "مناطق المملكة",
+    "يوم التأسيس",
+    "اليوم الوطني",
+    "طوال السنة",
+    "الشرقية"
+   ],
+   "occasions": [
+    "founding_day",
+    "national_day",
+    "everyday"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA"
+   ],
+   "colors": [
+    {
+     "name_ar": "ألوان التصميم التراثية",
+     "hex": "#1E7B4F",
+     "image": "images/TL-466-c0.webp"
+    }
+   ],
+   "multicolor": true,
+   "assembled": true,
+   "dimensions_mm": [
+    133,
+    92,
+    160
+   ],
+   "weight_g": 46.1,
+   "print_time_min": 150,
+   "price_sar": 28,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-466-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "gallery": [],
+   "price_from": false,
+   "featured": false,
+   "rank": 310,
+   "note_ar": null
+  },
+  {
+   "id": "TL-467",
+   "slug": "region-palm-kc",
+   "name_ar": "ميدالية نخلة الأحساء",
+   "name_en": "Al-Ahsa palm keychain",
+   "category": "season_regions",
+   "description_ar": "ميدالية نخلة بتمر مكتوب عليها «الأحساء». تصميم أصلي. منطقة الشرقية.",
+   "tags": [
+    "مناطق المملكة",
+    "يوم التأسيس",
+    "اليوم الوطني",
+    "طوال السنة",
+    "الشرقية"
+   ],
+   "occasions": [
+    "founding_day",
+    "national_day",
+    "everyday"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA"
+   ],
+   "colors": [
+    {
+     "name_ar": "ألوان التصميم التراثية",
+     "hex": "#D9B98C",
+     "image": "images/TL-467-c0.webp"
+    }
+   ],
+   "multicolor": true,
+   "assembled": false,
+   "dimensions_mm": [
+    48,
+    64,
+    4
+   ],
+   "weight_g": 17.4,
+   "print_time_min": 37,
+   "price_sar": 10,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-467-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "gallery": [],
+   "price_from": false,
+   "featured": false,
+   "rank": 311,
+   "note_ar": null
+  },
+  {
+   "id": "TL-468",
+   "slug": "region-asir-house",
+   "name_ar": "مجسم البيت العسيري",
+   "name_en": "Asiri stone house",
+   "category": "season_regions",
+   "description_ar": "برج حجري عسيري بأحزمة الرقف ونوافذ بيضاء وباب ملوّن. تصميم أصلي. منطقة عسير. القطع الملوّنة تُطبع منفصلة وتُركّب يدويًا.",
+   "tags": [
+    "مناطق المملكة",
+    "يوم التأسيس",
+    "اليوم الوطني",
+    "طوال السنة",
+    "عسير"
+   ],
+   "occasions": [
+    "founding_day",
+    "national_day",
+    "everyday"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA"
+   ],
+   "colors": [
+    {
+     "name_ar": "ألوان التصميم التراثية",
+     "hex": "#8C7B68",
+     "image": "images/TL-468-c0.webp"
+    }
+   ],
+   "multicolor": true,
+   "assembled": true,
+   "dimensions_mm": [
+    72,
+    72,
+    162
+   ],
+   "weight_g": 154.5,
+   "print_time_min": 395,
+   "price_sar": 61,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-468-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 312,
+   "note_ar": null
+  },
+  {
+   "id": "TL-469",
+   "slug": "region-qatt-kc",
+   "name_ar": "ميدالية القط العسيري",
+   "name_en": "Al-Qatt Asiri keychain",
+   "category": "season_regions",
+   "description_ar": "ميدالية بألوان ونقوش القط العسيري مكتوب عليها «عسير». تصميم أصلي. منطقة عسير.",
+   "tags": [
+    "مناطق المملكة",
+    "يوم التأسيس",
+    "اليوم الوطني",
+    "طوال السنة",
+    "عسير"
+   ],
+   "occasions": [
+    "founding_day",
+    "national_day",
+    "everyday"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA"
+   ],
+   "colors": [
+    {
+     "name_ar": "ألوان التصميم التراثية",
+     "hex": "#FFFFFF",
+     "image": "images/TL-469-c0.webp"
+    }
+   ],
+   "multicolor": true,
+   "assembled": false,
+   "dimensions_mm": [
+    40,
+    56,
+    4
+   ],
+   "weight_g": 22.2,
+   "print_time_min": 43,
+   "price_sar": 12,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-469-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 313,
+   "note_ar": null
+  },
+  {
+   "id": "TL-470",
+   "slug": "region-jazan-huts",
+   "name_ar": "مجسم العشش التهامية",
+   "name_en": "Tihama huts model",
+   "category": "season_regions",
+   "description_ar": "عشتان تهاميتان بسقف القش وسياج خشبي، من تراث جازان. تصميم أصلي. منطقة جازان. القطع الملوّنة تُطبع منفصلة وتُركّب يدويًا.",
+   "tags": [
+    "مناطق المملكة",
+    "يوم التأسيس",
+    "اليوم الوطني",
+    "طوال السنة",
+    "جازان"
+   ],
+   "occasions": [
+    "founding_day",
+    "national_day",
+    "everyday"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA"
+   ],
+   "colors": [
+    {
+     "name_ar": "ألوان التصميم التراثية",
+     "hex": "#D9B98C",
+     "image": "images/TL-470-c0.webp"
+    }
+   ],
+   "multicolor": true,
+   "assembled": true,
+   "dimensions_mm": [
+    176,
+    120,
+    116
+   ],
+   "weight_g": 133.4,
+   "print_time_min": 339,
+   "price_sar": 54,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-470-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "gallery": [],
+   "price_from": false,
+   "featured": false,
+   "rank": 314,
+   "note_ar": null
+  },
+  {
+   "id": "TL-471",
+   "slug": "region-hut-kc",
+   "name_ar": "ميدالية العشة التهامية",
+   "name_en": "Tihama hut keychain",
+   "category": "season_regions",
+   "description_ar": "ميدالية عشة تهامية مكتوب عليها «جازان». تصميم أصلي. منطقة جازان.",
+   "tags": [
+    "مناطق المملكة",
+    "يوم التأسيس",
+    "اليوم الوطني",
+    "طوال السنة",
+    "جازان"
+   ],
+   "occasions": [
+    "founding_day",
+    "national_day",
+    "everyday"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA"
+   ],
+   "colors": [
+    {
+     "name_ar": "ألوان التصميم التراثية",
+     "hex": "#E8DCC4",
+     "image": "images/TL-471-c0.webp"
+    }
+   ],
+   "multicolor": true,
+   "assembled": false,
+   "dimensions_mm": [
+    50,
+    66,
+    4
+   ],
+   "weight_g": 17.7,
+   "print_time_min": 38,
+   "price_sar": 10,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-471-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "gallery": [],
+   "price_from": false,
+   "featured": false,
+   "rank": 315,
+   "note_ar": null
+  },
+  {
+   "id": "TL-472",
+   "slug": "region-najran-house",
+   "name_ar": "مجسم القصر الطيني النجراني",
+   "name_en": "Najran mud house",
+   "category": "season_regions",
+   "description_ar": "بيت طيني متدرّج بأحزمة وإطارات بيضاء على طراز نجران. تصميم أصلي. منطقة نجران. القطع الملوّنة تُطبع منفصلة وتُركّب يدويًا.",
+   "tags": [
+    "مناطق المملكة",
+    "يوم التأسيس",
+    "اليوم الوطني",
+    "طوال السنة",
+    "نجران"
+   ],
+   "occasions": [
+    "founding_day",
+    "national_day",
+    "everyday"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA"
+   ],
+   "colors": [
+    {
+     "name_ar": "ألوان التصميم التراثية",
+     "hex": "#B5763F",
+     "image": "images/TL-472-c0.webp"
+    }
+   ],
+   "multicolor": true,
+   "assembled": true,
+   "dimensions_mm": [
+    74,
+    65,
+    173
+   ],
+   "weight_g": 126.9,
+   "print_time_min": 342,
+   "price_sar": 52,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-472-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 316,
+   "note_ar": null
+  },
+  {
+   "id": "TL-473",
+   "slug": "region-najran-kc",
+   "name_ar": "ميدالية نجران",
+   "name_en": "Najran keychain",
+   "category": "season_regions",
+   "description_ar": "ميدالية القصر الطيني النجراني مكتوب عليها «نجران». تصميم أصلي. منطقة نجران.",
+   "tags": [
+    "مناطق المملكة",
+    "يوم التأسيس",
+    "اليوم الوطني",
+    "طوال السنة",
+    "نجران"
+   ],
+   "occasions": [
+    "founding_day",
+    "national_day",
+    "everyday"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA"
+   ],
+   "colors": [
+    {
+     "name_ar": "ألوان التصميم التراثية",
+     "hex": "#E8DCC4",
+     "image": "images/TL-473-c0.webp"
+    }
+   ],
+   "multicolor": true,
+   "assembled": false,
+   "dimensions_mm": [
+    36,
+    72,
+    4
+   ],
+   "weight_g": 17.9,
+   "print_time_min": 39,
+   "price_sar": 10,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-473-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "gallery": [],
+   "price_from": false,
+   "featured": false,
+   "rank": 317,
+   "note_ar": null
   },
   {
    "id": "U-001",

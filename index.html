@@ -616,7 +616,7 @@ const save=()=>{try{localStorage.setItem("t3d-cart",JSON.stringify(cart))}catch(
 const fileStore={F:[],I:[]};
 
 /* shop */
-const GROUPS={seasons:{name_ar:"المواسم",cats:{season_ramadan:"رمضان والإضاءة",season_eid:"العيد والتوزيعات",season_hosting:"ضيافة المواسم",season_national:"يوم التأسيس واليوم الوطني"}},landmarks:{name_ar:"معالم حول العالم",cats:{landmarks_models:"مجسمات",landmarks_keychains:"ميداليات"}}};
+const GROUPS={seasons:{name_ar:"المواسم",cats:{season_ramadan:"رمضان والإضاءة",season_eid:"العيد والتوزيعات",season_hosting:"ضيافة المواسم",season_national:"يوم التأسيس واليوم الوطني",season_regions:"مناطق المملكة"}},landmarks:{name_ar:"معالم حول العالم",cats:{landmarks_models:"مجسمات",landmarks_keychains:"ميداليات"}}};
 const groupOf=id=>Object.keys(GROUPS).find(g=>id in GROUPS[g].cats);
 const hasP=id=>DATA.products.some(p=>p.category===id&&!p.hidden);
 function catBlocks(){const out=[],seen=new Set();for(const c of DATA.categories){if(!hasP(c.id))continue;const g=groupOf(c.id);if(!g){out.push(c);continue}if(seen.has(g))continue;seen.add(g);out.push({id:g,name_ar:GROUPS[g].name_ar,group:true})}return out}
