@@ -34,6 +34,42 @@
    "icon": "palm"
   },
   {
+   "id": "season_graduation",
+   "name_ar": "التخرج",
+   "name_en": "Graduation",
+   "icon": "cap"
+  },
+  {
+   "id": "season_school",
+   "name_ar": "العودة للمدارس",
+   "name_en": "Back to school",
+   "icon": "pencil"
+  },
+  {
+   "id": "season_summer",
+   "name_ar": "الصيف والإجازة",
+   "name_en": "Summer",
+   "icon": "sun"
+  },
+  {
+   "id": "season_wedding",
+   "name_ar": "الزواج والمناسبات",
+   "name_en": "Weddings & engagements",
+   "icon": "heart"
+  },
+  {
+   "id": "season_baby",
+   "name_ar": "المواليد",
+   "name_en": "Newborn",
+   "icon": "baby"
+  },
+  {
+   "id": "season_gifts",
+   "name_ar": "يوم الأم والهدايا",
+   "name_en": "Mother's day & gifts",
+   "icon": "gift"
+  },
+  {
    "id": "desk",
    "name_ar": "المكتب والعمل",
    "name_en": "Desk & office",
@@ -15891,6 +15927,475 @@
    "price_from": false,
    "featured": true,
    "rank": 16,
+   "note_ar": null
+  },
+  {
+   "id": "TL-496",
+   "slug": "favor-grad-cap-kc",
+   "name_ar": "ميدالية قبعة التخرج بالاسم والسنة",
+   "name_en": "Graduation cap name keychain",
+   "category": "season_graduation",
+   "description_ar": "ميدالية قبعة تخرج بشرّابة ذهبية، وتحتها اسم الخريج/الخريجة والسنة. توزيعة تخرج مميزة. تصميم أصلي. التوزيعات تُطلب بالحبة، أقل كمية 10 حبات.",
+   "tags": [
+    "التوزيعات",
+    "تخرج",
+    "ميداليات"
+   ],
+   "occasions": [
+    "graduation"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA"
+   ],
+   "colors": [
+    {
+     "name_ar": "أسود",
+     "hex": "#2B2F36",
+     "image": "images/TL-496-c0.webp"
+    },
+    {
+     "name_ar": "كحلي فاتح",
+     "hex": "#34557F",
+     "image": "images/TL-496-c1.webp"
+    },
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-496-c2.webp"
+    },
+    {
+     "name_ar": "كحلي غامق",
+     "hex": "#16263F",
+     "image": "images/TL-496-c3.webp"
+    }
+   ],
+   "multicolor": true,
+   "assembled": false,
+   "dimensions_mm": [
+    46,
+    47,
+    4
+   ],
+   "weight_g": 5.6,
+   "print_time_min": 19,
+   "price_sar": 3,
+   "min_qty": 10,
+   "unit_ar": "حبة",
+   "personalization": {
+    "type": "text",
+    "label_ar": "الاسم والسنة",
+    "max_chars": 12
+   },
+   "image": "images/TL-496-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 17,
+   "note_ar": null
+  },
+  {
+   "id": "TL-497",
+   "slug": "favor-grad-box",
+   "name_ar": "علبة توزيعات قبعة التخرج",
+   "name_en": "Mortarboard favor box",
+   "category": "season_graduation",
+   "description_ar": "علبة صغيرة على شكل قبعة تخرج، الغطاء هو اللوح المربع بالشرّابة، وتتعبّى حلاو أو شوكولاتة. تصميم أصلي. التوزيعات تُطلب بالحبة، أقل كمية 10 حبات. القطع الملوّنة تُطبع منفصلة وتُركّب.",
+   "tags": [
+    "التوزيعات",
+    "تخرج"
+   ],
+   "occasions": [
+    "graduation"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA"
+   ],
+   "colors": [
+    {
+     "name_ar": "أسود",
+     "hex": "#2B2F36",
+     "image": "images/TL-497-c0.webp"
+    },
+    {
+     "name_ar": "كحلي فاتح",
+     "hex": "#34557F",
+     "image": "images/TL-497-c1.webp"
+    },
+    {
+     "name_ar": "كحلي غامق",
+     "hex": "#16263F",
+     "image": "images/TL-497-c2.webp"
+    },
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-497-c3.webp"
+    }
+   ],
+   "multicolor": true,
+   "assembled": true,
+   "dimensions_mm": [
+    85,
+    85,
+    32
+   ],
+   "weight_g": 20.4,
+   "print_time_min": 75,
+   "price_sar": 11,
+   "min_qty": 10,
+   "unit_ar": "حبة",
+   "personalization": null,
+   "image": "images/TL-497-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 18,
+   "note_ar": null
+  },
+  {
+   "id": "TL-498",
+   "slug": "favor-baby-bottle",
+   "name_ar": "رضّاعة شبك لتوزيعات المواليد",
+   "name_en": "Baby bottle mesh favor",
+   "category": "season_baby",
+   "description_ar": "علبة توزيعات على شكل رضّاعة بجدران شبك وغطاء أبيض، تتعبّى حلاو أو ملبّس. تصميم أصلي. التوزيعات تُطلب بالحبة، أقل كمية 10 حبات. القطع الملوّنة تُطبع منفصلة وتُركّب.",
+   "tags": [
+    "التوزيعات",
+    "مواليد"
+   ],
+   "occasions": [
+    "newborn"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA"
+   ],
+   "colors": [
+    {
+     "name_ar": "سماوي",
+     "hex": "#7FA7D6",
+     "image": "images/TL-498-c0.webp"
+    },
+    {
+     "name_ar": "وردي",
+     "hex": "#E8A0B4",
+     "image": "images/TL-498-c1.webp"
+    },
+    {
+     "name_ar": "نعناعي",
+     "hex": "#8FD3C1",
+     "image": "images/TL-498-c2.webp"
+    },
+    {
+     "name_ar": "بنفسجي فاتح",
+     "hex": "#B9A3E3",
+     "image": "images/TL-498-c3.webp"
+    },
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-498-c4.webp"
+    }
+   ],
+   "multicolor": true,
+   "assembled": true,
+   "dimensions_mm": [
+    38,
+    38,
+    77
+   ],
+   "weight_g": 11.7,
+   "print_time_min": 49,
+   "price_sar": 7,
+   "min_qty": 10,
+   "unit_ar": "حبة",
+   "personalization": null,
+   "image": "images/TL-498-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 19,
+   "note_ar": null
+  },
+  {
+   "id": "TL-499",
+   "slug": "favor-baby-name-kc",
+   "name_ar": "ميدالية لهّاية باسم المولود",
+   "name_en": "Pacifier name keychain",
+   "category": "season_baby",
+   "description_ar": "ميدالية على شكل لهّاية فيها اسم المولود، توزيعة مواليد. تصميم أصلي. التوزيعات تُطلب بالحبة، أقل كمية 10 حبات.",
+   "tags": [
+    "التوزيعات",
+    "مواليد",
+    "ميداليات"
+   ],
+   "occasions": [
+    "newborn"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA"
+   ],
+   "colors": [
+    {
+     "name_ar": "سماوي",
+     "hex": "#7FA7D6",
+     "image": "images/TL-499-c0.webp"
+    },
+    {
+     "name_ar": "وردي",
+     "hex": "#E8A0B4",
+     "image": "images/TL-499-c1.webp"
+    },
+    {
+     "name_ar": "نعناعي",
+     "hex": "#8FD3C1",
+     "image": "images/TL-499-c2.webp"
+    },
+    {
+     "name_ar": "بنفسجي فاتح",
+     "hex": "#B9A3E3",
+     "image": "images/TL-499-c3.webp"
+    }
+   ],
+   "multicolor": true,
+   "assembled": false,
+   "dimensions_mm": [
+    40,
+    48,
+    4
+   ],
+   "weight_g": 4.9,
+   "print_time_min": 17,
+   "price_sar": 3,
+   "min_qty": 10,
+   "unit_ar": "حبة",
+   "personalization": {
+    "type": "text",
+    "label_ar": "اسم المولود",
+    "max_chars": 8
+   },
+   "image": "images/TL-499-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 20,
+   "note_ar": null
+  },
+  {
+   "id": "TL-500",
+   "slug": "favor-initials-kc",
+   "name_ar": "ميدالية حرفين وقلب",
+   "name_en": "Initials and heart keychain",
+   "category": "season_wedding",
+   "description_ar": "ميدالية بحرفين بينهم قلب، توزيعة ملكة وزواج أو هدية للمخطوبين. تصميم أصلي. التوزيعات تُطلب بالحبة، أقل كمية 10 حبات.",
+   "tags": [
+    "التوزيعات",
+    "زواج",
+    "ميداليات"
+   ],
+   "occasions": [
+    "wedding"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA"
+   ],
+   "colors": [
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-500-c0.webp"
+    },
+    {
+     "name_ar": "أسود",
+     "hex": "#2B2F36",
+     "image": "images/TL-500-c1.webp"
+    },
+    {
+     "name_ar": "وردي",
+     "hex": "#E8A0B4",
+     "image": "images/TL-500-c2.webp"
+    },
+    {
+     "name_ar": "كحلي غامق",
+     "hex": "#16263F",
+     "image": "images/TL-500-c3.webp"
+    }
+   ],
+   "multicolor": true,
+   "assembled": false,
+   "dimensions_mm": [
+    52,
+    31,
+    4
+   ],
+   "weight_g": 5.3,
+   "print_time_min": 18,
+   "price_sar": 3,
+   "min_qty": 10,
+   "unit_ar": "حبة",
+   "personalization": {
+    "type": "text",
+    "label_ar": "الحرفين",
+    "max_chars": 2
+   },
+   "image": "images/TL-500-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 21,
+   "note_ar": null
+  },
+  {
+   "id": "TL-501",
+   "slug": "favor-mesh-heart-box",
+   "name_ar": "علبة قلب شبك للتوزيعات",
+   "name_en": "Mesh heart favor box",
+   "category": "season_wedding",
+   "description_ar": "علبة على شكل قلب بجدران شبك وغطاء عليه قلب صغير، للملكة والزواج ويوم الأم. تصميم أصلي. التوزيعات تُطلب بالحبة، أقل كمية 10 حبات. القطع الملوّنة تُطبع منفصلة وتُركّب.",
+   "tags": [
+    "التوزيعات",
+    "زواج"
+   ],
+   "occasions": [
+    "wedding"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PLA Silk"
+   ],
+   "colors": [
+    {
+     "name_ar": "وردي",
+     "hex": "#E8A0B4",
+     "image": "images/TL-501-c0.webp"
+    },
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-501-c1.webp"
+    },
+    {
+     "name_ar": "أحمر",
+     "hex": "#C0392B",
+     "image": "images/TL-501-c2.webp"
+    },
+    {
+     "name_ar": "بنفسجي فاتح",
+     "hex": "#B9A3E3",
+     "image": "images/TL-501-c3.webp"
+    },
+    {
+     "name_ar": "ذهبي سيلك",
+     "hex": "#C9A54A",
+     "image": "images/TL-501-c4.webp"
+    }
+   ],
+   "multicolor": true,
+   "assembled": true,
+   "dimensions_mm": [
+    58,
+    52,
+    34
+   ],
+   "weight_g": 14.6,
+   "print_time_min": 57,
+   "price_sar": 8,
+   "min_qty": 10,
+   "unit_ar": "حبة",
+   "personalization": null,
+   "image": "images/TL-501-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 22,
+   "note_ar": null
+  },
+  {
+   "id": "TL-502",
+   "slug": "favor-bag-tag",
+   "name_ar": "تاق الشنطة بالاسم",
+   "name_en": "School bag name tag",
+   "category": "season_school",
+   "description_ar": "تاق للشنطة المدرسية أو شنطة السفر فيه الاسم، يتعلّق بحلقة أو حبل. تصميم أصلي.",
+   "tags": [
+    "التوزيعات",
+    "المدارس"
+   ],
+   "occasions": [
+    "everyday"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA"
+   ],
+   "colors": [
+    {
+     "name_ar": "سماوي",
+     "hex": "#7FA7D6",
+     "image": "images/TL-502-c0.webp"
+    },
+    {
+     "name_ar": "وردي",
+     "hex": "#E8A0B4",
+     "image": "images/TL-502-c1.webp"
+    },
+    {
+     "name_ar": "نعناعي",
+     "hex": "#8FD3C1",
+     "image": "images/TL-502-c2.webp"
+    },
+    {
+     "name_ar": "كحلي فاتح",
+     "hex": "#34557F",
+     "image": "images/TL-502-c3.webp"
+    },
+    {
+     "name_ar": "أحمر",
+     "hex": "#C0392B",
+     "image": "images/TL-502-c4.webp"
+    }
+   ],
+   "multicolor": true,
+   "assembled": false,
+   "dimensions_mm": [
+    64,
+    30,
+    4
+   ],
+   "weight_g": 21.7,
+   "print_time_min": 24,
+   "price_sar": 12,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": {
+    "type": "text",
+    "label_ar": "الاسم",
+    "max_chars": 10
+   },
+   "image": "images/TL-502-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 23,
    "note_ar": null
   },
   {
