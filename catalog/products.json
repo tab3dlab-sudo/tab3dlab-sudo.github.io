@@ -15072,6 +15072,828 @@
    "note_ar": null
   },
   {
+   "id": "TL-484",
+   "slug": "favor-mesh-gift-box",
+   "name_ar": "علبة هدية شبك بفيونكة",
+   "name_en": "Mesh gift box with bow",
+   "category": "season_eid",
+   "description_ar": "علبة توزيعات بجدران شبك سداسي وغطاء بشريطة وفيونكة، تتعبّى حلاو أو هدايا صغيرة (6×6×8.6 سم). تصميم أصلي من طبع 3D لاب. التوزيعات تُطلب بالحبة، أقل كمية 10 حبات. القطع الملوّنة تُطبع منفصلة وتُركّب.",
+   "tags": [
+    "التوزيعات",
+    "العيد",
+    "توزيعات شبك"
+   ],
+   "occasions": [
+    "eid",
+    "ramadan"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA"
+   ],
+   "colors": [
+    {
+     "name_ar": "وردي",
+     "hex": "#E8A0B4",
+     "image": "images/TL-484-c0.webp"
+    },
+    {
+     "name_ar": "نعناعي",
+     "hex": "#8FD3C1",
+     "image": "images/TL-484-c1.webp"
+    },
+    {
+     "name_ar": "بنفسجي فاتح",
+     "hex": "#B9A3E3",
+     "image": "images/TL-484-c2.webp"
+    },
+    {
+     "name_ar": "سماوي",
+     "hex": "#7FA7D6",
+     "image": "images/TL-484-c3.webp"
+    },
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-484-c4.webp"
+    },
+    {
+     "name_ar": "أحمر",
+     "hex": "#C0392B",
+     "image": "images/TL-484-c5.webp"
+    }
+   ],
+   "multicolor": true,
+   "assembled": true,
+   "dimensions_mm": [
+    65,
+    65,
+    81
+   ],
+   "weight_g": 32.7,
+   "print_time_min": 111,
+   "price_sar": 15,
+   "min_qty": 10,
+   "unit_ar": "حبة",
+   "personalization": null,
+   "image": "images/TL-484-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 5,
+   "note_ar": null
+  },
+  {
+   "id": "TL-485",
+   "slug": "favor-mesh-lollipop",
+   "name_ar": "مصاصة شبك للتوزيعات بعبارتك",
+   "name_en": "Mesh lollipop favor (custom text)",
+   "category": "season_eid",
+   "description_ar": "مصاصة كبيرة بقرص شبك فيه دوامة ملوّنة وعبارة بالنص (مثل عيد سعيد أو اسم)، القرص مجوّف تحط فيه حلاو صغير. تصميم أصلي. التوزيعات تُطلب بالحبة، أقل كمية 10 حبات. القطع الملوّنة تُطبع منفصلة وتُركّب.",
+   "tags": [
+    "التوزيعات",
+    "العيد",
+    "توزيعات شبك"
+   ],
+   "occasions": [
+    "eid",
+    "ramadan"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA"
+   ],
+   "colors": [
+    {
+     "name_ar": "وردي",
+     "hex": "#E8A0B4",
+     "image": "images/TL-485-c0.webp"
+    },
+    {
+     "name_ar": "نعناعي",
+     "hex": "#8FD3C1",
+     "image": "images/TL-485-c1.webp"
+    },
+    {
+     "name_ar": "بنفسجي فاتح",
+     "hex": "#B9A3E3",
+     "image": "images/TL-485-c2.webp"
+    },
+    {
+     "name_ar": "سماوي",
+     "hex": "#7FA7D6",
+     "image": "images/TL-485-c3.webp"
+    }
+   ],
+   "multicolor": true,
+   "assembled": true,
+   "dimensions_mm": [
+    80,
+    18,
+    173
+   ],
+   "weight_g": 21.7,
+   "print_time_min": 79,
+   "price_sar": 11,
+   "min_qty": 10,
+   "unit_ar": "حبة",
+   "personalization": {
+    "type": "text",
+    "label_ar": "العبارة أو الاسم",
+    "max_chars": 12
+   },
+   "image": "images/TL-485-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 6,
+   "note_ar": null
+  },
+  {
+   "id": "TL-486",
+   "slug": "favor-candy-box",
+   "name_ar": "علبة الحلاوة بعبارتك",
+   "name_en": "Candy-wrapper favor box",
+   "category": "season_eid",
+   "description_ar": "علبة على شكل حلاوة ملفوفة بأطراف ملتوية، تنفتح من الطرفين وتتعبّى حلاو، مع قاعدة صغيرة وعبارة على الوسط. تصميم أصلي. التوزيعات تُطلب بالحبة، أقل كمية 10 حبات. القطع الملوّنة تُطبع منفصلة وتُركّب.",
+   "tags": [
+    "التوزيعات",
+    "العيد",
+    "توزيعات شبك"
+   ],
+   "occasions": [
+    "eid",
+    "ramadan"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PLA Silk"
+   ],
+   "colors": [
+    {
+     "name_ar": "وردي",
+     "hex": "#E8A0B4",
+     "image": "images/TL-486-c0.webp"
+    },
+    {
+     "name_ar": "نعناعي",
+     "hex": "#8FD3C1",
+     "image": "images/TL-486-c1.webp"
+    },
+    {
+     "name_ar": "بنفسجي فاتح",
+     "hex": "#B9A3E3",
+     "image": "images/TL-486-c2.webp"
+    },
+    {
+     "name_ar": "ذهبي سيلك",
+     "hex": "#C9A54A",
+     "image": "images/TL-486-c3.webp"
+    },
+    {
+     "name_ar": "سماوي",
+     "hex": "#7FA7D6",
+     "image": "images/TL-486-c4.webp"
+    }
+   ],
+   "multicolor": true,
+   "assembled": true,
+   "dimensions_mm": [
+    104,
+    54,
+    57
+   ],
+   "weight_g": 43.0,
+   "print_time_min": 139,
+   "price_sar": 19,
+   "min_qty": 10,
+   "unit_ar": "حبة",
+   "personalization": {
+    "type": "text",
+    "label_ar": "العبارة أو الاسم",
+    "max_chars": 12
+   },
+   "image": "images/TL-486-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 7,
+   "note_ar": null
+  },
+  {
+   "id": "TL-487",
+   "slug": "favor-eidiya-candy",
+   "name_ar": "حلاوة العيدية (تحط فيها الفلوس)",
+   "name_en": "Eidiya candy tube",
+   "category": "season_eid",
+   "description_ar": "أنبوب نحيف على شكل حلاوة، تلف فيه ورقة العيدية وتقفله بالطرف. مكتوب عليه «عيديتك» أو العبارة اللي تبيها. تصميم أصلي. التوزيعات تُطلب بالحبة، أقل كمية 10 حبات. القطع الملوّنة تُطبع منفصلة وتُركّب.",
+   "tags": [
+    "التوزيعات",
+    "العيد",
+    "توزيعات شبك"
+   ],
+   "occasions": [
+    "eid",
+    "ramadan"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PLA Silk"
+   ],
+   "colors": [
+    {
+     "name_ar": "ذهبي سيلك",
+     "hex": "#C9A54A",
+     "image": "images/TL-487-c0.webp"
+    },
+    {
+     "name_ar": "وردي",
+     "hex": "#E8A0B4",
+     "image": "images/TL-487-c1.webp"
+    },
+    {
+     "name_ar": "نعناعي",
+     "hex": "#8FD3C1",
+     "image": "images/TL-487-c2.webp"
+    },
+    {
+     "name_ar": "سماوي",
+     "hex": "#7FA7D6",
+     "image": "images/TL-487-c3.webp"
+    }
+   ],
+   "multicolor": true,
+   "assembled": true,
+   "dimensions_mm": [
+    114,
+    30,
+    36
+   ],
+   "weight_g": 20.1,
+   "print_time_min": 74,
+   "price_sar": 10,
+   "min_qty": 10,
+   "unit_ar": "حبة",
+   "personalization": {
+    "type": "text",
+    "label_ar": "العبارة أو الاسم",
+    "max_chars": 10
+   },
+   "image": "images/TL-487-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 8,
+   "note_ar": null
+  },
+  {
+   "id": "TL-488",
+   "slug": "favor-mesh-lantern",
+   "name_ar": "فانوس شبك صغير للتوزيعات",
+   "name_en": "Mesh lantern favor box",
+   "category": "season_ramadan",
+   "description_ar": "فانوس سداسي بجدران شبك وقبة ذهبية تنفتح، يتعبّى حلاو أو تمر، وينفع زينة رمضان بعدها. تصميم أصلي. التوزيعات تُطلب بالحبة، أقل كمية 10 حبات. القطع الملوّنة تُطبع منفصلة وتُركّب.",
+   "tags": [
+    "التوزيعات",
+    "رمضان",
+    "توزيعات شبك"
+   ],
+   "occasions": [
+    "eid",
+    "ramadan"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA"
+   ],
+   "colors": [
+    {
+     "name_ar": "كحلي فاتح",
+     "hex": "#34557F",
+     "image": "images/TL-488-c0.webp"
+    },
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-488-c1.webp"
+    },
+    {
+     "name_ar": "أسود",
+     "hex": "#2B2F36",
+     "image": "images/TL-488-c2.webp"
+    },
+    {
+     "name_ar": "أحمر",
+     "hex": "#C0392B",
+     "image": "images/TL-488-c3.webp"
+    },
+    {
+     "name_ar": "نعناعي",
+     "hex": "#8FD3C1",
+     "image": "images/TL-488-c4.webp"
+    }
+   ],
+   "multicolor": true,
+   "assembled": true,
+   "dimensions_mm": [
+    66,
+    59,
+    109
+   ],
+   "weight_g": 39.9,
+   "print_time_min": 131,
+   "price_sar": 18,
+   "min_qty": 10,
+   "unit_ar": "حبة",
+   "personalization": null,
+   "image": "images/TL-488-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 9,
+   "note_ar": null
+  },
+  {
+   "id": "TL-489",
+   "slug": "favor-mesh-snap-box",
+   "name_ar": "علبة شبك مربعة بشعار الهلال",
+   "name_en": "Mesh square favor box",
+   "category": "season_eid",
+   "description_ar": "علبة توزيعات مربعة منخفضة بجدران شبك وغطاء شبك عليه دائرة بهلال. تصميم أصلي. التوزيعات تُطلب بالحبة، أقل كمية 10 حبات. القطع الملوّنة تُطبع منفصلة وتُركّب.",
+   "tags": [
+    "التوزيعات",
+    "العيد",
+    "توزيعات شبك"
+   ],
+   "occasions": [
+    "eid",
+    "ramadan"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA"
+   ],
+   "colors": [
+    {
+     "name_ar": "نعناعي",
+     "hex": "#8FD3C1",
+     "image": "images/TL-489-c0.webp"
+    },
+    {
+     "name_ar": "وردي",
+     "hex": "#E8A0B4",
+     "image": "images/TL-489-c1.webp"
+    },
+    {
+     "name_ar": "بنفسجي فاتح",
+     "hex": "#B9A3E3",
+     "image": "images/TL-489-c2.webp"
+    },
+    {
+     "name_ar": "كحلي فاتح",
+     "hex": "#34557F",
+     "image": "images/TL-489-c3.webp"
+    },
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-489-c4.webp"
+    }
+   ],
+   "multicolor": true,
+   "assembled": true,
+   "dimensions_mm": [
+    60,
+    60,
+    40
+   ],
+   "weight_g": 19.7,
+   "print_time_min": 73,
+   "price_sar": 10,
+   "min_qty": 10,
+   "unit_ar": "حبة",
+   "personalization": null,
+   "image": "images/TL-489-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 10,
+   "note_ar": null
+  },
+  {
+   "id": "TL-490",
+   "slug": "favor-arch-tag",
+   "name_ar": "بطاقة قوس رمضان بالشبك",
+   "name_en": "Ramadan arch mesh tag",
+   "category": "season_ramadan",
+   "description_ar": "بطاقة على شكل قوس بنقش شبك وهلال وعبارة «رمضان كريم»، تتعلّق على أكياس التوزيعات أو الباب. تصميم أصلي. التوزيعات تُطلب بالحبة، أقل كمية 10 حبات.",
+   "tags": [
+    "التوزيعات",
+    "رمضان",
+    "توزيعات شبك"
+   ],
+   "occasions": [
+    "eid",
+    "ramadan"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA"
+   ],
+   "colors": [
+    {
+     "name_ar": "كحلي فاتح",
+     "hex": "#34557F",
+     "image": "images/TL-490-c0.webp"
+    },
+    {
+     "name_ar": "أسود",
+     "hex": "#2B2F36",
+     "image": "images/TL-490-c1.webp"
+    },
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-490-c2.webp"
+    },
+    {
+     "name_ar": "أحمر",
+     "hex": "#C0392B",
+     "image": "images/TL-490-c3.webp"
+    }
+   ],
+   "multicolor": true,
+   "assembled": false,
+   "dimensions_mm": [
+    56,
+    95,
+    3
+   ],
+   "weight_g": 12.3,
+   "print_time_min": 41,
+   "price_sar": 6,
+   "min_qty": 10,
+   "unit_ar": "حبة",
+   "personalization": {
+    "type": "text",
+    "label_ar": "العبارة",
+    "max_chars": 14
+   },
+   "image": "images/TL-490-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 11,
+   "note_ar": null
+  },
+  {
+   "id": "TL-491",
+   "slug": "favor-date-kc",
+   "name_ar": "ميدالية تمرة واقعية",
+   "name_en": "Realistic date keychain",
+   "category": "season_eid",
+   "description_ar": "ميدالية على شكل تمرة بتجاعيد طبيعية وقمع ذهبي، توزيعة عيد ورمضان مميزة (حوالي 3.5 سم). تصميم أصلي. التوزيعات تُطلب بالحبة، أقل كمية 10 حبات.",
+   "tags": [
+    "التوزيعات",
+    "العيد",
+    "ميداليات"
+   ],
+   "occasions": [
+    "eid",
+    "ramadan"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA"
+   ],
+   "colors": [
+    {
+     "name_ar": "بني تمر",
+     "hex": "#6B3A1E",
+     "image": "images/TL-491-c0.webp"
+    },
+    {
+     "name_ar": "بني غامق",
+     "hex": "#4A2A16",
+     "image": "images/TL-491-c1.webp"
+    },
+    {
+     "name_ar": "عسلي",
+     "hex": "#C98A55",
+     "image": "images/TL-491-c2.webp"
+    }
+   ],
+   "multicolor": true,
+   "assembled": false,
+   "dimensions_mm": [
+    21,
+    19,
+    45
+   ],
+   "weight_g": 3.7,
+   "print_time_min": 21,
+   "price_sar": 3,
+   "min_qty": 10,
+   "unit_ar": "حبة",
+   "personalization": null,
+   "image": "images/TL-491-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 12,
+   "note_ar": null
+  },
+  {
+   "id": "TL-492",
+   "slug": "favor-gift-box-kc",
+   "name_ar": "ميدالية علبة هدية شبك",
+   "name_en": "Mini mesh gift box keychain",
+   "category": "season_eid",
+   "description_ar": "ميدالية علبة هدية صغيرة بجدران شبك وغطاء بفيونكة، تقدر تحط فيها حلاوة صغيرة أو عيدية ملفوفة (3.4 سم). تصميم أصلي. التوزيعات تُطلب بالحبة، أقل كمية 10 حبات. القطع الملوّنة تُطبع منفصلة وتُركّب.",
+   "tags": [
+    "التوزيعات",
+    "العيد",
+    "ميداليات"
+   ],
+   "occasions": [
+    "eid",
+    "ramadan"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA"
+   ],
+   "colors": [
+    {
+     "name_ar": "وردي",
+     "hex": "#E8A0B4",
+     "image": "images/TL-492-c0.webp"
+    },
+    {
+     "name_ar": "نعناعي",
+     "hex": "#8FD3C1",
+     "image": "images/TL-492-c1.webp"
+    },
+    {
+     "name_ar": "بنفسجي فاتح",
+     "hex": "#B9A3E3",
+     "image": "images/TL-492-c2.webp"
+    },
+    {
+     "name_ar": "سماوي",
+     "hex": "#7FA7D6",
+     "image": "images/TL-492-c3.webp"
+    },
+    {
+     "name_ar": "أحمر",
+     "hex": "#C0392B",
+     "image": "images/TL-492-c4.webp"
+    }
+   ],
+   "multicolor": true,
+   "assembled": true,
+   "dimensions_mm": [
+    39,
+    39,
+    51
+   ],
+   "weight_g": 12.2,
+   "print_time_min": 50,
+   "price_sar": 7,
+   "min_qty": 10,
+   "unit_ar": "حبة",
+   "personalization": null,
+   "image": "images/TL-492-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 13,
+   "note_ar": null
+  },
+  {
+   "id": "TL-493",
+   "slug": "favor-candy-name-kc",
+   "name_ar": "ميدالية حلاوة بالاسم",
+   "name_en": "Candy name keychain",
+   "category": "season_eid",
+   "description_ar": "ميدالية على شكل حلاوة ملفوفة، وفي وسطها الاسم بلون ثاني. تصميم أصلي. التوزيعات تُطلب بالحبة، أقل كمية 10 حبات.",
+   "tags": [
+    "التوزيعات",
+    "العيد",
+    "ميداليات"
+   ],
+   "occasions": [
+    "eid",
+    "ramadan"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PLA Silk"
+   ],
+   "colors": [
+    {
+     "name_ar": "وردي",
+     "hex": "#E8A0B4",
+     "image": "images/TL-493-c0.webp"
+    },
+    {
+     "name_ar": "نعناعي",
+     "hex": "#8FD3C1",
+     "image": "images/TL-493-c1.webp"
+    },
+    {
+     "name_ar": "بنفسجي فاتح",
+     "hex": "#B9A3E3",
+     "image": "images/TL-493-c2.webp"
+    },
+    {
+     "name_ar": "سماوي",
+     "hex": "#7FA7D6",
+     "image": "images/TL-493-c3.webp"
+    },
+    {
+     "name_ar": "ذهبي سيلك",
+     "hex": "#C9A54A",
+     "image": "images/TL-493-c4.webp"
+    }
+   ],
+   "multicolor": true,
+   "assembled": false,
+   "dimensions_mm": [
+    67,
+    30,
+    4
+   ],
+   "weight_g": 5.1,
+   "print_time_min": 18,
+   "price_sar": 3,
+   "min_qty": 10,
+   "unit_ar": "حبة",
+   "personalization": {
+    "type": "text",
+    "label_ar": "الاسم",
+    "max_chars": 8
+   },
+   "image": "images/TL-493-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 14,
+   "note_ar": null
+  },
+  {
+   "id": "TL-494",
+   "slug": "favor-eidiya-env-kc",
+   "name_ar": "ميدالية ظرف العيدية",
+   "name_en": "Eidiya envelope keychain",
+   "category": "season_eid",
+   "description_ar": "ميدالية على شكل ظرف بختم هلال، تدخل فيه ورقة العيدية مطوية. تصميم أصلي. التوزيعات تُطلب بالحبة، أقل كمية 10 حبات. القطع الملوّنة تُطبع منفصلة وتُركّب.",
+   "tags": [
+    "التوزيعات",
+    "العيد",
+    "ميداليات"
+   ],
+   "occasions": [
+    "eid",
+    "ramadan"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PLA Silk"
+   ],
+   "colors": [
+    {
+     "name_ar": "ذهبي سيلك",
+     "hex": "#C9A54A",
+     "image": "images/TL-494-c0.webp"
+    },
+    {
+     "name_ar": "وردي",
+     "hex": "#E8A0B4",
+     "image": "images/TL-494-c1.webp"
+    },
+    {
+     "name_ar": "نعناعي",
+     "hex": "#8FD3C1",
+     "image": "images/TL-494-c2.webp"
+    },
+    {
+     "name_ar": "كحلي فاتح",
+     "hex": "#34557F",
+     "image": "images/TL-494-c3.webp"
+    }
+   ],
+   "multicolor": true,
+   "assembled": true,
+   "dimensions_mm": [
+    46,
+    10,
+    39
+   ],
+   "weight_g": 5.8,
+   "print_time_min": 30,
+   "price_sar": 5,
+   "min_qty": 10,
+   "unit_ar": "حبة",
+   "personalization": null,
+   "image": "images/TL-494-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 15,
+   "note_ar": null
+  },
+  {
+   "id": "TL-495",
+   "slug": "favor-spin-crescent-kc",
+   "name_ar": "ميدالية الهلال والنجمة الدوّارة",
+   "name_en": "Spinning crescent keychain",
+   "category": "season_eid",
+   "description_ar": "ميدالية هلال فيها نجمة تدور على محور، تنطبع قطعة وحدة وتلف مباشرة (فدجت). تصميم أصلي. التوزيعات تُطلب بالحبة، أقل كمية 10 حبات.",
+   "tags": [
+    "التوزيعات",
+    "العيد",
+    "ميداليات"
+   ],
+   "occasions": [
+    "eid",
+    "ramadan"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA"
+   ],
+   "colors": [
+    {
+     "name_ar": "كحلي فاتح",
+     "hex": "#34557F",
+     "image": "images/TL-495-c0.webp"
+    },
+    {
+     "name_ar": "أسود",
+     "hex": "#2B2F36",
+     "image": "images/TL-495-c1.webp"
+    },
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-495-c2.webp"
+    },
+    {
+     "name_ar": "سماوي",
+     "hex": "#7FA7D6",
+     "image": "images/TL-495-c3.webp"
+    }
+   ],
+   "multicolor": true,
+   "assembled": false,
+   "dimensions_mm": [
+    40,
+    47,
+    5
+   ],
+   "weight_g": 3.9,
+   "print_time_min": 22,
+   "price_sar": 4,
+   "min_qty": 10,
+   "unit_ar": "حبة",
+   "personalization": null,
+   "image": "images/TL-495-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 16,
+   "note_ar": null
+  },
+  {
    "id": "U-001",
    "rank": 999,
    "name_ar": "مجسم التنين Drogon",
