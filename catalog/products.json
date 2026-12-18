@@ -15141,34 +15141,28 @@
    ],
    "colors": [
     {
-     "name_ar": "وردي",
+     "name_ar": "وردي بفيونكة بيضاء (بنات)",
      "hex": "#E8A0B4",
+     "hex2": "#FFFFFF",
      "image": "images/TL-484-c0.webp"
     },
     {
-     "name_ar": "نعناعي",
-     "hex": "#8FD3C1",
+     "name_ar": "أبيض بفيونكة وردية (بنات)",
+     "hex": "#FFFFFF",
+     "hex2": "#E8A0B4",
      "image": "images/TL-484-c1.webp"
     },
     {
-     "name_ar": "بنفسجي فاتح",
-     "hex": "#B9A3E3",
+     "name_ar": "كحلي بفيونكة بيضاء (أولاد)",
+     "hex": "#16263F",
+     "hex2": "#FFFFFF",
      "image": "images/TL-484-c2.webp"
     },
     {
-     "name_ar": "سماوي",
-     "hex": "#7FA7D6",
-     "image": "images/TL-484-c3.webp"
-    },
-    {
-     "name_ar": "أبيض",
+     "name_ar": "أبيض بفيونكة كحلية (أولاد)",
      "hex": "#FFFFFF",
-     "image": "images/TL-484-c4.webp"
-    },
-    {
-     "name_ar": "أحمر",
-     "hex": "#C0392B",
-     "image": "images/TL-484-c5.webp"
+     "hex2": "#16263F",
+     "image": "images/TL-484-c3.webp"
     }
    ],
    "multicolor": true,

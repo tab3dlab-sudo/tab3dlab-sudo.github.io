@@ -600,6 +600,7 @@ const ART={
  toys:c=>`<svg viewBox="0 0 120 120">${[0,1,2,3,4,5,6].map(i=>`<rect x="${18+i*12}" y="${54-Math.sin(i/1.2)*10}" width="11" height="22" rx="4" fill="${c}"/>`).join("")}<path d="M96 40 L112 46 L98 54 Z" fill="${c}"/><circle cx="100" cy="46" r="2" fill="#fff"/><path d="M14 66 L4 62 L10 72 Z" fill="${c}"/></svg>`
 };
 const art=(p,ci=0)=>{const c=p.colors?.[ci]?.hex||"#34557F";const f=ART[p.category]||ART.desk;const cc=/^#F[0-9A-F]{5}$/i.test(c)?"#C9CED6":c;return f(cc)};
+const swBg=c=>c.hex2?`linear-gradient(135deg,${esc(c.hex)} 50%,${esc(c.hex2)} 50%)`:esc(c.hex);
 function fmtTime(t){t=Math.round(+t||0);if(t<60)return t+" دقيقة";let h=Math.floor(t/60),m=Math.round((t%60)/5)*5;if(m===60){h++;m=0}
 const hs=h===1?"ساعة":h===2?"ساعتين":(h<=10?h+" ساعات":h+" ساعة");return m?hs+" و"+m+" دقيقة":hs}
 const pic=(src,alt="",st="")=>{const m=/^(.*)#(\d+)\/(\d+)$/.exec(src||"");if(!m)return `<img src="catalog/${esc(src)}" alt="${esc(alt)}" loading="lazy"${st?` style="${st}"`:""}>`;const i=+m[2],n=+m[3];return `<span class="spr" role="img" aria-label="${esc(alt)}" style="background-image:url('catalog/${esc(m[1])}');background-size:${n*100}% 100%;background-position:${n>1?i/(n-1)*100:0}% 0;${st}"></span>`};
@@ -630,7 +631,7 @@ const priceHtml=p=>`${isFrom(p)?'<small>يبدأ من </small>':""}${esc(Number(
 const card=p=>`<article class="pc">
   <button class="ph" data-open="${esc(p.id)}" aria-label="${esc(p.name_ar)}">${pimg(p)}${tagOf(p)?`<span class="tag">${tagOf(p)}</span>`:""}${p.image_note_ar?'<span class="ill">صورة توضيحية</span>':""}</button>
   <div class="bd"><h3>${esc(p.name_ar)}</h3><p class="meta">${esc((p.materials_allowed||[p.material]).join(" · "))}</p>
-  <div class="dots">${(p.colors||[]).slice(0,6).map(c=>`<span style="background:${esc(c.hex)}" title="${esc(c.name_ar)}"></span>`).join("")}</div>
+  <div class="dots">${(p.colors||[]).slice(0,6).map(c=>`<span style="background:${swBg(c)}" title="${esc(c.name_ar)}"></span>`).join("")}</div>
   <div class="row"><span class="price">${priceHtml(p)}</span><button class="btn sm" data-open="${esc(p.id)}">${p.personalization?.type==="brief"?"اطلبه":"أضف للسلة"}</button></div></div></article>`;
 function renderGrid(){
  const qq=q.trim().toLowerCase();
@@ -662,7 +663,7 @@ function openProduct(id){
   ${p.gallery?.length?`<p class="lbl" style="margin-top:14px">أمثلة على التصاميم</p><div class="thumbs">${[p.image,...p.gallery].map((g,i)=>`<button type="button" data-g="${esc(g)}" aria-label="مثال ${i+1}">${pic(g)}</button>`).join("")}</div>`:""}
   <form id="addF" style="margin-top:16px">
   <div class="f"><span class="lbl">الخامة</span><div class="cols">${mats.map((m,i)=>`<label><input type="radio" name="m" value="${esc(m)}" ${i?"":"checked"}><span>${esc(m)}</span></label>`).join("")}</div></div>
-  <div class="f"><span class="lbl">اللون${p.multicolor?' <span class="s">(القطعة تطبع بأكثر من لون، اختر اللون الأساسي)</span>':""}</span><div class="cols">${(p.colors||[]).map((c,i)=>`<label><input type="radio" name="c" value="${i}" ${i?"":"checked"}><span><i style="background:${esc(c.hex)}"></i>${esc(c.name_ar)}</span></label>`).join("")}</div></div>
+  <div class="f"><span class="lbl">اللون${p.multicolor?' <span class="s">(القطعة تطبع بأكثر من لون، اختر اللون الأساسي)</span>':""}</span><div class="cols">${(p.colors||[]).map((c,i)=>`<label><input type="radio" name="c" value="${i}" ${i?"":"checked"}><span><i style="background:${swBg(c)}"></i>${esc(c.name_ar)}</span></label>`).join("")}</div></div>
   ${p.personalization?.type==="brief"?`<div class="f"><label for="pBrief">${esc(p.personalization.label_ar||"اكتب الفايب أو الشكل اللي تبيه")}</label><textarea id="pBrief" required minlength="8" placeholder="مثلاً: جو مدينة ليلية بألوان نيون بنفسجي ووردي، واسمي SHADOW_7 تحت"></textarea></div>${p.personalization.allow_images!==false?`<div class="f"><label for="pRef">صور مرجعية <span class="s">(اختياري)</span></label><input id="pRef" type="file" accept="image/*" multiple><span class="s">بعد ما تفتح واتساب أرسل الصور في المحادثة.</span></div>`:""}`:p.personalization?.type==="image"?`<div class="f"><label for="pImg">${esc(p.personalization.label_ar)}</label><input id="pImg" type="file" accept="image/*" required><span class="s">بعد ما تفتح واتساب أرسل الصورة في المحادثة.</span></div>`:p.personalization?`<div class="f"><label for="pText">${esc(p.personalization.label_ar)}</label><input id="pText" maxlength="${Number(p.personalization.max_chars)||40}" required placeholder="اكتب ${esc(p.personalization.label_ar)}"></div>`:""}
   ${p.category==="gaming"&&p.personalization?.type!=="brief"?`<div class="f"><label for="pTheme">ثيمك المفضل <span class="s">(اختياري: اكتب الجو اللي تحبه ونصمم لك ثيم بنفس الروح)</span></label><input id="pTheme" maxlength="60" placeholder="مثلاً: مدينة ليلية بألوان بنفسجي ووردي"></div>`:""}
   <div class="two"><div class="f"><label for="pQty">الكمية</label><input id="pQty" type="number" min="${mq}" value="${mq}"></div>
