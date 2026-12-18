@@ -15119,7 +15119,7 @@
    "name_ar": "علبة هدية شبك بفيونكة",
    "name_en": "Mesh gift box with bow",
    "category": "season_eid",
-   "description_ar": "علبة توزيعات بجدران شبك سداسي وغطاء بشريطة وفيونكة، تتعبّى حلاو أو هدايا صغيرة (6×6×8.6 سم). تصميم أصلي من طبع 3D لاب. التوزيعات تُطلب بالحبة، أقل كمية 10 حبات. القطع الملوّنة تُطبع منفصلة وتُركّب.",
+   "description_ar": "علبة توزيعات بجدران شبك سداسي وغطاء بشريطة وفيونكة، تتعبّى حلاو أو هدايا صغيرة (5.3×5.3×6.6 سم). تصميم أصلي من طبع 3D لاب. التوزيعات تُطلب بالحبة، أقل كمية 10 حبات. القطع الملوّنة تُطبع منفصلة وتُركّب.",
    "tags": [
     "التوزيعات",
     "العيد",
@@ -15168,13 +15168,13 @@
    "multicolor": true,
    "assembled": true,
    "dimensions_mm": [
-    65,
-    65,
-    81
+    53,
+    53,
+    66
    ],
-   "weight_g": 29.5,
-   "print_time_min": 185,
-   "price_sar": 23,
+   "weight_g": 20.1,
+   "print_time_min": 122,
+   "price_sar": 16,
    "min_qty": 10,
    "unit_ar": "حبة",
    "personalization": null,
@@ -15310,9 +15310,9 @@
     54,
     57
    ],
-   "weight_g": 63.3,
-   "print_time_min": 220,
-   "price_sar": 30,
+   "weight_g": 34.3,
+   "print_time_min": 100,
+   "price_sar": 14,
    "min_qty": 10,
    "unit_ar": "حبة",
    "personalization": {
@@ -15379,9 +15379,9 @@
     30,
     36
    ],
-   "weight_g": 30.9,
-   "print_time_min": 115,
-   "price_sar": 16,
+   "weight_g": 16.4,
+   "print_time_min": 50,
+   "price_sar": 8,
    "min_qty": 10,
    "unit_ar": "حبة",
    "personalization": {
@@ -16049,9 +16049,9 @@
     85,
     32
    ],
-   "weight_g": 25.8,
-   "print_time_min": 84,
-   "price_sar": 12,
+   "weight_g": 18.8,
+   "print_time_min": 48,
+   "price_sar": 7,
    "min_qty": 10,
    "unit_ar": "حبة",
    "personalization": null,
