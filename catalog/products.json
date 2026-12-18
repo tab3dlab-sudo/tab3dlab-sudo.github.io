@@ -46,6 +46,12 @@
    "icon": "pencil"
   },
   {
+   "id": "season_teacher",
+   "name_ar": "يوم المعلم",
+   "name_en": "Teacher's day",
+   "icon": "pencil"
+  },
+  {
    "id": "season_summer",
    "name_ar": "الصيف والإجازة",
    "name_en": "Summer",
@@ -16396,6 +16402,331 @@
    "price_from": false,
    "featured": true,
    "rank": 23,
+   "note_ar": null
+  },
+  {
+   "id": "TL-503",
+   "slug": "favor-teacher-pencil-kc",
+   "name_ar": "ميدالية قلم الرصاص باسم المعلم/ة",
+   "name_en": "Teacher pencil name keychain",
+   "category": "season_teacher",
+   "description_ar": "ميدالية على شكل قلم رصاص برأس وممحاة، وعليها اسم المعلم أو المعلمة. توزيعة يوم المعلم ونهاية السنة. تصميم أصلي. التوزيعات تُطلب بالحبة، أقل كمية 10 حبات.",
+   "tags": [
+    "التوزيعات",
+    "يوم المعلم",
+    "ميداليات"
+   ],
+   "occasions": [
+    "teachers_day"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA"
+   ],
+   "colors": [
+    {
+     "name_ar": "أصفر",
+     "hex": "#F2C14E",
+     "image": "images/TL-503-c0.webp"
+    },
+    {
+     "name_ar": "سماوي",
+     "hex": "#7FA7D6",
+     "image": "images/TL-503-c1.webp"
+    },
+    {
+     "name_ar": "وردي",
+     "hex": "#E8A0B4",
+     "image": "images/TL-503-c2.webp"
+    },
+    {
+     "name_ar": "نعناعي",
+     "hex": "#8FD3C1",
+     "image": "images/TL-503-c3.webp"
+    },
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-503-c4.webp"
+    }
+   ],
+   "multicolor": true,
+   "assembled": false,
+   "dimensions_mm": [
+    70,
+    14,
+    4
+   ],
+   "weight_g": 2.5,
+   "print_time_min": 14,
+   "price_sar": 3,
+   "min_qty": 10,
+   "unit_ar": "حبة",
+   "personalization": {
+    "type": "text",
+    "label_ar": "اسم المعلم/ة",
+    "max_chars": 10
+   },
+   "image": "images/TL-503-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 24,
+   "note_ar": null
+  },
+  {
+   "id": "TL-504",
+   "slug": "favor-pencil-cup",
+   "name_ar": "مقلمة قلم الرصاص «شكرًا معلمتي»",
+   "name_en": "Pencil-shaped pen holder for teachers",
+   "category": "season_teacher",
+   "description_ar": "مقلمة مكتب سداسية على شكل قلم رصاص واقف: ممحاة وردية وحلقة سوداء وحافة بلون الخشب، ومحفور عليها «شكرًا معلمتي» أو العبارة اللي تبيها (10 سم). هدية يوم المعلم. تصميم أصلي.",
+   "tags": [
+    "يوم المعلم"
+   ],
+   "occasions": [
+    "teachers_day"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA"
+   ],
+   "colors": [
+    {
+     "name_ar": "أصفر",
+     "hex": "#F2C14E",
+     "image": "images/TL-504-c0.webp"
+    },
+    {
+     "name_ar": "سماوي",
+     "hex": "#7FA7D6",
+     "image": "images/TL-504-c1.webp"
+    },
+    {
+     "name_ar": "نعناعي",
+     "hex": "#8FD3C1",
+     "image": "images/TL-504-c2.webp"
+    },
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-504-c3.webp"
+    }
+   ],
+   "multicolor": true,
+   "assembled": false,
+   "dimensions_mm": [
+    76,
+    66,
+    100
+   ],
+   "weight_g": 56.8,
+   "print_time_min": 170,
+   "price_sar": 26,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": {
+    "type": "text",
+    "label_ar": "العبارة",
+    "max_chars": 14
+   },
+   "image": "images/TL-504-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 25,
+   "note_ar": null
+  },
+  {
+   "id": "TL-505",
+   "slug": "favor-najdi-kc",
+   "name_ar": "ميدالية 1727 بالطراز النجدي",
+   "name_en": "Najdi 1727 keychain",
+   "category": "season_national",
+   "description_ar": "ميدالية بشرفات نجدية ومثلثات ونخلة، مكتوب عليها 1727 سنة التأسيس. توزيعة يوم التأسيس (بدون شعارات رسمية). تصميم أصلي. التوزيعات تُطلب بالحبة، أقل كمية 10 حبات.",
+   "tags": [
+    "التوزيعات",
+    "يوم التأسيس",
+    "ميداليات"
+   ],
+   "occasions": [
+    "founding_day",
+    "national_day"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA"
+   ],
+   "colors": [
+    {
+     "name_ar": "بيج",
+     "hex": "#D9C29A",
+     "image": "images/TL-505-c0.webp"
+    },
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-505-c1.webp"
+    },
+    {
+     "name_ar": "أخضر",
+     "hex": "#1F7A4D",
+     "image": "images/TL-505-c2.webp"
+    }
+   ],
+   "multicolor": true,
+   "assembled": false,
+   "dimensions_mm": [
+    46,
+    44,
+    4
+   ],
+   "weight_g": 4.7,
+   "print_time_min": 22,
+   "price_sar": 4,
+   "min_qty": 10,
+   "unit_ar": "حبة",
+   "personalization": null,
+   "image": "images/TL-505-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 26,
+   "note_ar": null
+  },
+  {
+   "id": "TL-506",
+   "slug": "favor-dallah-kc",
+   "name_ar": "ميدالية الدلّة",
+   "name_en": "Saudi dallah keychain",
+   "category": "season_national",
+   "description_ar": "ميدالية دلّة سعودية بخطوط وحلقات بيضاء، توزيعة يوم التأسيس واليوم الوطني والضيافة. تصميم أصلي. التوزيعات تُطلب بالحبة، أقل كمية 10 حبات.",
+   "tags": [
+    "التوزيعات",
+    "يوم التأسيس",
+    "ميداليات"
+   ],
+   "occasions": [
+    "founding_day",
+    "national_day"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PLA Silk"
+   ],
+   "colors": [
+    {
+     "name_ar": "ذهبي سيلك",
+     "hex": "#C9A54A",
+     "image": "images/TL-506-c0.webp"
+    },
+    {
+     "name_ar": "أخضر",
+     "hex": "#1F7A4D",
+     "image": "images/TL-506-c1.webp"
+    },
+    {
+     "name_ar": "بيج",
+     "hex": "#D9C29A",
+     "image": "images/TL-506-c2.webp"
+    },
+    {
+     "name_ar": "كحلي فاتح",
+     "hex": "#34557F",
+     "image": "images/TL-506-c3.webp"
+    }
+   ],
+   "multicolor": true,
+   "assembled": false,
+   "dimensions_mm": [
+    40,
+    59,
+    4
+   ],
+   "weight_g": 2.9,
+   "print_time_min": 16,
+   "price_sar": 3,
+   "min_qty": 10,
+   "unit_ar": "حبة",
+   "personalization": null,
+   "image": "images/TL-506-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 27,
+   "note_ar": null
+  },
+  {
+   "id": "TL-507",
+   "slug": "favor-finjan-favor",
+   "name_ar": "فنجان قهوة للتوزيعات بحافة ذهبية",
+   "name_en": "Finjan favor cup",
+   "category": "season_hosting",
+   "description_ar": "فنجان قهوة عربي صغير بحافة وقاعدة ذهبية، يتعبّى تمر أو حلاو أو شوكولاتة، توزيعة ضيافة ويوم التأسيس وأعراس (5 سم). تصميم أصلي. التوزيعات تُطلب بالحبة، أقل كمية 10 حبات.",
+   "tags": [
+    "التوزيعات",
+    "ضيافة"
+   ],
+   "occasions": [
+    "hosting",
+    "founding_day",
+    "wedding"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA"
+   ],
+   "colors": [
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-507-c0.webp"
+    },
+    {
+     "name_ar": "أخضر",
+     "hex": "#1F7A4D",
+     "image": "images/TL-507-c1.webp"
+    },
+    {
+     "name_ar": "كحلي غامق",
+     "hex": "#16263F",
+     "image": "images/TL-507-c2.webp"
+    },
+    {
+     "name_ar": "بيج",
+     "hex": "#D9C29A",
+     "image": "images/TL-507-c3.webp"
+    }
+   ],
+   "multicolor": true,
+   "assembled": false,
+   "dimensions_mm": [
+    49,
+    49,
+    34
+   ],
+   "weight_g": 11.2,
+   "print_time_min": 42,
+   "price_sar": 6,
+   "min_qty": 10,
+   "unit_ar": "حبة",
+   "personalization": null,
+   "image": "images/TL-507-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 28,
    "note_ar": null
   },
   {
