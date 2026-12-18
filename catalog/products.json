@@ -1,7 +1,7 @@
 {
  "version": 1,
  "currency": "SAR",
- "generated": "2026-12-11",
+ "generated": "2026-12-18T14:59:10.954Z",
  "categories": [
   {
    "id": "season_ramadan",
@@ -316,7 +316,7 @@
     50,
     95
    ],
-   "weight_g": 48.0,
+   "weight_g": 48,
    "print_time_min": 200,
    "price_sar": 28,
    "min_qty": 1,
@@ -524,7 +524,7 @@
     80,
     185
    ],
-   "weight_g": 166.0,
+   "weight_g": 166,
    "print_time_min": 333,
    "price_sar": 55,
    "min_qty": 1,
@@ -1375,7 +1375,7 @@
     15,
     212
    ],
-   "weight_g": 77.0,
+   "weight_g": 77,
    "print_time_min": 197,
    "price_sar": 30,
    "min_qty": 1,
@@ -2382,7 +2382,7 @@
     97,
     4
    ],
-   "weight_g": 81.0,
+   "weight_g": 81,
    "print_time_min": 205,
    "price_sar": 31,
    "min_qty": 1,
@@ -2737,7 +2737,7 @@
     96,
     195
    ],
-   "weight_g": 197.0,
+   "weight_g": 197,
    "print_time_min": 681,
    "price_sar": 92,
    "min_qty": 1,
@@ -2954,7 +2954,7 @@
     48,
     186
    ],
-   "weight_g": 90.0,
+   "weight_g": 90,
    "print_time_min": 261,
    "price_sar": 38,
    "min_qty": 1,
@@ -3678,7 +3678,7 @@
     146,
     14
    ],
-   "weight_g": 36.0,
+   "weight_g": 36,
    "print_time_min": 123,
    "price_sar": 19,
    "min_qty": 1,
@@ -4106,7 +4106,7 @@
     254,
     196
    ],
-   "weight_g": 154.0,
+   "weight_g": 154,
    "print_time_min": 292,
    "price_sar": 54,
    "min_qty": 1,
@@ -4735,7 +4735,7 @@
     124,
     152
    ],
-   "weight_g": 101.0,
+   "weight_g": 101,
    "print_time_min": 217,
    "price_sar": 36,
    "min_qty": 1,
@@ -5221,7 +5221,7 @@
     90,
     118
    ],
-   "weight_g": 146.0,
+   "weight_g": 146,
    "print_time_min": 227,
    "price_sar": 47,
    "min_qty": 1,
@@ -6134,7 +6134,7 @@
     97,
     102
    ],
-   "weight_g": 66.0,
+   "weight_g": 66,
    "print_time_min": 126,
    "price_sar": 25,
    "min_qty": 1,
@@ -6343,7 +6343,7 @@
     70,
     230
    ],
-   "weight_g": 299.0,
+   "weight_g": 299,
    "print_time_min": 556,
    "price_sar": 92,
    "min_qty": 1,
@@ -6547,7 +6547,7 @@
     80,
     52
    ],
-   "weight_g": 150.0,
+   "weight_g": 150,
    "print_time_min": 421,
    "price_sar": 60,
    "min_qty": 1,
@@ -7450,7 +7450,7 @@
     97,
     150
    ],
-   "weight_g": 112.0,
+   "weight_g": 112,
    "print_time_min": 293,
    "price_sar": 43,
    "min_qty": 1,
@@ -7805,7 +7805,7 @@
     67,
     13
    ],
-   "weight_g": 15.0,
+   "weight_g": 15,
    "print_time_min": 55,
    "price_sar": 11,
    "min_qty": 1,
@@ -7946,7 +7946,7 @@
     106,
     34
    ],
-   "weight_g": 19.0,
+   "weight_g": 19,
    "print_time_min": 79,
    "price_sar": 13,
    "min_qty": 1,
@@ -9283,7 +9283,7 @@
     73,
     57
    ],
-   "weight_g": 79.0,
+   "weight_g": 79,
    "print_time_min": 301,
    "price_sar": 41,
    "min_qty": 1,
@@ -11522,7 +11522,7 @@
     78,
     94
    ],
-   "weight_g": 94.0,
+   "weight_g": 94,
    "print_time_min": 162,
    "price_sar": 36,
    "min_qty": 1,
@@ -12047,7 +12047,7 @@
     40,
     45
    ],
-   "weight_g": 30.0,
+   "weight_g": 30,
    "print_time_min": 93,
    "price_sar": 16,
    "min_qty": 1,
@@ -12109,7 +12109,7 @@
     120,
     41
    ],
-   "weight_g": 122.0,
+   "weight_g": 122,
    "print_time_min": 184,
    "price_sar": 49,
    "min_qty": 1,
@@ -12232,7 +12232,7 @@
     16,
     4
    ],
-   "weight_g": 6.0,
+   "weight_g": 6,
    "print_time_min": 20,
    "price_sar": 12,
    "min_qty": 1,
@@ -12557,7 +12557,7 @@
     70,
     90
    ],
-   "weight_g": 95.0,
+   "weight_g": 95,
    "print_time_min": 248,
    "price_sar": 37,
    "min_qty": 1,
@@ -12804,7 +12804,7 @@
     26,
     70
    ],
-   "weight_g": 46.0,
+   "weight_g": 46,
    "print_time_min": 129,
    "price_sar": 21,
    "min_qty": 1,
@@ -14012,7 +14012,7 @@
     69,
     160
    ],
-   "weight_g": 176.0,
+   "weight_g": 176,
    "print_time_min": 388,
    "price_sar": 64,
    "min_qty": 1,
@@ -14064,7 +14064,7 @@
     66,
     4
    ],
-   "weight_g": 8.0,
+   "weight_g": 8,
    "print_time_min": 28,
    "price_sar": 10,
    "min_qty": 1,
@@ -15052,7 +15052,7 @@
     131,
     29
    ],
-   "weight_g": 86.0,
+   "weight_g": 86,
    "print_time_min": 276,
    "price_sar": 41,
    "min_qty": 1,
@@ -15527,7 +15527,7 @@
     60,
     40
    ],
-   "weight_g": 18.0,
+   "weight_g": 18,
    "print_time_min": 103,
    "price_sar": 13,
    "min_qty": 10,
@@ -16720,7 +16720,7 @@
     49,
     34
    ],
-   "weight_g": 11.0,
+   "weight_g": 11,
    "print_time_min": 22,
    "price_sar": 5,
    "min_qty": 10,
@@ -17319,7 +17319,7 @@
     63,
     86
    ],
-   "weight_g": 47.0,
+   "weight_g": 47,
    "print_time_min": 145,
    "price_sar": 22,
    "min_qty": 1,
@@ -17456,7 +17456,7 @@
     106,
     120
    ],
-   "weight_g": 91.0,
+   "weight_g": 91,
    "print_time_min": 248,
    "price_sar": 37,
    "min_qty": 1,
@@ -18008,7 +18008,7 @@
     40,
     10
    ],
-   "weight_g": 5.0,
+   "weight_g": 5,
    "print_time_min": 22,
    "price_sar": 4,
    "min_qty": 10,
@@ -18484,7 +18484,7 @@
     66,
     11
    ],
-   "weight_g": 14.0,
+   "weight_g": 14,
    "print_time_min": 51,
    "price_sar": 11,
    "min_qty": 1,
@@ -18756,7 +18756,7 @@
     88,
     86
    ],
-   "weight_g": 29.0,
+   "weight_g": 29,
    "print_time_min": 95,
    "price_sar": 16,
    "min_qty": 1,
@@ -18824,7 +18824,7 @@
     65,
     25
    ],
-   "weight_g": 35.0,
+   "weight_g": 35,
    "print_time_min": 112,
    "price_sar": 18,
    "min_qty": 1,
@@ -19382,7 +19382,7 @@
     98,
     140
    ],
-   "weight_g": 26.0,
+   "weight_g": 26,
    "print_time_min": 87,
    "price_sar": 15,
    "min_qty": 1,
@@ -19940,7 +19940,7 @@
     76,
     4
    ],
-   "weight_g": 15.0,
+   "weight_g": 15,
    "print_time_min": 54,
    "price_sar": 11,
    "min_qty": 1,
@@ -20985,7 +20985,7 @@
     177,
     90
    ],
-   "weight_g": 392.0,
+   "weight_g": 392,
    "print_time_min": 846,
    "price_sar": 127,
    "min_qty": 1,
@@ -21284,6 +21284,38 @@
     130
    ],
    "print_time_min": 300,
+   "personalization": null,
+   "min_qty": 1,
+   "note_ar": null
+  },
+  {
+   "id": "U-009",
+   "rank": 999,
+   "name_ar": "تاج فيسيرس (مقاس يُلبس)",
+   "category": "cmxkc43y9",
+   "price_sar": 58,
+   "price_from": false,
+   "featured": false,
+   "description_ar": "تاج ملكي مطبوع ثلاثي الأبعاد بمقاس حقيقي يُلبس على الرأس، بتفاصيل نقوش التنين. يصلح للتصوير والحفلات التنكرية والعرض على الرف. مطبوع من PLA خفيف ومتين، ويتوفر بعدة ألوان. منتج مطبوع من معجبين، وليس منتجًا رسميًا.",
+   "materials_allowed": [
+    "PLA"
+   ],
+   "material": "PLA",
+   "colors": [
+    {
+     "name_ar": "فضي و ذهبي",
+     "hex": "#b09d1c"
+    }
+   ],
+   "image": "images/U-U-009-p0-mxt462on.jpg",
+   "image_is_placeholder": false,
+   "image_note_ar": null,
+   "dimensions_mm": [
+    1940,
+    2190,
+    650
+   ],
+   "print_time_min": 270,
    "personalization": null,
    "min_qty": 1,
    "note_ar": null
