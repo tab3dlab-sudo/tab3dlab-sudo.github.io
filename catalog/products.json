@@ -21007,62 +21007,6 @@
    "note_ar": null
   },
   {
-   "id": "TL-571",
-   "slug": "eid-thermoformed-gift-box",
-   "name_ar": "علبة توزيعات العيد بفيونكة",
-   "name_en": "Eid favour gift box with bow",
-   "category": "season_eid",
-   "description_ar": "علبة توزيعات أنيقة بفيونكة، مقاسها تقريبًا 7.9 × 7.9 سم وارتفاعها مع الفيونكة 6.9 سم. جسمها وغطاها مشكّلين بالحرارة من شرائح رقيقة فتطلع ناعمة ولامعة مثل العلب الجاهزة، ويجمعهم حزام وشريطة متقاطعة وفيونكة. تتوفر وردي للبنات وكحلي للأولاد (العلبة والفيونكة بنفس اللون). تُباع بالحبة، أقل طلب 10 حبات. مناسبة لتوزيعات العيد والمواليد والتخرج.",
-   "tags": [
-    "التوزيعات",
-    "العيد"
-   ],
-   "occasions": [
-    "eid",
-    "baby",
-    "graduation"
-   ],
-   "material": "PETG",
-   "materials_allowed": [
-    "PETG",
-    "PLA"
-   ],
-   "colors": [
-    {
-     "name_ar": "بنات وردي",
-     "hex": "#E8A0B4",
-     "image": "images/TL-571-c0.webp"
-    },
-    {
-     "name_ar": "أولاد كحلي",
-     "hex": "#16263F",
-     "image": "images/TL-571-c1.webp"
-    }
-   ],
-   "multicolor": false,
-   "assembled": true,
-   "dimensions_mm": [
-    79,
-    79,
-    69
-   ],
-   "weight_g": 25.1,
-   "print_time_min": 52,
-   "price_sar": 15,
-   "min_qty": 10,
-   "unit_ar": "حبة",
-   "personalization": null,
-   "image": "images/TL-571-c0.webp",
-   "image_is_placeholder": false,
-   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
-   "gallery": [],
-   "price_from": false,
-   "featured": true,
-   "rank": 3,
-   "note_ar": null,
-   "hidden": false
-  },
-  {
    "id": "U-001",
    "rank": 999,
    "name_ar": "مجسم التنين Drogon",
