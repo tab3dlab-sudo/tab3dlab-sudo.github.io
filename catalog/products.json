@@ -16730,6 +16730,265 @@
    "note_ar": null
   },
   {
+   "id": "TL-508",
+   "slug": "favor-najdi-door-box",
+   "name_ar": "علبة الباب النجدي للتوزيعات",
+   "name_en": "Najdi double-door favor box",
+   "category": "season_national",
+   "description_ar": "علبة على شكل باب نجدي بدفتين تنفتح، بشرفات نجدية ونقوش مثلثات وحلقات ذهبية، تتعبّى تمر أو حلاو أو عطر صغير (5.6×2.8×8.4 سم). توزيعة يوم التأسيس والمناسبات. تصميم أصلي. التوزيعات تُطلب بالحبة، أقل كمية 10 حبات. القطع الملوّنة تُطبع منفصلة وتُركّب.",
+   "tags": [
+    "التوزيعات",
+    "يوم التأسيس"
+   ],
+   "occasions": [
+    "founding_day",
+    "national_day"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA"
+   ],
+   "colors": [
+    {
+     "name_ar": "بني تمر",
+     "hex": "#6B3A1E",
+     "image": "images/TL-508-c0.webp"
+    },
+    {
+     "name_ar": "أسود",
+     "hex": "#2B2F36",
+     "image": "images/TL-508-c1.webp"
+    },
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-508-c2.webp"
+    },
+    {
+     "name_ar": "كحلي غامق",
+     "hex": "#16263F",
+     "image": "images/TL-508-c3.webp"
+    }
+   ],
+   "multicolor": true,
+   "assembled": true,
+   "dimensions_mm": [
+    56,
+    29,
+    84
+   ],
+   "weight_g": 37.3,
+   "print_time_min": 124,
+   "price_sar": 17,
+   "min_qty": 10,
+   "unit_ar": "حبة",
+   "personalization": null,
+   "image": "images/TL-508-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 29,
+   "note_ar": null
+  },
+  {
+   "id": "TL-509",
+   "slug": "favor-candy-bowl",
+   "name_ar": "صحن الحلاوة الكبير للضيافة",
+   "name_en": "Wrapped-candy serving bowl",
+   "category": "season_hosting",
+   "description_ar": "صحن ضيافة كبير على شكل حلاوة مفتوحة بأطراف ملتوية (حوالي 20 سم)، للحلاو والشوكولاتة في العيد والمناسبات. تصميم أصلي.",
+   "tags": [
+    "ضيافة"
+   ],
+   "occasions": [
+    "hosting",
+    "founding_day",
+    "wedding"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PLA Silk"
+   ],
+   "colors": [
+    {
+     "name_ar": "أحمر",
+     "hex": "#C0392B",
+     "image": "images/TL-509-c0.webp"
+    },
+    {
+     "name_ar": "وردي",
+     "hex": "#E8A0B4",
+     "image": "images/TL-509-c1.webp"
+    },
+    {
+     "name_ar": "نعناعي",
+     "hex": "#8FD3C1",
+     "image": "images/TL-509-c2.webp"
+    },
+    {
+     "name_ar": "بنفسجي فاتح",
+     "hex": "#B9A3E3",
+     "image": "images/TL-509-c3.webp"
+    },
+    {
+     "name_ar": "ذهبي سيلك",
+     "hex": "#C9A54A",
+     "image": "images/TL-509-c4.webp"
+    },
+    {
+     "name_ar": "سماوي",
+     "hex": "#7FA7D6",
+     "image": "images/TL-509-c5.webp"
+    }
+   ],
+   "multicolor": true,
+   "assembled": false,
+   "dimensions_mm": [
+    204,
+    90,
+    83
+   ],
+   "weight_g": 114.2,
+   "print_time_min": 295,
+   "price_sar": 45,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-509-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 30,
+   "note_ar": null
+  },
+  {
+   "id": "TL-510",
+   "slug": "favor-grad-shield",
+   "name_ar": "درع التخرج بالاسم",
+   "name_en": "Graduation name shield",
+   "category": "season_graduation",
+   "description_ar": "درع دائري بإطار ذهبي وقبعة تخرج ونجوم، عليه اسم الخريج/ة والسنة و«مبروك التخرج»، مع قاعدة يوقف عليها (11 سم). تصميم أصلي.",
+   "tags": [
+    "تخرج"
+   ],
+   "occasions": [
+    "graduation"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA"
+   ],
+   "colors": [
+    {
+     "name_ar": "أسود",
+     "hex": "#2B2F36",
+     "image": "images/TL-510-c0.webp"
+    },
+    {
+     "name_ar": "كحلي غامق",
+     "hex": "#16263F",
+     "image": "images/TL-510-c1.webp"
+    },
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-510-c2.webp"
+    },
+    {
+     "name_ar": "كحلي فاتح",
+     "hex": "#34557F",
+     "image": "images/TL-510-c3.webp"
+    }
+   ],
+   "multicolor": true,
+   "assembled": false,
+   "dimensions_mm": [
+    110,
+    149,
+    12
+   ],
+   "weight_g": 34.5,
+   "print_time_min": 111,
+   "price_sar": 19,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": {
+    "type": "text",
+    "label_ar": "الاسم والسنة",
+    "max_chars": 14
+   },
+   "image": "images/TL-510-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 31,
+   "note_ar": null
+  },
+  {
+   "id": "TL-511",
+   "slug": "favor-najdi-rosette",
+   "name_ar": "كوستر الوردة النجدية",
+   "name_en": "Najdi rosette coaster",
+   "category": "season_national",
+   "description_ar": "كوستر بنقشة الوردة النجدية الشعبية بألوان الأحمر والأخضر والذهبي، للضيافة ويوم التأسيس (10 سم). يُطلب بالقطعة، أقل كمية 4. تصميم أصلي مستوحى من النقوش النجدية.",
+   "tags": [
+    "يوم التأسيس"
+   ],
+   "occasions": [
+    "founding_day",
+    "national_day"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA"
+   ],
+   "colors": [
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-511-c0.webp"
+    },
+    {
+     "name_ar": "بيج",
+     "hex": "#D9C29A",
+     "image": "images/TL-511-c1.webp"
+    },
+    {
+     "name_ar": "أسود",
+     "hex": "#2B2F36",
+     "image": "images/TL-511-c2.webp"
+    }
+   ],
+   "multicolor": true,
+   "assembled": false,
+   "dimensions_mm": [
+    100,
+    100,
+    4
+   ],
+   "weight_g": 24.2,
+   "print_time_min": 82,
+   "price_sar": 13,
+   "min_qty": 4,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-511-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 32,
+   "note_ar": null
+  },
+  {
    "id": "U-001",
    "rank": 999,
    "name_ar": "مجسم التنين Drogon",

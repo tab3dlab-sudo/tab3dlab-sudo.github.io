@@ -626,7 +626,7 @@ function renderCats(){
 }
 const tagOf=p=>p.personalization?.type==="brief"?"مخصص":p.personalization?.type==="image"?"بشعارك":p.personalization?"باسمك":"";
 const isFrom=p=>!!(p.price_from||p.personalization?.type==="brief");
-const priceHtml=p=>`${isFrom(p)?'<small>يبدأ من </small>':""}${esc(Number(p.price_sar).toLocaleString("en-US"))} <small>ر.س${(p.min_qty||1)>1?" للقطعة":""}</small>`;
+const priceHtml=p=>`${isFrom(p)?'<small>يبدأ من </small>':""}${esc(Number(p.price_sar).toLocaleString("en-US"))} <small>ر.س${(p.min_qty||1)>1?" لل"+esc(p.unit_ar||"قطعة"):""}</small>`;
 const card=p=>`<article class="pc">
   <button class="ph" data-open="${esc(p.id)}" aria-label="${esc(p.name_ar)}">${pimg(p)}${tagOf(p)?`<span class="tag">${tagOf(p)}</span>`:""}${p.image_note_ar?'<span class="ill">صورة توضيحية</span>':""}</button>
   <div class="bd"><h3>${esc(p.name_ar)}</h3><p class="meta">${esc((p.materials_allowed||[p.material]).join(" · "))}</p>
@@ -672,7 +672,7 @@ function openProduct(id){
  $("#addF").addEventListener("submit",e=>{e.preventDefault();const f=e.target;
   const col=p.colors?.[+f.c.value]||{};
   const im=$("#pImg")?.files?.[0];const refs=[...($("#pRef")?.files||[])].map(f=>f.name);
-  cart.push({k:"p",id:p.id,name:p.name_ar,cat:p.category,img:p.colors?.[+f.c.value]?.image||(p.image&&!p.image_is_placeholder?p.image:null),min:mq,files:im?[im.name]:refs.length?refs:undefined,brief:$("#pBrief")?.value||"",from:isFrom(p),price:isFrom(p)?null:Number(p.price_sar),base:Number(p.price_sar),qty:Math.max(mq,+$("#pQty").value||mq),mat:f.m.value,color:col.name_ar||"",hex:col.hex||"",text:$("#pText")?.value||"",theme:$("#pTheme")?.value||""});
+  cart.push({k:"p",id:p.id,name:p.name_ar,cat:p.category,img:p.colors?.[+f.c.value]?.image||(p.image&&!p.image_is_placeholder?p.image:null),min:mq,unit:p.unit_ar||"قطعة",files:im?[im.name]:refs.length?refs:undefined,brief:$("#pBrief")?.value||"",from:isFrom(p),price:isFrom(p)?null:Number(p.price_sar),base:Number(p.price_sar),qty:Math.max(mq,+$("#pQty").value||mq),mat:f.m.value,color:col.name_ar||"",hex:col.hex||"",text:$("#pText")?.value||"",theme:$("#pTheme")?.value||""});
   save();$("#dlgP").close();toast("انضاف للسلة");});
  $("#dlgP").showModal();
 }
@@ -721,7 +721,7 @@ function renderCart(){
  $("#cartCount").textContent=cart.reduce((s,i)=>s+i.qty,0);
  if(!cart.length){$("#cartBody").innerHTML=`<div class="empty">سلتك فاضية.<br><a href="#shop" id="goShop">تصفح التصاميم الجاهزة</a></div>`;$("#cartFoot").innerHTML="";$("#goShop").onclick=closeCart;return}
  $("#cartBody").innerHTML=cart.map((i,n)=>`<div class="ci"><div class="th">${i.k==="p"?(i.img?pic(i.img,"","width:56px;height:56px;border-radius:12px;object-fit:cover;display:block"):art({category:i.cat,colors:[{hex:i.hex}]})):`<svg viewBox="0 0 24 24" width="28" fill="none" stroke="var(--pri)" stroke-width="1.8"><path d="M14 3H6a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V8z"/><path d="M14 3v5h5"/></svg>`}</div>
- <div><b>${esc(i.name)}</b><small>${esc([i.mat,i.color,i.text&&("النص: "+i.text),i.theme&&("الثيم: "+i.theme),i.files?.length&&(i.files.length+" ملف")].filter(Boolean).join(" · "))}</small><small>${i.price!=null?sar(i.price*i.qty)+((i.min||1)>1?` (${sar(i.price)} للحبة، أقل كمية ${i.min})`:""):i.from?`يبدأ من ${sar(i.base)} للقطعة`:"السعر بعد مراجعة الطلب"}</small></div>
+ <div><b>${esc(i.name)}</b><small>${esc([i.mat,i.color,i.text&&("النص: "+i.text),i.theme&&("الثيم: "+i.theme),i.files?.length&&(i.files.length+" ملف")].filter(Boolean).join(" · "))}</small><small>${i.price!=null?sar(i.price*i.qty)+((i.min||1)>1?` (${sar(i.price)} لل${esc(i.unit||"قطعة")}، أقل كمية ${i.min})`:""):i.from?`يبدأ من ${sar(i.base)} للقطعة`:"السعر بعد مراجعة الطلب"}</small></div>
  <div style="display:grid;gap:6px;justify-items:end"><div class="qty"><button data-q="${n}" data-d="-1" aria-label="أنقص">−</button><span>${i.qty}</span><button data-q="${n}" data-d="1" aria-label="زِد">+</button></div></div></div>`).join("");
  const hasQ=cart.some(i=>i.price==null);
  $("#cartFoot").innerHTML=`<div class="sum"><span>المجموع المبدئي</span><b>${sar(subtotal())}</b></div>${hasQ?'<p class="note" style="margin:0">الطلبات المخصصة نرسل سعرها بعد مراجعتها.</p>':""}<p class="note" style="margin:0">رسوم التوصيل على المشتري حسب شركة الشحن، ونرسلها لك مع تأكيد الطلب.</p><p class="note" style="margin:0">التوصيل لجميع أنحاء المملكة، ويوصلك تقريباً بين ${ETA()}${hasQ?" (الطلبات المخصصة نحدد موعدها معك)":""}.</p><button class="btn" id="toCheck">إتمام الطلب</button>`;
