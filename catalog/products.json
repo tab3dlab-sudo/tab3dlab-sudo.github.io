@@ -404,7 +404,8 @@
    "price_from": false,
    "featured": true,
    "rank": 3,
-   "note_ar": null
+   "note_ar": null,
+   "production_note": ""
   },
   {
    "id": "TL-415",
@@ -4338,7 +4339,8 @@
    "price_from": false,
    "featured": true,
    "rank": 58,
-   "note_ar": null
+   "note_ar": null,
+   "production_note": ""
   },
   {
    "id": "TL-316",
@@ -4615,7 +4617,8 @@
    "price_from": false,
    "featured": true,
    "rank": 62,
-   "note_ar": null
+   "note_ar": null,
+   "production_note": ""
   },
   {
    "id": "TL-321",
@@ -9225,7 +9228,8 @@
    "price_from": false,
    "featured": true,
    "rank": 128,
-   "note_ar": null
+   "note_ar": null,
+   "production_note": ""
   },
   {
    "id": "TL-389",
@@ -9925,7 +9929,8 @@
    "price_from": false,
    "featured": true,
    "rank": 138,
-   "note_ar": null
+   "note_ar": null,
+   "production_note": ""
   },
   {
    "id": "TL-399",
@@ -10567,7 +10572,8 @@
    "price_from": false,
    "featured": true,
    "rank": 147,
-   "note_ar": null
+   "note_ar": null,
+   "production_note": ""
   },
   {
    "id": "TL-408",
@@ -16986,6 +16992,4087 @@
    "price_from": false,
    "featured": true,
    "rank": 32,
+   "note_ar": null
+  },
+  {
+   "id": "TL-512",
+   "slug": "year-1308956",
+   "name_ar": "صحن قبعة التخرج",
+   "name_en": "Graduation cap bowl",
+   "category": "season_graduation",
+   "description_ar": "صحن ضيافة على شكل قبعة تخرج مقلوبة بشرّابة، للحلاو والشوكولاتة في حفلات التخرج. التصميم: Solidify3D — ترخيص ملكية عامة CC0 (Printables).",
+   "tags": [
+    "التخرج",
+    "تخرج"
+   ],
+   "occasions": [
+    "graduation"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PLA Silk"
+   ],
+   "colors": [
+    {
+     "name_ar": "أسود",
+     "hex": "#2B2F36",
+     "image": "images/TL-512-c0.webp"
+    },
+    {
+     "name_ar": "كحلي فاتح",
+     "hex": "#34557F",
+     "image": "images/TL-512-c1.webp"
+    },
+    {
+     "name_ar": "ذهبي سيلك",
+     "hex": "#C9A54A",
+     "image": "images/TL-512-c2.webp"
+    },
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-512-c3.webp"
+    }
+   ],
+   "multicolor": false,
+   "dimensions_mm": [
+    128,
+    86,
+    8
+   ],
+   "weight_g": 11.9,
+   "print_time_min": 44,
+   "price_sar": 10,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-512-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "source": {
+    "type": "licensed",
+    "license": "CC0",
+    "author": "Solidify3D",
+    "url": "https://www.printables.com/model/1308956"
+   },
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 0,
+   "note_ar": null
+  },
+  {
+   "id": "TL-513",
+   "slug": "year-67236",
+   "name_ar": "ميدالية تخرج 2027",
+   "name_en": "Class of 2027 graduation keychain",
+   "category": "season_graduation",
+   "description_ar": "ميدالية تخرج بقبعة ورقم السنة، توزيعة حلوة لحفل التخرج. التوزيعات تُطلب بالحبة، أقل كمية 10 حبات. التصميم: cedarrapidsboy — ترخيص ملكية عامة CC0 (Printables).",
+   "tags": [
+    "التوزيعات",
+    "التخرج",
+    "تخرج"
+   ],
+   "occasions": [
+    "graduation"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PLA Silk"
+   ],
+   "colors": [
+    {
+     "name_ar": "أسود",
+     "hex": "#2B2F36",
+     "image": "images/TL-513-c0.webp"
+    },
+    {
+     "name_ar": "كحلي فاتح",
+     "hex": "#34557F",
+     "image": "images/TL-513-c1.webp"
+    },
+    {
+     "name_ar": "ذهبي سيلك",
+     "hex": "#C9A54A",
+     "image": "images/TL-513-c2.webp"
+    },
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-513-c3.webp"
+    }
+   ],
+   "multicolor": false,
+   "dimensions_mm": [
+    81,
+    24,
+    4
+   ],
+   "weight_g": 5.1,
+   "print_time_min": 23,
+   "price_sar": 4,
+   "min_qty": 10,
+   "unit_ar": "حبة",
+   "personalization": null,
+   "image": "images/TL-513-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "source": {
+    "type": "licensed",
+    "license": "CC0",
+    "author": "cedarrapidsboy",
+    "url": "https://www.printables.com/model/67236"
+   },
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 0,
+   "note_ar": null
+  },
+  {
+   "id": "TL-514",
+   "slug": "year-848272",
+   "name_ar": "توبر كب كيك قبعة التخرج",
+   "name_en": "Graduation cap cupcake topper",
+   "category": "season_graduation",
+   "description_ar": "توبر صغير على شكل قبعة تخرج بشرّابة يتغرز في الكب كيك أو الكيك. التوزيعات تُطلب بالحبة، أقل كمية 10 حبات. التصميم: MKLand — ترخيص ملكية عامة CC0 (Printables).",
+   "tags": [
+    "التوزيعات",
+    "التخرج",
+    "تخرج"
+   ],
+   "occasions": [
+    "graduation"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PLA Silk"
+   ],
+   "colors": [
+    {
+     "name_ar": "أسود",
+     "hex": "#2B2F36",
+     "image": "images/TL-514-c0.webp"
+    },
+    {
+     "name_ar": "ذهبي سيلك",
+     "hex": "#C9A54A",
+     "image": "images/TL-514-c1.webp"
+    },
+    {
+     "name_ar": "كحلي فاتح",
+     "hex": "#34557F",
+     "image": "images/TL-514-c2.webp"
+    },
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-514-c3.webp"
+    }
+   ],
+   "multicolor": false,
+   "dimensions_mm": [
+    47,
+    63,
+    4
+   ],
+   "weight_g": 2.6,
+   "print_time_min": 15,
+   "price_sar": 3,
+   "min_qty": 10,
+   "unit_ar": "حبة",
+   "personalization": null,
+   "image": "images/TL-514-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "source": {
+    "type": "licensed",
+    "license": "CC0",
+    "author": "MKLand",
+    "url": "https://www.printables.com/model/848272"
+   },
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 0,
+   "note_ar": null
+  },
+  {
+   "id": "TL-515",
+   "slug": "year-202588",
+   "name_ar": "مقلمة منسوجة",
+   "name_en": "Woven pencil holder",
+   "category": "season_school",
+   "description_ar": "مقلمة مكتب بنقشة منسوجة كأنها خوص، شكلها راقي على المكتب. التصميم: JamesThePrinter — ترخيص ملكية عامة CC0 (Printables).",
+   "tags": [
+    "العودة للمدارس",
+    "المدارس"
+   ],
+   "occasions": [
+    "back_to_school"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PLA Silk"
+   ],
+   "colors": [
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-515-c0.webp"
+    },
+    {
+     "name_ar": "بيج",
+     "hex": "#E8DCC4",
+     "image": "images/TL-515-c1.webp"
+    },
+    {
+     "name_ar": "سماوي",
+     "hex": "#7FA7D6",
+     "image": "images/TL-515-c2.webp"
+    },
+    {
+     "name_ar": "وردي",
+     "hex": "#E8A0B4",
+     "image": "images/TL-515-c3.webp"
+    },
+    {
+     "name_ar": "أخضر",
+     "hex": "#1E7B4F",
+     "image": "images/TL-515-c4.webp"
+    }
+   ],
+   "multicolor": false,
+   "dimensions_mm": [
+    88,
+    89,
+    95
+   ],
+   "weight_g": 96.8,
+   "print_time_min": 260,
+   "price_sar": 38,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-515-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "source": {
+    "type": "licensed",
+    "license": "CC0",
+    "author": "JamesThePrinter",
+    "url": "https://www.printables.com/model/202588"
+   },
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 0,
+   "note_ar": null
+  },
+  {
+   "id": "TL-516",
+   "slug": "year-346623",
+   "name_ar": "فاصل كتاب القطة المتلصصة",
+   "name_en": "Peeking cat bookmark",
+   "category": "season_school",
+   "description_ar": "فاصل كتاب بقطة تطل من بين الصفحات وكفوفها ماسكة الورق، هدية لطيفة لمحبي القراءة. التصميم: Schrittmotor — ترخيص CC BY-SA 4.0 (Printables).",
+   "tags": [
+    "العودة للمدارس",
+    "المدارس"
+   ],
+   "occasions": [
+    "back_to_school"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PLA Silk"
+   ],
+   "colors": [
+    {
+     "name_ar": "أسود",
+     "hex": "#2B2F36",
+     "image": "images/TL-516-c0.webp"
+    },
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-516-c1.webp"
+    },
+    {
+     "name_ar": "رملي",
+     "hex": "#D9B98C",
+     "image": "images/TL-516-c2.webp"
+    },
+    {
+     "name_ar": "وردي",
+     "hex": "#E8A0B4",
+     "image": "images/TL-516-c3.webp"
+    }
+   ],
+   "multicolor": false,
+   "dimensions_mm": [
+    57,
+    85,
+    19
+   ],
+   "weight_g": 5.8,
+   "print_time_min": 25,
+   "price_sar": 10,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-516-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "source": {
+    "type": "licensed",
+    "license": "CC BY-SA 4.0",
+    "author": "Schrittmotor",
+    "url": "https://www.printables.com/model/346623"
+   },
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 0,
+   "note_ar": null
+  },
+  {
+   "id": "TL-517",
+   "slug": "year-1392898",
+   "name_ar": "مقلمة القطة",
+   "name_en": "Cat pencil holder",
+   "category": "season_school",
+   "description_ar": "منظم مكتب على شكل قطة، تتركب أكثر من وحدة جنب بعض. التصميم: codexlibris — ترخيص CC BY-SA 4.0 (Printables).",
+   "tags": [
+    "العودة للمدارس",
+    "المدارس"
+   ],
+   "occasions": [
+    "back_to_school"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PLA Silk"
+   ],
+   "colors": [
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-517-c0.webp"
+    },
+    {
+     "name_ar": "وردي",
+     "hex": "#E8A0B4",
+     "image": "images/TL-517-c1.webp"
+    },
+    {
+     "name_ar": "سماوي",
+     "hex": "#7FA7D6",
+     "image": "images/TL-517-c2.webp"
+    },
+    {
+     "name_ar": "أسود",
+     "hex": "#2B2F36",
+     "image": "images/TL-517-c3.webp"
+    }
+   ],
+   "multicolor": false,
+   "dimensions_mm": [
+    87,
+    63,
+    86
+   ],
+   "weight_g": 47.0,
+   "print_time_min": 145,
+   "price_sar": 22,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-517-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "source": {
+    "type": "licensed",
+    "license": "CC BY-SA 4.0",
+    "author": "codexlibris",
+    "url": "https://www.printables.com/model/1392898"
+   },
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 0,
+   "note_ar": null
+  },
+  {
+   "id": "TL-518",
+   "slug": "year-341184",
+   "name_ar": "فاصل كتاب القلب",
+   "name_en": "Heart bookmark",
+   "category": "season_school",
+   "description_ar": "فاصل كتاب على شكل قلب ينمسك على زاوية الصفحة. التوزيعات تُطلب بالحبة، أقل كمية 10 حبات. التصميم: R3D — ترخيص CC BY 4.0 (Printables).",
+   "tags": [
+    "التوزيعات",
+    "العودة للمدارس",
+    "المدارس"
+   ],
+   "occasions": [
+    "back_to_school"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PLA Silk"
+   ],
+   "colors": [
+    {
+     "name_ar": "وردي",
+     "hex": "#E8A0B4",
+     "image": "images/TL-518-c0.webp"
+    },
+    {
+     "name_ar": "أحمر",
+     "hex": "#C0392B",
+     "image": "images/TL-518-c1.webp"
+    },
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-518-c2.webp"
+    },
+    {
+     "name_ar": "سماوي",
+     "hex": "#7FA7D6",
+     "image": "images/TL-518-c3.webp"
+    }
+   ],
+   "multicolor": false,
+   "dimensions_mm": [
+    56,
+    46,
+    1
+   ],
+   "weight_g": 1.4,
+   "print_time_min": 11,
+   "price_sar": 3,
+   "min_qty": 10,
+   "unit_ar": "حبة",
+   "personalization": null,
+   "image": "images/TL-518-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "source": {
+    "type": "licensed",
+    "license": "CC BY 4.0",
+    "author": "R3D",
+    "url": "https://www.printables.com/model/341184"
+   },
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 0,
+   "note_ar": null
+  },
+  {
+   "id": "TL-519",
+   "slug": "year-322886",
+   "name_ar": "مقلمة القرش",
+   "name_en": "Shark pencil holder",
+   "category": "season_school",
+   "description_ar": "مقلمة على شكل رأس قرش فاتح فمه، الأقلام تطلع من فمه. مرحة لغرف الأطفال. التصميم: PBCreations — ترخيص CC BY 4.0 (Printables).",
+   "tags": [
+    "العودة للمدارس",
+    "المدارس"
+   ],
+   "occasions": [
+    "back_to_school"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PLA Silk"
+   ],
+   "colors": [
+    {
+     "name_ar": "سماوي",
+     "hex": "#7FA7D6",
+     "image": "images/TL-519-c0.webp"
+    },
+    {
+     "name_ar": "كحلي فاتح",
+     "hex": "#34557F",
+     "image": "images/TL-519-c1.webp"
+    },
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-519-c2.webp"
+    },
+    {
+     "name_ar": "أسود",
+     "hex": "#2B2F36",
+     "image": "images/TL-519-c3.webp"
+    }
+   ],
+   "multicolor": false,
+   "dimensions_mm": [
+    198,
+    106,
+    120
+   ],
+   "weight_g": 91.0,
+   "print_time_min": 248,
+   "price_sar": 37,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-519-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "source": {
+    "type": "licensed",
+    "license": "CC BY 4.0",
+    "author": "PBCreations",
+    "url": "https://www.printables.com/model/322886"
+   },
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 0,
+   "note_ar": null
+  },
+  {
+   "id": "TL-520",
+   "slug": "year-707953",
+   "name_ar": "فاصل كتاب الكلب",
+   "name_en": "Dog bookmark",
+   "category": "season_school",
+   "description_ar": "فاصل كتاب على شكل كلب لطيف ينمسك على حافة الصفحة. التوزيعات تُطلب بالحبة، أقل كمية 10 حبات. التصميم: Otasek3D — ترخيص CC BY-SA 4.0 (Printables).",
+   "tags": [
+    "التوزيعات",
+    "العودة للمدارس",
+    "المدارس"
+   ],
+   "occasions": [
+    "back_to_school"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PLA Silk"
+   ],
+   "colors": [
+    {
+     "name_ar": "رملي",
+     "hex": "#D9B98C",
+     "image": "images/TL-520-c0.webp"
+    },
+    {
+     "name_ar": "بني خشبي",
+     "hex": "#7A4E2D",
+     "image": "images/TL-520-c1.webp"
+    },
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-520-c2.webp"
+    },
+    {
+     "name_ar": "أسود",
+     "hex": "#2B2F36",
+     "image": "images/TL-520-c3.webp"
+    }
+   ],
+   "multicolor": false,
+   "dimensions_mm": [
+    44,
+    101,
+    2
+   ],
+   "weight_g": 5.6,
+   "print_time_min": 24,
+   "price_sar": 4,
+   "min_qty": 10,
+   "unit_ar": "حبة",
+   "personalization": null,
+   "image": "images/TL-520-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "source": {
+    "type": "licensed",
+    "license": "CC BY-SA 4.0",
+    "author": "Otasek3D",
+    "url": "https://www.printables.com/model/707953"
+   },
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 0,
+   "note_ar": null
+  },
+  {
+   "id": "TL-521",
+   "slug": "year-988005",
+   "name_ar": "مقلمة مطبوعة بقفل",
+   "name_en": "Printable pencil case with latch",
+   "category": "season_school",
+   "description_ar": "مقلمة كاملة بمفصلة وقفل تنطبع وتشتغل مباشرة. التصميم: squinn — ترخيص CC BY 4.0 (Printables).",
+   "tags": [
+    "العودة للمدارس",
+    "المدارس"
+   ],
+   "occasions": [
+    "back_to_school"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PLA Silk"
+   ],
+   "colors": [
+    {
+     "name_ar": "كحلي فاتح",
+     "hex": "#34557F",
+     "image": "images/TL-521-c0.webp"
+    },
+    {
+     "name_ar": "سماوي",
+     "hex": "#7FA7D6",
+     "image": "images/TL-521-c1.webp"
+    },
+    {
+     "name_ar": "وردي",
+     "hex": "#E8A0B4",
+     "image": "images/TL-521-c2.webp"
+    },
+    {
+     "name_ar": "أسود",
+     "hex": "#2B2F36",
+     "image": "images/TL-521-c3.webp"
+    },
+    {
+     "name_ar": "أخضر",
+     "hex": "#1E7B4F",
+     "image": "images/TL-521-c4.webp"
+    }
+   ],
+   "multicolor": false,
+   "dimensions_mm": [
+    246,
+    196,
+    40
+   ],
+   "weight_g": 126.2,
+   "print_time_min": 318,
+   "price_sar": 47,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-521-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "source": {
+    "type": "licensed",
+    "license": "CC BY 4.0",
+    "author": "squinn",
+    "url": "https://www.printables.com/model/988005"
+   },
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 0,
+   "note_ar": null
+  },
+  {
+   "id": "TL-522",
+   "slug": "year-393758",
+   "name_ar": "مقلمة الشتر",
+   "name_en": "Shutter box pencil case",
+   "category": "season_school",
+   "description_ar": "مقلمة بغطاء شتر ينسحب وينطوي مثل الأبواب الرول، فكرة مميزة للمدرسة والمكتب. التصميم: 3D Printy — ترخيص CC BY 4.0 (Printables).",
+   "tags": [
+    "العودة للمدارس",
+    "المدارس"
+   ],
+   "occasions": [
+    "back_to_school"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PLA Silk"
+   ],
+   "colors": [
+    {
+     "name_ar": "كحلي فاتح",
+     "hex": "#34557F",
+     "image": "images/TL-522-c0.webp"
+    },
+    {
+     "name_ar": "سماوي",
+     "hex": "#7FA7D6",
+     "image": "images/TL-522-c1.webp"
+    },
+    {
+     "name_ar": "أسود",
+     "hex": "#2B2F36",
+     "image": "images/TL-522-c2.webp"
+    },
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-522-c3.webp"
+    }
+   ],
+   "multicolor": false,
+   "dimensions_mm": [
+    72,
+    182,
+    32
+   ],
+   "weight_g": 91.2,
+   "print_time_min": 248,
+   "price_sar": 37,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-522-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "source": {
+    "type": "licensed",
+    "license": "CC BY 4.0",
+    "author": "3D Printy",
+    "url": "https://www.printables.com/model/393758"
+   },
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 0,
+   "note_ar": null
+  },
+  {
+   "id": "TL-523",
+   "slug": "year-970514",
+   "name_ar": "رأس قلم فدجت دوّار",
+   "name_en": "Twisty fidget pencil topper",
+   "category": "season_school",
+   "description_ar": "رأس يركب على القلم يلف ويطقطق، للتركيز وقت المذاكرة. التوزيعات تُطلب بالحبة، أقل كمية 10 حبات. التصميم: Botannik — ترخيص CC BY-SA 4.0 (Printables).",
+   "tags": [
+    "التوزيعات",
+    "العودة للمدارس",
+    "المدارس"
+   ],
+   "occasions": [
+    "back_to_school"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PLA Silk"
+   ],
+   "colors": [
+    {
+     "name_ar": "سماوي",
+     "hex": "#7FA7D6",
+     "image": "images/TL-523-c0.webp"
+    },
+    {
+     "name_ar": "وردي",
+     "hex": "#E8A0B4",
+     "image": "images/TL-523-c1.webp"
+    },
+    {
+     "name_ar": "أخضر",
+     "hex": "#1E7B4F",
+     "image": "images/TL-523-c2.webp"
+    },
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-523-c3.webp"
+    }
+   ],
+   "multicolor": false,
+   "dimensions_mm": [
+    65,
+    19,
+    53
+   ],
+   "weight_g": 5.7,
+   "print_time_min": 25,
+   "price_sar": 4,
+   "min_qty": 10,
+   "unit_ar": "حبة",
+   "personalization": null,
+   "image": "images/TL-523-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "source": {
+    "type": "licensed",
+    "license": "CC BY-SA 4.0",
+    "author": "Botannik",
+    "url": "https://www.printables.com/model/970514"
+   },
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 0,
+   "note_ar": null
+  },
+  {
+   "id": "TL-524",
+   "slug": "year-372079",
+   "name_ar": "حامل كتاب قابل للطي",
+   "name_en": "Foldable book stand",
+   "category": "season_school",
+   "description_ar": "حامل كتاب أو مصحف ينطوي وينطبع قطعة وحدة بمفاصل جاهزة، مقاس متوسط 20×16 سم. التصميم: Piddey — ترخيص CC BY-SA 4.0 (Printables).",
+   "tags": [
+    "العودة للمدارس",
+    "المدارس"
+   ],
+   "occasions": [
+    "back_to_school"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PLA Silk"
+   ],
+   "colors": [
+    {
+     "name_ar": "أسود",
+     "hex": "#2B2F36",
+     "image": "images/TL-524-c0.webp"
+    },
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-524-c1.webp"
+    },
+    {
+     "name_ar": "بني خشبي",
+     "hex": "#7A4E2D",
+     "image": "images/TL-524-c2.webp"
+    },
+    {
+     "name_ar": "كحلي فاتح",
+     "hex": "#34557F",
+     "image": "images/TL-524-c3.webp"
+    }
+   ],
+   "multicolor": false,
+   "dimensions_mm": [
+    200,
+    160,
+    8
+   ],
+   "weight_g": 89.9,
+   "print_time_min": 246,
+   "price_sar": 36,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-524-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "source": {
+    "type": "licensed",
+    "license": "CC BY-SA 4.0",
+    "author": "Piddey",
+    "url": "https://www.printables.com/model/372079"
+   },
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 0,
+   "note_ar": null
+  },
+  {
+   "id": "TL-525",
+   "slug": "year-1248881",
+   "name_ar": "آيسكريم القطط المكدّسة",
+   "name_en": "Stackable ice cream cats",
+   "category": "season_summer",
+   "description_ar": "آيسكريم بكورتين على شكل قطط فوق بعض، مجسم صيفي لطيف للمكتب أو هدية. التصميم: Whitney Richmond — ترخيص CC BY-SA 4.0 (Printables).",
+   "tags": [
+    "الصيف والإجازة",
+    "الصيف"
+   ],
+   "occasions": [
+    "summer"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PLA Silk"
+   ],
+   "colors": [
+    {
+     "name_ar": "وردي",
+     "hex": "#E8A0B4",
+     "image": "images/TL-525-c0.webp"
+    },
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-525-c1.webp"
+    },
+    {
+     "name_ar": "سماوي",
+     "hex": "#7FA7D6",
+     "image": "images/TL-525-c2.webp"
+    },
+    {
+     "name_ar": "بيج",
+     "hex": "#E8DCC4",
+     "image": "images/TL-525-c3.webp"
+    }
+   ],
+   "multicolor": false,
+   "dimensions_mm": [
+    227,
+    67,
+    51
+   ],
+   "weight_g": 61.7,
+   "print_time_min": 182,
+   "price_sar": 27,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-525-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "source": {
+    "type": "licensed",
+    "license": "CC BY-SA 4.0",
+    "author": "Whitney Richmond",
+    "url": "https://www.printables.com/model/1248881"
+   },
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 0,
+   "note_ar": null
+  },
+  {
+   "id": "TL-526",
+   "slug": "year-853134",
+   "name_ar": "علبة آيسكريم بالكون",
+   "name_en": "Ice cream cone container",
+   "category": "season_summer",
+   "description_ar": "علبة على شكل آيسكريم بكون، الكورة غطاء يتعبّى تحتها حلاو. توزيعة صيفية وأعياد ميلاد. التصميم: Bearded Printer — ترخيص CC BY 4.0 (Printables).",
+   "tags": [
+    "الصيف والإجازة",
+    "الصيف"
+   ],
+   "occasions": [
+    "summer"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PLA Silk"
+   ],
+   "colors": [
+    {
+     "name_ar": "وردي",
+     "hex": "#E8A0B4",
+     "image": "images/TL-526-c0.webp"
+    },
+    {
+     "name_ar": "بيج",
+     "hex": "#E8DCC4",
+     "image": "images/TL-526-c1.webp"
+    },
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-526-c2.webp"
+    },
+    {
+     "name_ar": "سماوي",
+     "hex": "#7FA7D6",
+     "image": "images/TL-526-c3.webp"
+    }
+   ],
+   "multicolor": false,
+   "dimensions_mm": [
+    194,
+    108,
+    92
+   ],
+   "weight_g": 122.8,
+   "print_time_min": 311,
+   "price_sar": 46,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-526-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "source": {
+    "type": "licensed",
+    "license": "CC BY 4.0",
+    "author": "Bearded Printer",
+    "url": "https://www.printables.com/model/853134"
+   },
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 0,
+   "note_ar": null
+  },
+  {
+   "id": "TL-527",
+   "slug": "year-805709",
+   "name_ar": "ميدالية آيسكريم المصاصة",
+   "name_en": "Popsicle keychain",
+   "category": "season_summer",
+   "description_ar": "ميدالية آيسكريم مصاصة بعصا، توزيعة صيفية للأطفال. التوزيعات تُطلب بالحبة، أقل كمية 10 حبات. التصميم: Mts 3D prints — ترخيص CC BY 4.0 (Printables).",
+   "tags": [
+    "التوزيعات",
+    "الصيف والإجازة",
+    "الصيف"
+   ],
+   "occasions": [
+    "summer"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PLA Silk"
+   ],
+   "colors": [
+    {
+     "name_ar": "وردي",
+     "hex": "#E8A0B4",
+     "image": "images/TL-527-c0.webp"
+    },
+    {
+     "name_ar": "سماوي",
+     "hex": "#7FA7D6",
+     "image": "images/TL-527-c1.webp"
+    },
+    {
+     "name_ar": "أخضر",
+     "hex": "#1E7B4F",
+     "image": "images/TL-527-c2.webp"
+    },
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-527-c3.webp"
+    }
+   ],
+   "multicolor": false,
+   "dimensions_mm": [
+    41,
+    40,
+    10
+   ],
+   "weight_g": 5.0,
+   "print_time_min": 22,
+   "price_sar": 4,
+   "min_qty": 10,
+   "unit_ar": "حبة",
+   "personalization": null,
+   "image": "images/TL-527-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "source": {
+    "type": "licensed",
+    "license": "CC BY 4.0",
+    "author": "Mts 3D prints",
+    "url": "https://www.printables.com/model/805709"
+   },
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 0,
+   "note_ar": null
+  },
+  {
+   "id": "TL-528",
+   "slug": "year-954541",
+   "name_ar": "مشبك منشفة البحر",
+   "name_en": "Beach towel clip",
+   "category": "season_summer",
+   "description_ar": "مشبك يثبّت المنشفة على كرسي البحر أو المسبح عشان ما يطيّرها الهوا. التصميم: Ollie 3D — ترخيص CC BY 4.0 (Printables).",
+   "tags": [
+    "الصيف والإجازة",
+    "الصيف"
+   ],
+   "occasions": [
+    "summer"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PLA Silk"
+   ],
+   "colors": [
+    {
+     "name_ar": "سماوي",
+     "hex": "#7FA7D6",
+     "image": "images/TL-528-c0.webp"
+    },
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-528-c1.webp"
+    },
+    {
+     "name_ar": "وردي",
+     "hex": "#E8A0B4",
+     "image": "images/TL-528-c2.webp"
+    },
+    {
+     "name_ar": "أخضر",
+     "hex": "#1E7B4F",
+     "image": "images/TL-528-c3.webp"
+    }
+   ],
+   "multicolor": false,
+   "dimensions_mm": [
+    30,
+    110,
+    10
+   ],
+   "weight_g": 7.5,
+   "print_time_min": 31,
+   "price_sar": 10,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-528-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "source": {
+    "type": "licensed",
+    "license": "CC BY 4.0",
+    "author": "Ollie 3D",
+    "url": "https://www.printables.com/model/954541"
+   },
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 0,
+   "note_ar": null
+  },
+  {
+   "id": "TL-529",
+   "slug": "year-1018113",
+   "name_ar": "طقم ألعاب البحر والرمل",
+   "name_en": "Beach and sand toy kit",
+   "category": "season_summer",
+   "description_ar": "طقم ألعاب رمل كامل: سطل وغربال وقمع وأدوات وقالب نجمة بحر، للأطفال في البحر والبر. التصميم: Nonit Gupta — ترخيص CC BY 4.0 (Printables).",
+   "tags": [
+    "الصيف والإجازة",
+    "الصيف"
+   ],
+   "occasions": [
+    "summer"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PLA Silk"
+   ],
+   "colors": [
+    {
+     "name_ar": "سماوي",
+     "hex": "#7FA7D6",
+     "image": "images/TL-529-c0.webp"
+    },
+    {
+     "name_ar": "وردي",
+     "hex": "#E8A0B4",
+     "image": "images/TL-529-c1.webp"
+    },
+    {
+     "name_ar": "أخضر",
+     "hex": "#1E7B4F",
+     "image": "images/TL-529-c2.webp"
+    },
+    {
+     "name_ar": "أحمر",
+     "hex": "#C0392B",
+     "image": "images/TL-529-c3.webp"
+    }
+   ],
+   "multicolor": false,
+   "dimensions_mm": [
+    706,
+    137,
+    139
+   ],
+   "weight_g": 366.8,
+   "print_time_min": 792,
+   "price_sar": 119,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-529-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "source": {
+    "type": "licensed",
+    "license": "CC BY 4.0",
+    "author": "Nonit Gupta",
+    "url": "https://www.printables.com/model/1018113"
+   },
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 0,
+   "note_ar": null
+  },
+  {
+   "id": "TL-530",
+   "slug": "year-23479",
+   "name_ar": "اليد الروبوتية",
+   "name_en": "Print-in-place robotic hand",
+   "category": "season_summer",
+   "description_ar": "لعبة يد روبوتية تنطبع جاهزة بمفاصل، تسحب الخيوط وتتحرك الأصابع. نشاط صيفي تعليمي. التصميم: Cisco3D — ترخيص CC BY-SA 4.0 (Printables).",
+   "tags": [
+    "الصيف والإجازة",
+    "الصيف"
+   ],
+   "occasions": [
+    "summer"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PLA Silk"
+   ],
+   "colors": [
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-530-c0.webp"
+    },
+    {
+     "name_ar": "سماوي",
+     "hex": "#7FA7D6",
+     "image": "images/TL-530-c1.webp"
+    },
+    {
+     "name_ar": "أسود",
+     "hex": "#2B2F36",
+     "image": "images/TL-530-c2.webp"
+    },
+    {
+     "name_ar": "أخضر",
+     "hex": "#1E7B4F",
+     "image": "images/TL-530-c3.webp"
+    }
+   ],
+   "multicolor": false,
+   "dimensions_mm": [
+    71,
+    184,
+    62
+   ],
+   "weight_g": 39.9,
+   "print_time_min": 126,
+   "price_sar": 19,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-530-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "source": {
+    "type": "licensed",
+    "license": "CC BY-SA 4.0",
+    "author": "Cisco3D",
+    "url": "https://www.printables.com/model/23479"
+   },
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 0,
+   "note_ar": null
+  },
+  {
+   "id": "TL-531",
+   "slug": "year-399149",
+   "name_ar": "لعبة المروحة الطائرة",
+   "name_en": "Hand-powered helicopter toy",
+   "category": "season_summer",
+   "description_ar": "مروحة تلفها بين يديك وتطير لفوق، لعبة صيفية بسيطة للأطفال. التصميم: 3DVJ Models — ترخيص CC BY 4.0 (Printables).",
+   "tags": [
+    "الصيف والإجازة",
+    "الصيف"
+   ],
+   "occasions": [
+    "summer"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PLA Silk"
+   ],
+   "colors": [
+    {
+     "name_ar": "أحمر",
+     "hex": "#C0392B",
+     "image": "images/TL-531-c0.webp"
+    },
+    {
+     "name_ar": "سماوي",
+     "hex": "#7FA7D6",
+     "image": "images/TL-531-c1.webp"
+    },
+    {
+     "name_ar": "أخضر",
+     "hex": "#1E7B4F",
+     "image": "images/TL-531-c2.webp"
+    },
+    {
+     "name_ar": "وردي",
+     "hex": "#E8A0B4",
+     "image": "images/TL-531-c3.webp"
+    }
+   ],
+   "multicolor": false,
+   "dimensions_mm": [
+    388,
+    18,
+    18
+   ],
+   "weight_g": 12.9,
+   "print_time_min": 48,
+   "price_sar": 11,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-531-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "source": {
+    "type": "licensed",
+    "license": "CC BY 4.0",
+    "author": "3DVJ Models",
+    "url": "https://www.printables.com/model/399149"
+   },
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 0,
+   "note_ar": null
+  },
+  {
+   "id": "TL-532",
+   "slug": "year-492447",
+   "name_ar": "حامل الخواتم الديناصور",
+   "name_en": "Ringosaurus ring holder",
+   "category": "season_wedding",
+   "description_ar": "حامل خواتم على شكل ديناصور طويل الرقبة، الخواتم تتعلق على رقبته. هدية ملكة أو خطوبة مرحة. التصميم: Asphalt3D — ترخيص CC BY 4.0 (Printables).",
+   "tags": [
+    "الزواج والمناسبات",
+    "زواج"
+   ],
+   "occasions": [
+    "wedding"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PLA Silk"
+   ],
+   "colors": [
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-532-c0.webp"
+    },
+    {
+     "name_ar": "وردي",
+     "hex": "#E8A0B4",
+     "image": "images/TL-532-c1.webp"
+    },
+    {
+     "name_ar": "ذهبي سيلك",
+     "hex": "#C9A54A",
+     "image": "images/TL-532-c2.webp"
+    },
+    {
+     "name_ar": "سماوي",
+     "hex": "#7FA7D6",
+     "image": "images/TL-532-c3.webp"
+    }
+   ],
+   "multicolor": false,
+   "dimensions_mm": [
+    31,
+    52,
+    84
+   ],
+   "weight_g": 9.3,
+   "print_time_min": 36,
+   "price_sar": 10,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-532-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "source": {
+    "type": "licensed",
+    "license": "CC BY 4.0",
+    "author": "Asphalt3D",
+    "url": "https://www.printables.com/model/492447"
+   },
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 0,
+   "note_ar": null
+  },
+  {
+   "id": "TL-533",
+   "slug": "year-383220",
+   "name_ar": "علبة القلب",
+   "name_en": "Heart box",
+   "category": "season_wedding",
+   "description_ar": "علبة صغيرة على شكل قلب بغطاء، للمجوهرات أو الشبكة أو هدية صغيرة. التصميم: emi.f — ترخيص CC BY 4.0 (Printables).",
+   "tags": [
+    "الزواج والمناسبات",
+    "زواج"
+   ],
+   "occasions": [
+    "wedding"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PLA Silk"
+   ],
+   "colors": [
+    {
+     "name_ar": "أحمر",
+     "hex": "#C0392B",
+     "image": "images/TL-533-c0.webp"
+    },
+    {
+     "name_ar": "وردي",
+     "hex": "#E8A0B4",
+     "image": "images/TL-533-c1.webp"
+    },
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-533-c2.webp"
+    },
+    {
+     "name_ar": "ذهبي سيلك",
+     "hex": "#C9A54A",
+     "image": "images/TL-533-c3.webp"
+    }
+   ],
+   "multicolor": false,
+   "dimensions_mm": [
+    150,
+    124,
+    36
+   ],
+   "weight_g": 78.4,
+   "print_time_min": 221,
+   "price_sar": 33,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-533-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "source": {
+    "type": "licensed",
+    "license": "CC BY 4.0",
+    "author": "emi.f",
+    "url": "https://www.printables.com/model/383220"
+   },
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 0,
+   "note_ar": null
+  },
+  {
+   "id": "TL-534",
+   "slug": "year-1583400",
+   "name_ar": "علبة قلب بوردة",
+   "name_en": "Heart box with rose",
+   "category": "season_wedding",
+   "description_ar": "علبة قلب عليها وردة بارزة، هدية للمخطوبين ويوم الأم. التصميم: Balachev — ترخيص ملكية عامة CC0 (Printables).",
+   "tags": [
+    "الزواج والمناسبات",
+    "زواج"
+   ],
+   "occasions": [
+    "wedding"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PLA Silk"
+   ],
+   "colors": [
+    {
+     "name_ar": "أحمر",
+     "hex": "#C0392B",
+     "image": "images/TL-534-c0.webp"
+    },
+    {
+     "name_ar": "وردي",
+     "hex": "#E8A0B4",
+     "image": "images/TL-534-c1.webp"
+    },
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-534-c2.webp"
+    },
+    {
+     "name_ar": "ذهبي سيلك",
+     "hex": "#C9A54A",
+     "image": "images/TL-534-c3.webp"
+    }
+   ],
+   "multicolor": false,
+   "dimensions_mm": [
+    144,
+    66,
+    11
+   ],
+   "weight_g": 14.0,
+   "print_time_min": 51,
+   "price_sar": 11,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-534-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "source": {
+    "type": "licensed",
+    "license": "CC0",
+    "author": "Balachev",
+    "url": "https://www.printables.com/model/1583400"
+   },
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 0,
+   "note_ar": null
+  },
+  {
+   "id": "TL-535",
+   "slug": "year-1570238",
+   "name_ar": "علبة قلب بغطاء ورود",
+   "name_en": "Heart box with roses lid",
+   "category": "season_wedding",
+   "description_ar": "علبة مجوهرات على شكل قلب غطاها مليان ورود بارزة، فخمة كعلبة شبكة أو هدية. التصميم: Jevgeni_F — ترخيص CC BY-SA 4.0 (Printables).",
+   "tags": [
+    "الزواج والمناسبات",
+    "زواج"
+   ],
+   "occasions": [
+    "wedding"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PLA Silk"
+   ],
+   "colors": [
+    {
+     "name_ar": "أحمر",
+     "hex": "#C0392B",
+     "image": "images/TL-535-c0.webp"
+    },
+    {
+     "name_ar": "وردي",
+     "hex": "#E8A0B4",
+     "image": "images/TL-535-c1.webp"
+    },
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-535-c2.webp"
+    },
+    {
+     "name_ar": "ذهبي سيلك",
+     "hex": "#C9A54A",
+     "image": "images/TL-535-c3.webp"
+    }
+   ],
+   "multicolor": false,
+   "dimensions_mm": [
+    209,
+    91,
+    37
+   ],
+   "weight_g": 75.4,
+   "print_time_min": 214,
+   "price_sar": 32,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-535-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "source": {
+    "type": "licensed",
+    "license": "CC BY-SA 4.0",
+    "author": "Jevgeni_F",
+    "url": "https://www.printables.com/model/1570238"
+   },
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 0,
+   "note_ar": null
+  },
+  {
+   "id": "TL-536",
+   "slug": "year-16371",
+   "name_ar": "حامل الخواتم الأرنب",
+   "name_en": "Bunny ring holder",
+   "category": "season_wedding",
+   "description_ar": "حامل خواتم على شكل أرنب، أذونه تمسك الخواتم. التصميم: falangy — ترخيص CC BY 4.0 (Printables).",
+   "tags": [
+    "الزواج والمناسبات",
+    "زواج"
+   ],
+   "occasions": [
+    "wedding"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PLA Silk"
+   ],
+   "colors": [
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-536-c0.webp"
+    },
+    {
+     "name_ar": "وردي",
+     "hex": "#E8A0B4",
+     "image": "images/TL-536-c1.webp"
+    },
+    {
+     "name_ar": "ذهبي سيلك",
+     "hex": "#C9A54A",
+     "image": "images/TL-536-c2.webp"
+    },
+    {
+     "name_ar": "سماوي",
+     "hex": "#7FA7D6",
+     "image": "images/TL-536-c3.webp"
+    }
+   ],
+   "multicolor": false,
+   "dimensions_mm": [
+    90,
+    90,
+    73
+   ],
+   "weight_g": 30.1,
+   "print_time_min": 99,
+   "price_sar": 16,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-536-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "source": {
+    "type": "licensed",
+    "license": "CC BY 4.0",
+    "author": "falangy",
+    "url": "https://www.printables.com/model/16371"
+   },
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 0,
+   "note_ar": null
+  },
+  {
+   "id": "TL-537",
+   "slug": "year-1145249",
+   "name_ar": "حامل الخواتم الفيل",
+   "name_en": "Elephant ring holder",
+   "category": "season_wedding",
+   "description_ar": "حامل خواتم على شكل فيل رافع خرطومه، الخواتم تتعلق عليه. التصميم: ysengard — ترخيص CC BY-SA 4.0 (Printables).",
+   "tags": [
+    "الزواج والمناسبات",
+    "زواج"
+   ],
+   "occasions": [
+    "wedding"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PLA Silk"
+   ],
+   "colors": [
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-537-c0.webp"
+    },
+    {
+     "name_ar": "ذهبي سيلك",
+     "hex": "#C9A54A",
+     "image": "images/TL-537-c1.webp"
+    },
+    {
+     "name_ar": "سماوي",
+     "hex": "#7FA7D6",
+     "image": "images/TL-537-c2.webp"
+    },
+    {
+     "name_ar": "وردي",
+     "hex": "#E8A0B4",
+     "image": "images/TL-537-c3.webp"
+    }
+   ],
+   "multicolor": false,
+   "dimensions_mm": [
+    71,
+    70,
+    52
+   ],
+   "weight_g": 22.4,
+   "print_time_min": 76,
+   "price_sar": 14,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-537-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "source": {
+    "type": "licensed",
+    "license": "CC BY-SA 4.0",
+    "author": "ysengard",
+    "url": "https://www.printables.com/model/1145249"
+   },
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 0,
+   "note_ar": null
+  },
+  {
+   "id": "TL-538",
+   "slug": "year-538739",
+   "name_ar": "حامل خواتم الديناصور مع صحن",
+   "name_en": "Ringosaurus ring holder with tray",
+   "category": "season_wedding",
+   "description_ar": "حامل خواتم ديناصور مع صحن صغير للأقراط والسلاسل. التصميم: LuukvdBeemt — ترخيص CC BY 4.0 (Printables).",
+   "tags": [
+    "الزواج والمناسبات",
+    "زواج"
+   ],
+   "occasions": [
+    "wedding"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PLA Silk"
+   ],
+   "colors": [
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-538-c0.webp"
+    },
+    {
+     "name_ar": "وردي",
+     "hex": "#E8A0B4",
+     "image": "images/TL-538-c1.webp"
+    },
+    {
+     "name_ar": "ذهبي سيلك",
+     "hex": "#C9A54A",
+     "image": "images/TL-538-c2.webp"
+    },
+    {
+     "name_ar": "أخضر",
+     "hex": "#1E7B4F",
+     "image": "images/TL-538-c3.webp"
+    }
+   ],
+   "multicolor": false,
+   "dimensions_mm": [
+    88,
+    88,
+    86
+   ],
+   "weight_g": 29.0,
+   "print_time_min": 95,
+   "price_sar": 16,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-538-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "source": {
+    "type": "licensed",
+    "license": "CC BY 4.0",
+    "author": "LuukvdBeemt",
+    "url": "https://www.printables.com/model/538739"
+   },
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 0,
+   "note_ar": null
+  },
+  {
+   "id": "TL-539",
+   "slug": "year-762998",
+   "name_ar": "علبة مجوهرات بقفل كبس",
+   "name_en": "Snap-close jewelry box",
+   "category": "season_wedding",
+   "description_ar": "علبة مجوهرات صغيرة تنقفل بكبسة، تنفع للخواتم والأقراط. التصميم: CarVac — ترخيص CC BY 4.0 (Printables).",
+   "tags": [
+    "الزواج والمناسبات",
+    "زواج"
+   ],
+   "occasions": [
+    "wedding"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PLA Silk"
+   ],
+   "colors": [
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-539-c0.webp"
+    },
+    {
+     "name_ar": "ذهبي سيلك",
+     "hex": "#C9A54A",
+     "image": "images/TL-539-c1.webp"
+    },
+    {
+     "name_ar": "وردي",
+     "hex": "#E8A0B4",
+     "image": "images/TL-539-c2.webp"
+    },
+    {
+     "name_ar": "أسود",
+     "hex": "#2B2F36",
+     "image": "images/TL-539-c3.webp"
+    }
+   ],
+   "multicolor": false,
+   "dimensions_mm": [
+    185,
+    65,
+    25
+   ],
+   "weight_g": 35.0,
+   "print_time_min": 112,
+   "price_sar": 18,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-539-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "source": {
+    "type": "licensed",
+    "license": "CC BY 4.0",
+    "author": "CarVac",
+    "url": "https://www.printables.com/model/762998"
+   },
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 0,
+   "note_ar": null
+  },
+  {
+   "id": "TL-540",
+   "slug": "year-708289",
+   "name_ar": "صندوق مجوهرات بأدراج",
+   "name_en": "Jewelry box with drawers",
+   "category": "season_wedding",
+   "description_ar": "صندوق مجوهرات بأدراج وتقسيمات، هدية فخمة للعروس أو الأم. التصميم: Chi-bum — ترخيص ملكية عامة CC0 (Printables).",
+   "tags": [
+    "الزواج والمناسبات",
+    "زواج"
+   ],
+   "occasions": [
+    "wedding"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PLA Silk"
+   ],
+   "colors": [
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-540-c0.webp"
+    },
+    {
+     "name_ar": "وردي",
+     "hex": "#E8A0B4",
+     "image": "images/TL-540-c1.webp"
+    },
+    {
+     "name_ar": "ذهبي سيلك",
+     "hex": "#C9A54A",
+     "image": "images/TL-540-c2.webp"
+    },
+    {
+     "name_ar": "أسود",
+     "hex": "#2B2F36",
+     "image": "images/TL-540-c3.webp"
+    }
+   ],
+   "multicolor": false,
+   "dimensions_mm": [
+    343,
+    335,
+    44
+   ],
+   "weight_g": 341.7,
+   "print_time_min": 738,
+   "price_sar": 111,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-540-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "source": {
+    "type": "licensed",
+    "license": "CC0",
+    "author": "Chi-bum",
+    "url": "https://www.printables.com/model/708289"
+   },
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 0,
+   "note_ar": null
+  },
+  {
+   "id": "TL-541",
+   "slug": "year-550636",
+   "name_ar": "ميدالية قلب لو بولي",
+   "name_en": "Low poly heart keychain",
+   "category": "season_gifts",
+   "description_ar": "ميدالية قلب بأوجه هندسية، توزيعة لطيفة ليوم الأم والمناسبات. التوزيعات تُطلب بالحبة، أقل كمية 10 حبات. التصميم: 3d_creativa — ترخيص CC BY-SA 4.0 (Printables).",
+   "tags": [
+    "التوزيعات",
+    "يوم الأم والهدايا",
+    "هدايا"
+   ],
+   "occasions": [
+    "mothers_day",
+    "gifts"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PLA Silk"
+   ],
+   "colors": [
+    {
+     "name_ar": "أحمر",
+     "hex": "#C0392B",
+     "image": "images/TL-541-c0.webp"
+    },
+    {
+     "name_ar": "وردي",
+     "hex": "#E8A0B4",
+     "image": "images/TL-541-c1.webp"
+    },
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-541-c2.webp"
+    },
+    {
+     "name_ar": "ذهبي سيلك",
+     "hex": "#C9A54A",
+     "image": "images/TL-541-c3.webp"
+    }
+   ],
+   "multicolor": false,
+   "dimensions_mm": [
+    40,
+    16,
+    34
+   ],
+   "weight_g": 5.1,
+   "print_time_min": 23,
+   "price_sar": 4,
+   "min_qty": 10,
+   "unit_ar": "حبة",
+   "personalization": null,
+   "image": "images/TL-541-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "source": {
+    "type": "licensed",
+    "license": "CC BY-SA 4.0",
+    "author": "3d_creativa",
+    "url": "https://www.printables.com/model/550636"
+   },
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 0,
+   "note_ar": null
+  },
+  {
+   "id": "TL-542",
+   "slug": "year-738264",
+   "name_ar": "علبة القلب المنسوجة",
+   "name_en": "Woven heart container",
+   "category": "season_gifts",
+   "description_ar": "علبة طويلة على شكل قلب بنقشة منسوجة، للحلاو أو الورد المجفف. التصميم: Windrose — ترخيص CC BY-SA 4.0 (Printables).",
+   "tags": [
+    "يوم الأم والهدايا",
+    "هدايا"
+   ],
+   "occasions": [
+    "mothers_day",
+    "gifts"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PLA Silk"
+   ],
+   "colors": [
+    {
+     "name_ar": "وردي",
+     "hex": "#E8A0B4",
+     "image": "images/TL-542-c0.webp"
+    },
+    {
+     "name_ar": "أحمر",
+     "hex": "#C0392B",
+     "image": "images/TL-542-c1.webp"
+    },
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-542-c2.webp"
+    },
+    {
+     "name_ar": "بيج",
+     "hex": "#E8DCC4",
+     "image": "images/TL-542-c3.webp"
+    }
+   ],
+   "multicolor": false,
+   "dimensions_mm": [
+    108,
+    107,
+    86
+   ],
+   "weight_g": 108.7,
+   "print_time_min": 284,
+   "price_sar": 42,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-542-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "source": {
+    "type": "licensed",
+    "license": "CC BY-SA 4.0",
+    "author": "Windrose",
+    "url": "https://www.printables.com/model/738264"
+   },
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 0,
+   "note_ar": null
+  },
+  {
+   "id": "TL-543",
+   "slug": "year-391094",
+   "name_ar": "قلب فدجت دوّار",
+   "name_en": "Heart spinny fidget",
+   "category": "season_gifts",
+   "description_ar": "قلب داخله قلوب تدور، فدجت وزينة تتعلق. هدية لطيفة. التوزيعات تُطلب بالحبة، أقل كمية 10 حبات. التصميم: thiebes — ترخيص CC BY 4.0 (Printables).",
+   "tags": [
+    "التوزيعات",
+    "يوم الأم والهدايا",
+    "هدايا"
+   ],
+   "occasions": [
+    "mothers_day",
+    "gifts"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PLA Silk"
+   ],
+   "colors": [
+    {
+     "name_ar": "أحمر",
+     "hex": "#C0392B",
+     "image": "images/TL-543-c0.webp"
+    },
+    {
+     "name_ar": "وردي",
+     "hex": "#E8A0B4",
+     "image": "images/TL-543-c1.webp"
+    },
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-543-c2.webp"
+    },
+    {
+     "name_ar": "ذهبي سيلك",
+     "hex": "#C9A54A",
+     "image": "images/TL-543-c3.webp"
+    }
+   ],
+   "multicolor": false,
+   "dimensions_mm": [
+    89,
+    81,
+    4
+   ],
+   "weight_g": 16.4,
+   "print_time_min": 58,
+   "price_sar": 8,
+   "min_qty": 10,
+   "unit_ar": "حبة",
+   "personalization": null,
+   "image": "images/TL-543-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "source": {
+    "type": "licensed",
+    "license": "CC BY 4.0",
+    "author": "thiebes",
+    "url": "https://www.printables.com/model/391094"
+   },
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 0,
+   "note_ar": null
+  },
+  {
+   "id": "TL-544",
+   "slug": "year-867437",
+   "name_ar": "وردة يوم الأم",
+   "name_en": "Mother's Day rose",
+   "category": "season_gifts",
+   "description_ar": "وردة واحدة بساق، هدية ليوم الأم تبقى ما تذبل. التصميم: FC2M3D — ترخيص CC BY-SA 4.0 (Printables).",
+   "tags": [
+    "يوم الأم والهدايا",
+    "هدايا"
+   ],
+   "occasions": [
+    "mothers_day",
+    "gifts"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PLA Silk"
+   ],
+   "colors": [
+    {
+     "name_ar": "أحمر",
+     "hex": "#C0392B",
+     "image": "images/TL-544-c0.webp"
+    },
+    {
+     "name_ar": "وردي",
+     "hex": "#E8A0B4",
+     "image": "images/TL-544-c1.webp"
+    },
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-544-c2.webp"
+    },
+    {
+     "name_ar": "ذهبي سيلك",
+     "hex": "#C9A54A",
+     "image": "images/TL-544-c3.webp"
+    }
+   ],
+   "multicolor": false,
+   "dimensions_mm": [
+    253,
+    76,
+    4
+   ],
+   "weight_g": 20.6,
+   "print_time_min": 71,
+   "price_sar": 13,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-544-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "source": {
+    "type": "licensed",
+    "license": "CC BY-SA 4.0",
+    "author": "FC2M3D",
+    "url": "https://www.printables.com/model/867437"
+   },
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 0,
+   "note_ar": null
+  },
+  {
+   "id": "TL-545",
+   "slug": "year-909799",
+   "name_ar": "مجسم القطتين بذيل قلب",
+   "name_en": "Two cats with heart tails",
+   "category": "season_gifts",
+   "description_ar": "قطتين جالسين جنب بعض وذيولهم تكوّن قلب، هدية رومانسية أو ليوم الأم. التصميم: Crazy3D — ترخيص CC BY-SA 4.0 (Printables).",
+   "tags": [
+    "يوم الأم والهدايا",
+    "هدايا"
+   ],
+   "occasions": [
+    "mothers_day",
+    "gifts"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PLA Silk"
+   ],
+   "colors": [
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-545-c0.webp"
+    },
+    {
+     "name_ar": "أسود",
+     "hex": "#2B2F36",
+     "image": "images/TL-545-c1.webp"
+    },
+    {
+     "name_ar": "وردي",
+     "hex": "#E8A0B4",
+     "image": "images/TL-545-c2.webp"
+    },
+    {
+     "name_ar": "ذهبي سيلك",
+     "hex": "#C9A54A",
+     "image": "images/TL-545-c3.webp"
+    }
+   ],
+   "multicolor": false,
+   "dimensions_mm": [
+    73,
+    80,
+    95
+   ],
+   "weight_g": 58.6,
+   "print_time_min": 174,
+   "price_sar": 26,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-545-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "source": {
+    "type": "licensed",
+    "license": "CC BY-SA 4.0",
+    "author": "Crazy3D",
+    "url": "https://www.printables.com/model/909799"
+   },
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 0,
+   "note_ar": null
+  },
+  {
+   "id": "TL-546",
+   "slug": "year-131849",
+   "name_ar": "دبدوب يحضن قلب",
+   "name_en": "Low poly bear with heart",
+   "category": "season_gifts",
+   "description_ar": "دبدوب لو بولي ماسك قلب بلون ثاني، هدية لطيفة. التصميم: Laver — ترخيص CC BY-SA 4.0 (Printables).",
+   "tags": [
+    "يوم الأم والهدايا",
+    "هدايا"
+   ],
+   "occasions": [
+    "mothers_day",
+    "gifts"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PLA Silk"
+   ],
+   "colors": [
+    {
+     "name_ar": "بيج",
+     "hex": "#E8DCC4",
+     "image": "images/TL-546-c0.webp"
+    },
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-546-c1.webp"
+    },
+    {
+     "name_ar": "وردي",
+     "hex": "#E8A0B4",
+     "image": "images/TL-546-c2.webp"
+    },
+    {
+     "name_ar": "بني خشبي",
+     "hex": "#7A4E2D",
+     "image": "images/TL-546-c3.webp"
+    }
+   ],
+   "multicolor": false,
+   "dimensions_mm": [
+    110,
+    73,
+    85
+   ],
+   "weight_g": 46.3,
+   "print_time_min": 143,
+   "price_sar": 22,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-546-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "source": {
+    "type": "licensed",
+    "license": "CC BY-SA 4.0",
+    "author": "Laver",
+    "url": "https://www.printables.com/model/131849"
+   },
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 0,
+   "note_ar": null
+  },
+  {
+   "id": "TL-547",
+   "slug": "year-1191457",
+   "name_ar": "فازة حلزونية",
+   "name_en": "Twisted spiral vase",
+   "category": "season_gifts",
+   "description_ar": "فازة بلفّة حلزونية أنيقة، للورد المجفف أو الصناعي. التصميم: z s — ترخيص CC BY 4.0 (Printables).",
+   "tags": [
+    "يوم الأم والهدايا",
+    "هدايا"
+   ],
+   "occasions": [
+    "mothers_day",
+    "gifts"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PLA Silk"
+   ],
+   "colors": [
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-547-c0.webp"
+    },
+    {
+     "name_ar": "وردي",
+     "hex": "#E8A0B4",
+     "image": "images/TL-547-c1.webp"
+    },
+    {
+     "name_ar": "بيج",
+     "hex": "#E8DCC4",
+     "image": "images/TL-547-c2.webp"
+    },
+    {
+     "name_ar": "ذهبي سيلك",
+     "hex": "#C9A54A",
+     "image": "images/TL-547-c3.webp"
+    },
+    {
+     "name_ar": "سماوي",
+     "hex": "#7FA7D6",
+     "image": "images/TL-547-c4.webp"
+    }
+   ],
+   "multicolor": false,
+   "dimensions_mm": [
+    98,
+    98,
+    140
+   ],
+   "weight_g": 26.0,
+   "print_time_min": 87,
+   "price_sar": 15,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-547-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "source": {
+    "type": "licensed",
+    "license": "CC BY 4.0",
+    "author": "z s",
+    "url": "https://www.printables.com/model/1191457"
+   },
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 0,
+   "note_ar": null
+  },
+  {
+   "id": "TL-548",
+   "slug": "year-1769155",
+   "name_ar": "فازة بنقش زهور",
+   "name_en": "Carved flower vase",
+   "category": "season_gifts",
+   "description_ar": "فازة بنقش زهور محفور يشبه الخشب المنحوت، تنطبع بلون خشبي أو أبيض. التصميم: BigCookieDaddy — ترخيص ملكية عامة CC0 (Printables).",
+   "tags": [
+    "يوم الأم والهدايا",
+    "هدايا"
+   ],
+   "occasions": [
+    "mothers_day",
+    "gifts"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PLA Silk"
+   ],
+   "colors": [
+    {
+     "name_ar": "بني خشبي",
+     "hex": "#7A4E2D",
+     "image": "images/TL-548-c0.webp"
+    },
+    {
+     "name_ar": "بيج",
+     "hex": "#E8DCC4",
+     "image": "images/TL-548-c1.webp"
+    },
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-548-c2.webp"
+    },
+    {
+     "name_ar": "طيني",
+     "hex": "#C98A55",
+     "image": "images/TL-548-c3.webp"
+    }
+   ],
+   "multicolor": false,
+   "dimensions_mm": [
+    98,
+    98,
+    76
+   ],
+   "weight_g": 75.6,
+   "print_time_min": 214,
+   "price_sar": 32,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-548-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "source": {
+    "type": "licensed",
+    "license": "CC0",
+    "author": "BigCookieDaddy",
+    "url": "https://www.printables.com/model/1769155"
+   },
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 0,
+   "note_ar": null
+  },
+  {
+   "id": "TL-549",
+   "slug": "year-333701",
+   "name_ar": "ميدالية قلب فدجت",
+   "name_en": "Fidget heart keychain",
+   "category": "season_gifts",
+   "description_ar": "ميدالية قلب فيها جزء يتحرك ويطقطق، توزيعة حلوة. التوزيعات تُطلب بالحبة، أقل كمية 10 حبات. التصميم: Shivas — ترخيص ملكية عامة CC0 (Printables).",
+   "tags": [
+    "التوزيعات",
+    "يوم الأم والهدايا",
+    "هدايا"
+   ],
+   "occasions": [
+    "mothers_day",
+    "gifts"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PLA Silk"
+   ],
+   "colors": [
+    {
+     "name_ar": "أحمر",
+     "hex": "#C0392B",
+     "image": "images/TL-549-c0.webp"
+    },
+    {
+     "name_ar": "وردي",
+     "hex": "#E8A0B4",
+     "image": "images/TL-549-c1.webp"
+    },
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-549-c2.webp"
+    },
+    {
+     "name_ar": "سماوي",
+     "hex": "#7FA7D6",
+     "image": "images/TL-549-c3.webp"
+    }
+   ],
+   "multicolor": false,
+   "dimensions_mm": [
+    51,
+    51,
+    10
+   ],
+   "weight_g": 6.8,
+   "print_time_min": 28,
+   "price_sar": 4,
+   "min_qty": 10,
+   "unit_ar": "حبة",
+   "personalization": null,
+   "image": "images/TL-549-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "source": {
+    "type": "licensed",
+    "license": "CC0",
+    "author": "Shivas",
+    "url": "https://www.printables.com/model/333701"
+   },
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 0,
+   "note_ar": null
+  },
+  {
+   "id": "TL-550",
+   "slug": "year-387309",
+   "name_ar": "فازة الوردة الكاملة",
+   "name_en": "Complete rose vase",
+   "category": "season_gifts",
+   "description_ar": "فازة على شكل وردة متفتحة بكامل بتلاتها، قطعة ديكور فخمة. التصميم: Teslaactions — ترخيص CC BY 4.0 (Printables).",
+   "tags": [
+    "يوم الأم والهدايا",
+    "هدايا"
+   ],
+   "occasions": [
+    "mothers_day",
+    "gifts"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PLA Silk"
+   ],
+   "colors": [
+    {
+     "name_ar": "أحمر",
+     "hex": "#C0392B",
+     "image": "images/TL-550-c0.webp"
+    },
+    {
+     "name_ar": "وردي",
+     "hex": "#E8A0B4",
+     "image": "images/TL-550-c1.webp"
+    },
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-550-c2.webp"
+    },
+    {
+     "name_ar": "ذهبي سيلك",
+     "hex": "#C9A54A",
+     "image": "images/TL-550-c3.webp"
+    }
+   ],
+   "multicolor": false,
+   "dimensions_mm": [
+    56,
+    57,
+    178
+   ],
+   "weight_g": 28.3,
+   "print_time_min": 93,
+   "price_sar": 16,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-550-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "source": {
+    "type": "licensed",
+    "license": "CC BY 4.0",
+    "author": "Teslaactions",
+    "url": "https://www.printables.com/model/387309"
+   },
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 0,
+   "note_ar": null
+  },
+  {
+   "id": "TL-551",
+   "slug": "year-681635",
+   "name_ar": "زهرة توليب بساق",
+   "name_en": "Tulip with stem",
+   "category": "season_gifts",
+   "description_ar": "زهرة توليب واقعية بساق وورقة، هدية تدوم ليوم الأم والمناسبات. التصميم: Souky1122 — ترخيص CC BY-SA 4.0 (Printables).",
+   "tags": [
+    "يوم الأم والهدايا",
+    "هدايا"
+   ],
+   "occasions": [
+    "mothers_day",
+    "gifts"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PLA Silk"
+   ],
+   "colors": [
+    {
+     "name_ar": "أحمر",
+     "hex": "#C0392B",
+     "image": "images/TL-551-c0.webp"
+    },
+    {
+     "name_ar": "وردي",
+     "hex": "#E8A0B4",
+     "image": "images/TL-551-c1.webp"
+    },
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-551-c2.webp"
+    },
+    {
+     "name_ar": "ذهبي سيلك",
+     "hex": "#C9A54A",
+     "image": "images/TL-551-c3.webp"
+    }
+   ],
+   "multicolor": false,
+   "dimensions_mm": [
+    110,
+    39,
+    188
+   ],
+   "weight_g": 27.6,
+   "print_time_min": 92,
+   "price_sar": 15,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-551-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "source": {
+    "type": "licensed",
+    "license": "CC BY-SA 4.0",
+    "author": "Souky1122",
+    "url": "https://www.printables.com/model/681635"
+   },
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 0,
+   "note_ar": null
+  },
+  {
+   "id": "TL-552",
+   "slug": "year-393973",
+   "name_ar": "وردة جوري",
+   "name_en": "Rose",
+   "category": "season_gifts",
+   "description_ar": "وردة جوري متفتحة بتفاصيل بتلات واقعية، تنحط بفازة أو مع الهدية. التصميم: Jomny — ترخيص ملكية عامة CC0 (Printables).",
+   "tags": [
+    "يوم الأم والهدايا",
+    "هدايا"
+   ],
+   "occasions": [
+    "mothers_day",
+    "gifts"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PLA Silk"
+   ],
+   "colors": [
+    {
+     "name_ar": "أحمر",
+     "hex": "#C0392B",
+     "image": "images/TL-552-c0.webp"
+    },
+    {
+     "name_ar": "وردي",
+     "hex": "#E8A0B4",
+     "image": "images/TL-552-c1.webp"
+    },
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-552-c2.webp"
+    },
+    {
+     "name_ar": "ذهبي سيلك",
+     "hex": "#C9A54A",
+     "image": "images/TL-552-c3.webp"
+    }
+   ],
+   "multicolor": false,
+   "dimensions_mm": [
+    54,
+    50,
+    22
+   ],
+   "weight_g": 18.4,
+   "print_time_min": 64,
+   "price_sar": 13,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-552-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "source": {
+    "type": "licensed",
+    "license": "CC0",
+    "author": "Jomny",
+    "url": "https://www.printables.com/model/393973"
+   },
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 0,
+   "note_ar": null
+  },
+  {
+   "id": "TL-553",
+   "slug": "year-1494298",
+   "name_ar": "علبة هدية دائرية بشريطة",
+   "name_en": "Round gift box with ribbon",
+   "category": "season_gifts",
+   "description_ar": "علبة هدية دائرية بشريطة وعقدة، للمجوهرات أو الحلاو أو الهدايا الصغيرة. التصميم: Jerryie — ترخيص CC BY 4.0 (Printables).",
+   "tags": [
+    "يوم الأم والهدايا",
+    "هدايا"
+   ],
+   "occasions": [
+    "mothers_day",
+    "gifts"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PLA Silk"
+   ],
+   "colors": [
+    {
+     "name_ar": "وردي",
+     "hex": "#E8A0B4",
+     "image": "images/TL-553-c0.webp"
+    },
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-553-c1.webp"
+    },
+    {
+     "name_ar": "أحمر",
+     "hex": "#C0392B",
+     "image": "images/TL-553-c2.webp"
+    },
+    {
+     "name_ar": "سماوي",
+     "hex": "#7FA7D6",
+     "image": "images/TL-553-c3.webp"
+    },
+    {
+     "name_ar": "ذهبي سيلك",
+     "hex": "#C9A54A",
+     "image": "images/TL-553-c4.webp"
+    }
+   ],
+   "multicolor": false,
+   "dimensions_mm": [
+    291,
+    75,
+    50
+   ],
+   "weight_g": 45.3,
+   "print_time_min": 140,
+   "price_sar": 21,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-553-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "source": {
+    "type": "licensed",
+    "license": "CC BY 4.0",
+    "author": "Jerryie",
+    "url": "https://www.printables.com/model/1494298"
+   },
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 0,
+   "note_ar": null
+  },
+  {
+   "id": "TL-554",
+   "slug": "year-746244",
+   "name_ar": "باقة توليب",
+   "name_en": "Tulip bouquet",
+   "category": "season_gifts",
+   "description_ar": "باقة توليب صغيرة واقفة، هدية بسيطة وحلوة. التصميم: ArgiCZ — ترخيص CC BY 4.0 (Printables).",
+   "tags": [
+    "يوم الأم والهدايا",
+    "هدايا"
+   ],
+   "occasions": [
+    "mothers_day",
+    "gifts"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PLA Silk"
+   ],
+   "colors": [
+    {
+     "name_ar": "أحمر",
+     "hex": "#C0392B",
+     "image": "images/TL-554-c0.webp"
+    },
+    {
+     "name_ar": "وردي",
+     "hex": "#E8A0B4",
+     "image": "images/TL-554-c1.webp"
+    },
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-554-c2.webp"
+    },
+    {
+     "name_ar": "ذهبي سيلك",
+     "hex": "#C9A54A",
+     "image": "images/TL-554-c3.webp"
+    }
+   ],
+   "multicolor": false,
+   "dimensions_mm": [
+    257,
+    119,
+    4
+   ],
+   "weight_g": 21.5,
+   "print_time_min": 74,
+   "price_sar": 14,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-554-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "source": {
+    "type": "licensed",
+    "license": "CC BY 4.0",
+    "author": "ArgiCZ",
+    "url": "https://www.printables.com/model/746244"
+   },
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 0,
+   "note_ar": null
+  },
+  {
+   "id": "TL-555",
+   "slug": "year-744832",
+   "name_ar": "باقة ورد",
+   "name_en": "Rose bouquet",
+   "category": "season_gifts",
+   "description_ar": "باقة ورد صغيرة واقفة، هدية ليوم الأم والمناسبات. التصميم: ArgiCZ — ترخيص CC BY 4.0 (Printables).",
+   "tags": [
+    "يوم الأم والهدايا",
+    "هدايا"
+   ],
+   "occasions": [
+    "mothers_day",
+    "gifts"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PLA Silk"
+   ],
+   "colors": [
+    {
+     "name_ar": "أحمر",
+     "hex": "#C0392B",
+     "image": "images/TL-555-c0.webp"
+    },
+    {
+     "name_ar": "وردي",
+     "hex": "#E8A0B4",
+     "image": "images/TL-555-c1.webp"
+    },
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-555-c2.webp"
+    },
+    {
+     "name_ar": "ذهبي سيلك",
+     "hex": "#C9A54A",
+     "image": "images/TL-555-c3.webp"
+    }
+   ],
+   "multicolor": false,
+   "dimensions_mm": [
+    229,
+    76,
+    4
+   ],
+   "weight_g": 15.0,
+   "print_time_min": 54,
+   "price_sar": 11,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-555-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "source": {
+    "type": "licensed",
+    "license": "CC BY 4.0",
+    "author": "ArgiCZ",
+    "url": "https://www.printables.com/model/744832"
+   },
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 0,
+   "note_ar": null
+  },
+  {
+   "id": "TL-556",
+   "slug": "year-48820",
+   "name_ar": "علبة هدية صغيرة بفيونكة",
+   "name_en": "Tiny gift box with bow",
+   "category": "season_gifts",
+   "description_ar": "علبة هدية صغيرة بغطاء وفيونكة، توزيعة مناسبات. التوزيعات تُطلب بالحبة، أقل كمية 10 حبات. التصميم: GerryPB — ترخيص ملكية عامة CC0 (Printables).",
+   "tags": [
+    "التوزيعات",
+    "يوم الأم والهدايا",
+    "هدايا"
+   ],
+   "occasions": [
+    "mothers_day",
+    "gifts"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PLA Silk"
+   ],
+   "colors": [
+    {
+     "name_ar": "أحمر",
+     "hex": "#C0392B",
+     "image": "images/TL-556-c0.webp"
+    },
+    {
+     "name_ar": "وردي",
+     "hex": "#E8A0B4",
+     "image": "images/TL-556-c1.webp"
+    },
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-556-c2.webp"
+    },
+    {
+     "name_ar": "ذهبي سيلك",
+     "hex": "#C9A54A",
+     "image": "images/TL-556-c3.webp"
+    },
+    {
+     "name_ar": "سماوي",
+     "hex": "#7FA7D6",
+     "image": "images/TL-556-c4.webp"
+    }
+   ],
+   "multicolor": false,
+   "dimensions_mm": [
+    42,
+    16,
+    20
+   ],
+   "weight_g": 1.7,
+   "print_time_min": 12,
+   "price_sar": 3,
+   "min_qty": 10,
+   "unit_ar": "حبة",
+   "personalization": null,
+   "image": "images/TL-556-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "source": {
+    "type": "licensed",
+    "license": "CC0",
+    "author": "GerryPB",
+    "url": "https://www.printables.com/model/48820"
+   },
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 0,
+   "note_ar": null
+  },
+  {
+   "id": "TL-557",
+   "slug": "year-759724",
+   "name_ar": "فازة القلب",
+   "name_en": "Heart vase",
+   "category": "season_gifts",
+   "description_ar": "فازة صغيرة على شكل قلب بأوجه، لوردة وحدة (مع أنبوب للموية). التصميم: Katie — ترخيص CC BY 4.0 (Printables).",
+   "tags": [
+    "يوم الأم والهدايا",
+    "هدايا"
+   ],
+   "occasions": [
+    "mothers_day",
+    "gifts"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PLA Silk"
+   ],
+   "colors": [
+    {
+     "name_ar": "وردي",
+     "hex": "#E8A0B4",
+     "image": "images/TL-557-c0.webp"
+    },
+    {
+     "name_ar": "أحمر",
+     "hex": "#C0392B",
+     "image": "images/TL-557-c1.webp"
+    },
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-557-c2.webp"
+    },
+    {
+     "name_ar": "ذهبي سيلك",
+     "hex": "#C9A54A",
+     "image": "images/TL-557-c3.webp"
+    }
+   ],
+   "multicolor": false,
+   "dimensions_mm": [
+    111,
+    115,
+    22
+   ],
+   "weight_g": 22.5,
+   "print_time_min": 76,
+   "price_sar": 14,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-557-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "source": {
+    "type": "licensed",
+    "license": "CC BY 4.0",
+    "author": "Katie",
+    "url": "https://www.printables.com/model/759724"
+   },
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 0,
+   "note_ar": null
+  },
+  {
+   "id": "TL-558",
+   "slug": "year-248273",
+   "name_ar": "فازة الزهرة العضوية",
+   "name_en": "Organic flower vase",
+   "category": "season_gifts",
+   "description_ar": "فازة بانحناءات زهرة عضوية، قطعة ديكور ناعمة للورد المجفف. التصميم: ToyBear — ترخيص CC BY-SA 4.0 (Printables).",
+   "tags": [
+    "يوم الأم والهدايا",
+    "هدايا"
+   ],
+   "occasions": [
+    "mothers_day",
+    "gifts"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PLA Silk"
+   ],
+   "colors": [
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-558-c0.webp"
+    },
+    {
+     "name_ar": "وردي",
+     "hex": "#E8A0B4",
+     "image": "images/TL-558-c1.webp"
+    },
+    {
+     "name_ar": "بيج",
+     "hex": "#E8DCC4",
+     "image": "images/TL-558-c2.webp"
+    },
+    {
+     "name_ar": "سماوي",
+     "hex": "#7FA7D6",
+     "image": "images/TL-558-c3.webp"
+    }
+   ],
+   "multicolor": false,
+   "dimensions_mm": [
+    97,
+    97,
+    219
+   ],
+   "weight_g": 43.4,
+   "print_time_min": 135,
+   "price_sar": 21,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-558-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "source": {
+    "type": "licensed",
+    "license": "CC BY-SA 4.0",
+    "author": "ToyBear",
+    "url": "https://www.printables.com/model/248273"
+   },
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 0,
+   "note_ar": null
+  },
+  {
+   "id": "TL-559",
+   "slug": "year-80625",
+   "name_ar": "علبة حلاو هدية",
+   "name_en": "Candy gift box",
+   "category": "season_gifts",
+   "description_ar": "علبة هدية بغطاء بنقش بارز، تتعبّى حلاو أو شوكولاتة. التصميم: Tomson Design — ترخيص CC BY 4.0 (Printables).",
+   "tags": [
+    "يوم الأم والهدايا",
+    "هدايا"
+   ],
+   "occasions": [
+    "mothers_day",
+    "gifts"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PLA Silk"
+   ],
+   "colors": [
+    {
+     "name_ar": "أحمر",
+     "hex": "#C0392B",
+     "image": "images/TL-559-c0.webp"
+    },
+    {
+     "name_ar": "وردي",
+     "hex": "#E8A0B4",
+     "image": "images/TL-559-c1.webp"
+    },
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-559-c2.webp"
+    },
+    {
+     "name_ar": "ذهبي سيلك",
+     "hex": "#C9A54A",
+     "image": "images/TL-559-c3.webp"
+    }
+   ],
+   "multicolor": false,
+   "dimensions_mm": [
+    176,
+    84,
+    162
+   ],
+   "weight_g": 221.8,
+   "print_time_min": 481,
+   "price_sar": 75,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-559-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "source": {
+    "type": "licensed",
+    "license": "CC BY 4.0",
+    "author": "Tomson Design",
+    "url": "https://www.printables.com/model/80625"
+   },
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 0,
+   "note_ar": null
+  },
+  {
+   "id": "TL-560",
+   "slug": "year-343651",
+   "name_ar": "علبة بطاقة الهدايا",
+   "name_en": "Gift card box",
+   "category": "season_gifts",
+   "description_ar": "علبة صغيرة بنقش ماسي وفيونكة لتقديم بطاقة هدية أو فلوس بشكل أنيق. التصميم: Ozzy The Artist — ترخيص CC BY 4.0 (Printables).",
+   "tags": [
+    "يوم الأم والهدايا",
+    "هدايا"
+   ],
+   "occasions": [
+    "mothers_day",
+    "gifts"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PLA Silk"
+   ],
+   "colors": [
+    {
+     "name_ar": "أحمر",
+     "hex": "#C0392B",
+     "image": "images/TL-560-c0.webp"
+    },
+    {
+     "name_ar": "وردي",
+     "hex": "#E8A0B4",
+     "image": "images/TL-560-c1.webp"
+    },
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-560-c2.webp"
+    },
+    {
+     "name_ar": "ذهبي سيلك",
+     "hex": "#C9A54A",
+     "image": "images/TL-560-c3.webp"
+    },
+    {
+     "name_ar": "سماوي",
+     "hex": "#7FA7D6",
+     "image": "images/TL-560-c4.webp"
+    }
+   ],
+   "multicolor": false,
+   "dimensions_mm": [
+    189,
+    100,
+    65
+   ],
+   "weight_g": 74.8,
+   "print_time_min": 212,
+   "price_sar": 31,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-560-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "source": {
+    "type": "licensed",
+    "license": "CC BY 4.0",
+    "author": "Ozzy The Artist",
+    "url": "https://www.printables.com/model/343651"
+   },
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 0,
+   "note_ar": null
+  },
+  {
+   "id": "TL-561",
+   "slug": "year-886777",
+   "name_ar": "ميدالية أفضل معلم",
+   "name_en": "Best teacher award medal",
+   "category": "season_teacher",
+   "description_ar": "ميدالية تكريم مكتوب عليها Best Teacher Ever، هدية للمعلم والمعلمة. التصميم: Brian bang — ترخيص CC BY-SA 4.0 (Printables).",
+   "tags": [
+    "يوم المعلم",
+    "يوم المعلم"
+   ],
+   "occasions": [
+    "teachers_day"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PLA Silk"
+   ],
+   "colors": [
+    {
+     "name_ar": "ذهبي سيلك",
+     "hex": "#C9A54A",
+     "image": "images/TL-561-c0.webp"
+    },
+    {
+     "name_ar": "فضي سيلك",
+     "hex": "#B8BEC6",
+     "image": "images/TL-561-c1.webp"
+    },
+    {
+     "name_ar": "كحلي فاتح",
+     "hex": "#34557F",
+     "image": "images/TL-561-c2.webp"
+    },
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-561-c3.webp"
+    }
+   ],
+   "multicolor": false,
+   "dimensions_mm": [
+    50,
+    78,
+    100
+   ],
+   "weight_g": 45.6,
+   "print_time_min": 141,
+   "price_sar": 21,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-561-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "source": {
+    "type": "licensed",
+    "license": "CC BY-SA 4.0",
+    "author": "Brian bang",
+    "url": "https://www.printables.com/model/886777"
+   },
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 0,
+   "note_ar": null
+  },
+  {
+   "id": "TL-562",
+   "slug": "year-784083",
+   "name_ar": "مقلمة أفضل معلم",
+   "name_en": "Best Teacher pen holder",
+   "category": "season_teacher",
+   "description_ar": "مقلمة مكتب مكتوب عليها Best Teacher، هدية يوم المعلم. التصميم: NABZ — ترخيص CC BY 4.0 (Printables).",
+   "tags": [
+    "يوم المعلم",
+    "يوم المعلم"
+   ],
+   "occasions": [
+    "teachers_day"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PLA Silk"
+   ],
+   "colors": [
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-562-c0.webp"
+    },
+    {
+     "name_ar": "كحلي فاتح",
+     "hex": "#34557F",
+     "image": "images/TL-562-c1.webp"
+    },
+    {
+     "name_ar": "ذهبي سيلك",
+     "hex": "#C9A54A",
+     "image": "images/TL-562-c2.webp"
+    },
+    {
+     "name_ar": "وردي",
+     "hex": "#E8A0B4",
+     "image": "images/TL-562-c3.webp"
+    }
+   ],
+   "multicolor": false,
+   "dimensions_mm": [
+    112,
+    74,
+    23
+   ],
+   "weight_g": 41.1,
+   "print_time_min": 129,
+   "price_sar": 20,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-562-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "source": {
+    "type": "licensed",
+    "license": "CC BY 4.0",
+    "author": "NABZ",
+    "url": "https://www.printables.com/model/784083"
+   },
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 0,
+   "note_ar": null
+  },
+  {
+   "id": "TL-563",
+   "slug": "year-855370",
+   "name_ar": "فاصل كتاب أفضل معلم",
+   "name_en": "Best teacher bookmark",
+   "category": "season_teacher",
+   "description_ar": "فاصل كتاب مكتوب عليه #1 Best Teacher Ever، توزيعة يوم المعلم. التوزيعات تُطلب بالحبة، أقل كمية 10 حبات. التصميم: Under Kill — ترخيص ملكية عامة CC0 (Printables).",
+   "tags": [
+    "التوزيعات",
+    "يوم المعلم",
+    "يوم المعلم"
+   ],
+   "occasions": [
+    "teachers_day"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PLA Silk"
+   ],
+   "colors": [
+    {
+     "name_ar": "ذهبي سيلك",
+     "hex": "#C9A54A",
+     "image": "images/TL-563-c0.webp"
+    },
+    {
+     "name_ar": "كحلي فاتح",
+     "hex": "#34557F",
+     "image": "images/TL-563-c1.webp"
+    },
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-563-c2.webp"
+    },
+    {
+     "name_ar": "وردي",
+     "hex": "#E8A0B4",
+     "image": "images/TL-563-c3.webp"
+    }
+   ],
+   "multicolor": false,
+   "dimensions_mm": [
+    45,
+    138,
+    3
+   ],
+   "weight_g": 9.2,
+   "print_time_min": 36,
+   "price_sar": 5,
+   "min_qty": 10,
+   "unit_ar": "حبة",
+   "personalization": null,
+   "image": "images/TL-563-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "source": {
+    "type": "licensed",
+    "license": "CC0",
+    "author": "Under Kill",
+    "url": "https://www.printables.com/model/855370"
+   },
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 0,
+   "note_ar": null
+  },
+  {
+   "id": "TL-564",
+   "slug": "year-733850",
+   "name_ar": "ميدالية معلم اللغة الإنجليزية",
+   "name_en": "English teacher keychain",
+   "category": "season_teacher",
+   "description_ar": "ميدالية لمعلم ومعلمة الإنجليزي، توزيعة يوم المعلم. التوزيعات تُطلب بالحبة، أقل كمية 10 حبات. التصميم: The Random Maker — ترخيص ملكية عامة CC0 (Printables).",
+   "tags": [
+    "التوزيعات",
+    "يوم المعلم",
+    "يوم المعلم"
+   ],
+   "occasions": [
+    "teachers_day"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PLA Silk"
+   ],
+   "colors": [
+    {
+     "name_ar": "كحلي فاتح",
+     "hex": "#34557F",
+     "image": "images/TL-564-c0.webp"
+    },
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-564-c1.webp"
+    },
+    {
+     "name_ar": "ذهبي سيلك",
+     "hex": "#C9A54A",
+     "image": "images/TL-564-c2.webp"
+    },
+    {
+     "name_ar": "وردي",
+     "hex": "#E8A0B4",
+     "image": "images/TL-564-c3.webp"
+    }
+   ],
+   "multicolor": false,
+   "dimensions_mm": [
+    40,
+    50,
+    12
+   ],
+   "weight_g": 8.5,
+   "print_time_min": 34,
+   "price_sar": 5,
+   "min_qty": 10,
+   "unit_ar": "حبة",
+   "personalization": null,
+   "image": "images/TL-564-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "source": {
+    "type": "licensed",
+    "license": "CC0",
+    "author": "The Random Maker",
+    "url": "https://www.printables.com/model/733850"
+   },
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 0,
+   "note_ar": null
+  },
+  {
+   "id": "TL-565",
+   "slug": "year-329879",
+   "name_ar": "فانوس مضيء سداسي",
+   "name_en": "Hexagonal illuminated lantern",
+   "category": "season_ramadan",
+   "description_ar": "فانوس سداسي بقاعدة وغطاء وعدسة شفافة، تحط داخله شمعة LED. ينفع زينة رمضان والجلسات. التصميم: Some guy with a printer — ترخيص CC BY 4.0 (Printables).",
+   "tags": [
+    "رمضان والإضاءة",
+    "رمضان"
+   ],
+   "occasions": [
+    "ramadan",
+    "eid"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PLA Silk"
+   ],
+   "colors": [
+    {
+     "name_ar": "أسود",
+     "hex": "#2B2F36",
+     "image": "images/TL-565-c0.webp"
+    },
+    {
+     "name_ar": "ذهبي سيلك",
+     "hex": "#C9A54A",
+     "image": "images/TL-565-c1.webp"
+    },
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-565-c2.webp"
+    },
+    {
+     "name_ar": "برونزي",
+     "hex": "#7A5C3E",
+     "image": "images/TL-565-c3.webp"
+    }
+   ],
+   "multicolor": false,
+   "dimensions_mm": [
+    225,
+    69,
+    50
+   ],
+   "weight_g": 53.8,
+   "print_time_min": 162,
+   "price_sar": 24,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-565-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "source": {
+    "type": "licensed",
+    "license": "CC BY 4.0",
+    "author": "Some guy with a printer",
+    "url": "https://www.printables.com/model/329879"
+   },
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 0,
+   "note_ar": null
+  },
+  {
+   "id": "TL-566",
+   "slug": "year-1174277",
+   "name_ar": "فانوس صغير بغطاء",
+   "name_en": "Small lantern",
+   "category": "season_ramadan",
+   "description_ar": "فانوس صغير بنوافذ وغطاء، زينة رمضان أو توزيعة. التصميم: Design Station — ترخيص ملكية عامة CC0 (Printables).",
+   "tags": [
+    "رمضان والإضاءة",
+    "رمضان"
+   ],
+   "occasions": [
+    "ramadan",
+    "eid"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PLA Silk"
+   ],
+   "colors": [
+    {
+     "name_ar": "ذهبي سيلك",
+     "hex": "#C9A54A",
+     "image": "images/TL-566-c0.webp"
+    },
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-566-c1.webp"
+    },
+    {
+     "name_ar": "كحلي فاتح",
+     "hex": "#34557F",
+     "image": "images/TL-566-c2.webp"
+    },
+    {
+     "name_ar": "أسود",
+     "hex": "#2B2F36",
+     "image": "images/TL-566-c3.webp"
+    }
+   ],
+   "multicolor": false,
+   "dimensions_mm": [
+    128,
+    69,
+    101
+   ],
+   "weight_g": 36.5,
+   "print_time_min": 117,
+   "price_sar": 18,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-566-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "source": {
+    "type": "licensed",
+    "license": "CC0",
+    "author": "Design Station",
+    "url": "https://www.printables.com/model/1174277"
+   },
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 0,
+   "note_ar": null
+  },
+  {
+   "id": "TL-567",
+   "slug": "year-172796",
+   "name_ar": "حوض الهلال",
+   "name_en": "Crescent moon planter",
+   "category": "season_ramadan",
+   "description_ar": "حوض نبات صغير على شكل هلال، زينة رمضان للنباتات الصغيرة والصبار. التصميم: Nohus — ترخيص CC BY 4.0 (Printables).",
+   "tags": [
+    "رمضان والإضاءة",
+    "رمضان"
+   ],
+   "occasions": [
+    "ramadan",
+    "eid"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PLA Silk"
+   ],
+   "colors": [
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-567-c0.webp"
+    },
+    {
+     "name_ar": "ذهبي سيلك",
+     "hex": "#C9A54A",
+     "image": "images/TL-567-c1.webp"
+    },
+    {
+     "name_ar": "رملي",
+     "hex": "#D9B98C",
+     "image": "images/TL-567-c2.webp"
+    },
+    {
+     "name_ar": "كحلي فاتح",
+     "hex": "#34557F",
+     "image": "images/TL-567-c3.webp"
+    }
+   ],
+   "multicolor": false,
+   "dimensions_mm": [
+    77,
+    89,
+    62
+   ],
+   "weight_g": 21.3,
+   "print_time_min": 73,
+   "price_sar": 13,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-567-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "source": {
+    "type": "licensed",
+    "license": "CC BY 4.0",
+    "author": "Nohus",
+    "url": "https://www.printables.com/model/172796"
+   },
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 0,
+   "note_ar": null
+  },
+  {
+   "id": "TL-568",
+   "slug": "year-296522",
+   "name_ar": "ميدالية الهلال",
+   "name_en": "Crescent moon keychain",
+   "category": "season_ramadan",
+   "description_ar": "ميدالية هلال بسيطة، توزيعة رمضان والعيد. التوزيعات تُطلب بالحبة، أقل كمية 10 حبات. التصميم: DzR — ترخيص CC BY 4.0 (Printables).",
+   "tags": [
+    "التوزيعات",
+    "رمضان والإضاءة",
+    "رمضان"
+   ],
+   "occasions": [
+    "ramadan",
+    "eid"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PLA Silk"
+   ],
+   "colors": [
+    {
+     "name_ar": "ذهبي سيلك",
+     "hex": "#C9A54A",
+     "image": "images/TL-568-c0.webp"
+    },
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-568-c1.webp"
+    },
+    {
+     "name_ar": "كحلي فاتح",
+     "hex": "#34557F",
+     "image": "images/TL-568-c2.webp"
+    },
+    {
+     "name_ar": "فضي سيلك",
+     "hex": "#B8BEC6",
+     "image": "images/TL-568-c3.webp"
+    }
+   ],
+   "multicolor": false,
+   "dimensions_mm": [
+    39,
+    38,
+    5
+   ],
+   "weight_g": 1.8,
+   "print_time_min": 12,
+   "price_sar": 3,
+   "min_qty": 10,
+   "unit_ar": "حبة",
+   "personalization": null,
+   "image": "images/TL-568-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "source": {
+    "type": "licensed",
+    "license": "CC BY 4.0",
+    "author": "DzR",
+    "url": "https://www.printables.com/model/296522"
+   },
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 0,
+   "note_ar": null
+  },
+  {
+   "id": "TL-569",
+   "slug": "year-212412",
+   "name_ar": "ستاند الأقراط الهلال",
+   "name_en": "Crescent moon earring stand",
+   "category": "season_ramadan",
+   "description_ar": "ستاند أقراط على شكل هلال، هدية رمضان والعيد للبنات. التصميم: Jaded Dragon — ترخيص CC BY 4.0 (Printables).",
+   "tags": [
+    "رمضان والإضاءة",
+    "رمضان"
+   ],
+   "occasions": [
+    "ramadan",
+    "eid"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PLA Silk"
+   ],
+   "colors": [
+    {
+     "name_ar": "ذهبي سيلك",
+     "hex": "#C9A54A",
+     "image": "images/TL-569-c0.webp"
+    },
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-569-c1.webp"
+    },
+    {
+     "name_ar": "وردي",
+     "hex": "#E8A0B4",
+     "image": "images/TL-569-c2.webp"
+    },
+    {
+     "name_ar": "فضي سيلك",
+     "hex": "#B8BEC6",
+     "image": "images/TL-569-c3.webp"
+    }
+   ],
+   "multicolor": false,
+   "dimensions_mm": [
+    273,
+    173,
+    203
+   ],
+   "weight_g": 133.5,
+   "print_time_min": 331,
+   "price_sar": 49,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-569-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "source": {
+    "type": "licensed",
+    "license": "CC BY 4.0",
+    "author": "Jaded Dragon",
+    "url": "https://www.printables.com/model/212412"
+   },
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 0,
+   "note_ar": null
+  },
+  {
+   "id": "TL-570",
+   "slug": "year-318894",
+   "name_ar": "فانوس الحديقة الحجري",
+   "name_en": "Stone garden lantern lamp",
+   "category": "season_ramadan",
+   "description_ar": "فانوس بشكل فوانيس الحدائق الحجرية، فيه مكان للمبة LED. إضاءة ليلية لرمضان والجلسات. التصميم: Keenan Finucan — ترخيص CC BY 4.0 (Printables).",
+   "tags": [
+    "رمضان والإضاءة",
+    "رمضان"
+   ],
+   "occasions": [
+    "ramadan",
+    "eid"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PLA Silk"
+   ],
+   "colors": [
+    {
+     "name_ar": "حجري",
+     "hex": "#CDBFA6",
+     "image": "images/TL-570-c0.webp"
+    },
+    {
+     "name_ar": "رملي",
+     "hex": "#D9B98C",
+     "image": "images/TL-570-c1.webp"
+    },
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-570-c2.webp"
+    },
+    {
+     "name_ar": "أسود",
+     "hex": "#2B2F36",
+     "image": "images/TL-570-c3.webp"
+    }
+   ],
+   "multicolor": false,
+   "dimensions_mm": [
+    409,
+    177,
+    90
+   ],
+   "weight_g": 392.0,
+   "print_time_min": 846,
+   "price_sar": 127,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": null,
+   "image": "images/TL-570-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "source": {
+    "type": "licensed",
+    "license": "CC BY 4.0",
+    "author": "Keenan Finucan",
+    "url": "https://www.printables.com/model/318894"
+   },
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 0,
    "note_ar": null
   },
   {
