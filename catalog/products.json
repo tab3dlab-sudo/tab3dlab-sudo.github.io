@@ -13383,9 +13383,9 @@
     56,
     125
    ],
-   "weight_g": 189.4,
-   "print_time_min": 428,
-   "price_sar": 70,
+   "weight_g": 208.6,
+   "print_time_min": 450,
+   "price_sar": 68,
    "min_qty": 1,
    "unit_ar": "قطعة",
    "personalization": null,
@@ -21305,9 +21305,9 @@
    "image_is_placeholder": false,
    "image_note_ar": null,
    "dimensions_mm": [
-    1940,
-    2190,
-    650
+    194,
+    219,
+    65
    ],
    "print_time_min": 270,
    "personalization": null,
