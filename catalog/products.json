@@ -1,7 +1,7 @@
 {
  "version": 1,
  "currency": "SAR",
- "generated": "2026-12-18T14:59:10.954Z",
+ "generated": "2026-12-11",
  "categories": [
   {
    "id": "season_ramadan",
@@ -316,7 +316,7 @@
     50,
     95
    ],
-   "weight_g": 48,
+   "weight_g": 48.0,
    "print_time_min": 200,
    "price_sar": 28,
    "min_qty": 1,
@@ -524,7 +524,7 @@
     80,
     185
    ],
-   "weight_g": 166,
+   "weight_g": 166.0,
    "print_time_min": 333,
    "price_sar": 55,
    "min_qty": 1,
@@ -1375,7 +1375,7 @@
     15,
     212
    ],
-   "weight_g": 77,
+   "weight_g": 77.0,
    "print_time_min": 197,
    "price_sar": 30,
    "min_qty": 1,
@@ -2382,7 +2382,7 @@
     97,
     4
    ],
-   "weight_g": 81,
+   "weight_g": 81.0,
    "print_time_min": 205,
    "price_sar": 31,
    "min_qty": 1,
@@ -2737,7 +2737,7 @@
     96,
     195
    ],
-   "weight_g": 197,
+   "weight_g": 197.0,
    "print_time_min": 681,
    "price_sar": 92,
    "min_qty": 1,
@@ -2954,7 +2954,7 @@
     48,
     186
    ],
-   "weight_g": 90,
+   "weight_g": 90.0,
    "print_time_min": 261,
    "price_sar": 38,
    "min_qty": 1,
@@ -3678,7 +3678,7 @@
     146,
     14
    ],
-   "weight_g": 36,
+   "weight_g": 36.0,
    "print_time_min": 123,
    "price_sar": 19,
    "min_qty": 1,
@@ -4106,7 +4106,7 @@
     254,
     196
    ],
-   "weight_g": 154,
+   "weight_g": 154.0,
    "print_time_min": 292,
    "price_sar": 54,
    "min_qty": 1,
@@ -4735,7 +4735,7 @@
     124,
     152
    ],
-   "weight_g": 101,
+   "weight_g": 101.0,
    "print_time_min": 217,
    "price_sar": 36,
    "min_qty": 1,
@@ -5221,7 +5221,7 @@
     90,
     118
    ],
-   "weight_g": 146,
+   "weight_g": 146.0,
    "print_time_min": 227,
    "price_sar": 47,
    "min_qty": 1,
@@ -6134,7 +6134,7 @@
     97,
     102
    ],
-   "weight_g": 66,
+   "weight_g": 66.0,
    "print_time_min": 126,
    "price_sar": 25,
    "min_qty": 1,
@@ -6343,7 +6343,7 @@
     70,
     230
    ],
-   "weight_g": 299,
+   "weight_g": 299.0,
    "print_time_min": 556,
    "price_sar": 92,
    "min_qty": 1,
@@ -6547,7 +6547,7 @@
     80,
     52
    ],
-   "weight_g": 150,
+   "weight_g": 150.0,
    "print_time_min": 421,
    "price_sar": 60,
    "min_qty": 1,
@@ -7450,7 +7450,7 @@
     97,
     150
    ],
-   "weight_g": 112,
+   "weight_g": 112.0,
    "print_time_min": 293,
    "price_sar": 43,
    "min_qty": 1,
@@ -7805,7 +7805,7 @@
     67,
     13
    ],
-   "weight_g": 15,
+   "weight_g": 15.0,
    "print_time_min": 55,
    "price_sar": 11,
    "min_qty": 1,
@@ -7946,7 +7946,7 @@
     106,
     34
    ],
-   "weight_g": 19,
+   "weight_g": 19.0,
    "print_time_min": 79,
    "price_sar": 13,
    "min_qty": 1,
@@ -9283,7 +9283,7 @@
     73,
     57
    ],
-   "weight_g": 79,
+   "weight_g": 79.0,
    "print_time_min": 301,
    "price_sar": 41,
    "min_qty": 1,
@@ -11522,7 +11522,7 @@
     78,
     94
    ],
-   "weight_g": 94,
+   "weight_g": 94.0,
    "print_time_min": 162,
    "price_sar": 36,
    "min_qty": 1,
@@ -12047,7 +12047,7 @@
     40,
     45
    ],
-   "weight_g": 30,
+   "weight_g": 30.0,
    "print_time_min": 93,
    "price_sar": 16,
    "min_qty": 1,
@@ -12109,7 +12109,7 @@
     120,
     41
    ],
-   "weight_g": 122,
+   "weight_g": 122.0,
    "print_time_min": 184,
    "price_sar": 49,
    "min_qty": 1,
@@ -12232,7 +12232,7 @@
     16,
     4
    ],
-   "weight_g": 6,
+   "weight_g": 6.0,
    "print_time_min": 20,
    "price_sar": 12,
    "min_qty": 1,
@@ -12557,7 +12557,7 @@
     70,
     90
    ],
-   "weight_g": 95,
+   "weight_g": 95.0,
    "print_time_min": 248,
    "price_sar": 37,
    "min_qty": 1,
@@ -12804,7 +12804,7 @@
     26,
     70
    ],
-   "weight_g": 46,
+   "weight_g": 46.0,
    "print_time_min": 129,
    "price_sar": 21,
    "min_qty": 1,
@@ -14012,7 +14012,7 @@
     69,
     160
    ],
-   "weight_g": 176,
+   "weight_g": 176.0,
    "print_time_min": 388,
    "price_sar": 64,
    "min_qty": 1,
@@ -14064,7 +14064,7 @@
     66,
     4
    ],
-   "weight_g": 8,
+   "weight_g": 8.0,
    "print_time_min": 28,
    "price_sar": 10,
    "min_qty": 1,
@@ -15052,7 +15052,7 @@
     131,
     29
    ],
-   "weight_g": 86,
+   "weight_g": 86.0,
    "print_time_min": 276,
    "price_sar": 41,
    "min_qty": 1,
@@ -15527,7 +15527,7 @@
     60,
     40
    ],
-   "weight_g": 18,
+   "weight_g": 18.0,
    "print_time_min": 103,
    "price_sar": 13,
    "min_qty": 10,
@@ -16720,7 +16720,7 @@
     49,
     34
    ],
-   "weight_g": 11,
+   "weight_g": 11.0,
    "print_time_min": 22,
    "price_sar": 5,
    "min_qty": 10,
@@ -21005,6 +21005,62 @@
    "featured": true,
    "rank": 0,
    "note_ar": null
+  },
+  {
+   "id": "TL-571",
+   "slug": "eid-thermoformed-gift-box",
+   "name_ar": "علبة توزيعات العيد بفيونكة",
+   "name_en": "Eid favour gift box with bow",
+   "category": "season_eid",
+   "description_ar": "علبة توزيعات أنيقة بفيونكة، مقاسها تقريبًا 7.9 × 7.9 سم وارتفاعها مع الفيونكة 6.9 سم. جسمها وغطاها مشكّلين بالحرارة من شرائح رقيقة فتطلع ناعمة ولامعة مثل العلب الجاهزة، ويجمعهم حزام وشريطة متقاطعة وفيونكة. تتوفر وردي للبنات وكحلي للأولاد (العلبة والفيونكة بنفس اللون). تُباع بالحبة، أقل طلب 10 حبات. مناسبة لتوزيعات العيد والمواليد والتخرج.",
+   "tags": [
+    "التوزيعات",
+    "العيد"
+   ],
+   "occasions": [
+    "eid",
+    "baby",
+    "graduation"
+   ],
+   "material": "PETG",
+   "materials_allowed": [
+    "PETG",
+    "PLA"
+   ],
+   "colors": [
+    {
+     "name_ar": "بنات وردي",
+     "hex": "#E8A0B4",
+     "image": "images/TL-571-c0.webp"
+    },
+    {
+     "name_ar": "أولاد كحلي",
+     "hex": "#16263F",
+     "image": "images/TL-571-c1.webp"
+    }
+   ],
+   "multicolor": false,
+   "assembled": true,
+   "dimensions_mm": [
+    79,
+    79,
+    69
+   ],
+   "weight_g": 25.1,
+   "print_time_min": 52,
+   "price_sar": 15,
+   "min_qty": 10,
+   "unit_ar": "حبة",
+   "personalization": null,
+   "image": "images/TL-571-c0.webp",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 3,
+   "note_ar": null,
+   "hidden": false
   },
   {
    "id": "U-001",
