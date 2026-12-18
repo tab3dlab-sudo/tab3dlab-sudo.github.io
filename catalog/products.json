@@ -340,10 +340,10 @@
   {
    "id": "TL-414",
    "slug": "season-arabesque-lamp",
-   "name_ar": "لمبة أرابيسك كبيرة",
+   "name_ar": "لمبة أرابيسك",
    "name_en": "Large arabesque lamp",
    "category": "season_ramadan",
-   "description_ar": "لمبة بزخرفة أرابيسك ثلاثية الأبعاد ارتفاعها 31 سم، يطلع منها ظل نقوش جميل على الجدار. الإضاءة LED تُضاف حسب الطلب. التصميم: ChrisTheViolaNerd — ترخيص CC BY 4.0 (Printables).",
+   "description_ar": "لمبة بزخرفة أرابيسك ثلاثية الأبعاد ارتفاعها 19 سم، يطلع منها ظل نقوش جميل على الجدار. الإضاءة LED تُضاف حسب الطلب. التصميم: ChrisTheViolaNerd — ترخيص CC BY 4.0 (Printables).",
    "tags": [
     "رمضان والإضاءة",
     "رمضان"
@@ -381,13 +381,13 @@
    ],
    "multicolor": false,
    "dimensions_mm": [
-    227,
-    229,
-    317
+    136,
+    137,
+    190
    ],
-   "weight_g": 865.5,
-   "print_time_min": 2519,
-   "price_sar": 346,
+   "weight_g": 223,
+   "print_time_min": 840,
+   "price_sar": 112,
    "min_qty": 1,
    "unit_ar": "قطعة",
    "personalization": null,
@@ -4315,13 +4315,13 @@
    ],
    "multicolor": false,
    "dimensions_mm": [
-    208,
-    244,
-    131
+    146,
+    171,
+    92
    ],
-   "weight_g": 377.9,
-   "print_time_min": 1170,
-   "price_sar": 161,
+   "weight_g": 173,
+   "print_time_min": 564,
+   "price_sar": 78,
    "min_qty": 1,
    "unit_ar": "قطعة",
    "personalization": null,
@@ -4555,7 +4555,7 @@
    "name_ar": "مجسم محرك V6",
    "name_en": "V6 engine block model",
    "category": "models_cars",
-   "description_ar": "مجسم محرك V6 كبير بتفاصيله، قطعة عرض لعشاق السيارات. التصميم: Prusa Research — ترخيص GPL 2.0 (Printables).",
+   "description_ar": "مجسم محرك V6 بتفاصيله، قطعة عرض لعشاق السيارات. التصميم: Prusa Research — ترخيص GPL 2.0 (Printables).",
    "tags": [
     "مجسمات: سيارات",
     "طوال السنة"
@@ -4592,13 +4592,13 @@
    ],
    "multicolor": false,
    "dimensions_mm": [
-    283,
-    213,
-    174
+    170,
+    128,
+    104
    ],
-   "weight_g": 846.8,
-   "print_time_min": 2361,
-   "price_sar": 327,
+   "weight_g": 292,
+   "print_time_min": 882,
+   "price_sar": 122,
    "min_qty": 1,
    "unit_ar": "قطعة",
    "personalization": null,
@@ -9165,7 +9165,7 @@
    "name_ar": "مجسم غواصة السيف الكلاسيكية",
    "name_en": "Classic sword-nose submarine",
    "category": "models_ships",
-   "description_ar": "غواصة بطراز الخيال العلمي الكلاسيكي بمقدمة على شكل سيف، قطعة عرض كبيرة. التصميم: Martin — ترخيص CC BY 4.0 (Printables).",
+   "description_ar": "غواصة بطراز الخيال العلمي الكلاسيكي بمقدمة على شكل سيف، قطعة عرض. التصميم: Martin — ترخيص CC BY 4.0 (Printables).",
    "tags": [
     "مجسمات: سفن بحرية",
     "طوال السنة"
@@ -9202,13 +9202,13 @@
    ],
    "multicolor": false,
    "dimensions_mm": [
-    212,
-    273,
-    159
+    148,
+    191,
+    111
    ],
-   "weight_g": 408.1,
-   "print_time_min": 1228,
-   "price_sar": 169,
+   "weight_g": 190,
+   "print_time_min": 648,
+   "price_sar": 89,
    "min_qty": 1,
    "unit_ar": "قطعة",
    "personalization": null,
@@ -9860,7 +9860,7 @@
    "name_ar": "مزهرية بقصّة الألماس",
    "name_en": "Diamond-cut vase",
    "category": "planters",
-   "description_ar": "مزهرية طولها 24 سم بأوجه ماسية تعكس الضوء، تنطبع بجدار واحد خفيف. للزهور الصناعية أو المجففة. التصميم: WRIGHTMEDIA — ترخيص CC BY 4.0 (Thingiverse).",
+   "description_ar": "مزهرية طولها 17 سم بأوجه ماسية تعكس الضوء، بجدران متينة. للزهور الصناعية أو المجففة. التصميم: WRIGHTMEDIA — ترخيص CC BY 4.0 (Thingiverse).",
    "tags": [
     "أحواض زراعية",
     "طوال السنة"
@@ -9902,13 +9902,13 @@
    ],
    "multicolor": false,
    "dimensions_mm": [
-    155,
-    155,
-    244
+    108,
+    108,
+    171
    ],
-   "weight_g": 635.1,
-   "print_time_min": 1195,
-   "price_sar": 192,
+   "weight_g": 293,
+   "print_time_min": 642,
+   "price_sar": 96,
    "min_qty": 1,
    "unit_ar": "قطعة",
    "personalization": null,
@@ -10507,7 +10507,7 @@
    "name_ar": "مجسم الكولوسيوم (روما)",
    "name_en": "Colosseum model (Rome)",
    "category": "landmarks_models",
-   "description_ar": "مجسم المدرج الروماني بأقواسه وطوابقه، طوله 23 سم. ينطبع قطعة وحدة. التصميم: FallenAngel — ترخيص CC BY 4.0 (Printables).",
+   "description_ar": "مجسم المدرج الروماني بأقواسه وطوابقه، طوله 14 سم. ينطبع قطعة وحدة. التصميم: FallenAngel — ترخيص CC BY 4.0 (Printables).",
    "tags": [
     "معالم حول العالم: مجسمات",
     "طوال السنة"
@@ -10544,13 +10544,13 @@
    ],
    "multicolor": false,
    "dimensions_mm": [
-    234,
-    214,
-    111
+    140,
+    128,
+    67
    ],
-   "weight_g": 704.7,
-   "print_time_min": 2752,
-   "price_sar": 358,
+   "weight_g": 220,
+   "print_time_min": 984,
+   "price_sar": 128,
    "min_qty": 1,
    "unit_ar": "قطعة",
    "personalization": null,
