@@ -10717,7 +10717,7 @@
    "name_ar": "لمبة القمر بتضاريس حقيقية مع ستاند",
    "name_en": "Moon lamp with real terrain and stand",
    "category": "models_space",
-   "description_ar": "قمر قطره 21 سم بتضاريس وفوهات حقيقية، يطبع أبيض ويضيء من الداخل فتبان الفوهات، مع ستاند. الإضاءة لمبة LED صغيرة تُضاف حسب الطلب. التصميم: Artificial World — ترخيص CC BY 4.0 (Printables).",
+   "description_ar": "قمر قطره 12 سم بتضاريس وفوهات حقيقية، يطبع أبيض ويضيء من الداخل فتبان الفوهات، مع ستاند. الإضاءة لمبة LED دائرية صغيرة توضع داخل الستاند (حتى 7 سم قطر) وتُضاف حسب الطلب. التصميم: Artificial World — ترخيص CC BY 4.0 (Printables).",
    "tags": [
     "مجسمات: كواكب وفضاء",
     "طوال السنة"
@@ -10749,13 +10749,13 @@
    ],
    "multicolor": false,
    "dimensions_mm": [
-    211,
-    210,
-    231
+    120,
+    120,
+    140
    ],
-   "weight_g": 424.7,
-   "print_time_min": 914,
-   "price_sar": 138,
+   "weight_g": 139,
+   "print_time_min": 702,
+   "price_sar": 91,
    "min_qty": 1,
    "unit_ar": "قطعة",
    "personalization": null,
