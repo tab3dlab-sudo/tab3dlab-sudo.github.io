@@ -15209,24 +15209,28 @@
    ],
    "colors": [
     {
-     "name_ar": "وردي",
+     "name_ar": "وردي مع أبيض (بنات)",
      "hex": "#E8A0B4",
-     "image": "images/TL-485-c0.webp?v=82562312"
+     "hex2": "#FFFFFF",
+     "image": "images/TL-485-c0.webp?v=9dfb2dbb"
     },
     {
-     "name_ar": "نعناعي",
-     "hex": "#8FD3C1",
-     "image": "images/TL-485-c1.webp?v=d4a9ff2e"
+     "name_ar": "أبيض مع وردي (بنات)",
+     "hex": "#FFFFFF",
+     "hex2": "#E8A0B4",
+     "image": "images/TL-485-c1.webp?v=b8986748"
     },
     {
-     "name_ar": "بنفسجي فاتح",
-     "hex": "#B9A3E3",
-     "image": "images/TL-485-c2.webp?v=fcc8e2a1"
+     "name_ar": "كحلي مع أبيض (أولاد)",
+     "hex": "#16263F",
+     "hex2": "#FFFFFF",
+     "image": "images/TL-485-c2.webp?v=44d2bd1d"
     },
     {
-     "name_ar": "سماوي",
-     "hex": "#7FA7D6",
-     "image": "images/TL-485-c3.webp?v=94872bed"
+     "name_ar": "أبيض مع كحلي (أولاد)",
+     "hex": "#FFFFFF",
+     "hex2": "#16263F",
+     "image": "images/TL-485-c3.webp?v=1d5c7335"
     }
    ],
    "multicolor": true,
@@ -15246,7 +15250,7 @@
     "label_ar": "العبارة أو الاسم",
     "max_chars": 12
    },
-   "image": "images/TL-485-c0.webp?v=82562312",
+   "image": "images/TL-485-c0.webp?v=9dfb2dbb",
    "image_is_placeholder": false,
    "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
    "gallery": [],
@@ -15278,29 +15282,28 @@
    ],
    "colors": [
     {
-     "name_ar": "وردي",
+     "name_ar": "وردي مع أبيض (بنات)",
      "hex": "#E8A0B4",
-     "image": "images/TL-486-c0.webp?v=29cb9791"
+     "hex2": "#FFFFFF",
+     "image": "images/TL-486-c0.webp?v=e92daf2b"
     },
     {
-     "name_ar": "نعناعي",
-     "hex": "#8FD3C1",
-     "image": "images/TL-486-c1.webp?v=ea4132a0"
+     "name_ar": "أبيض مع وردي (بنات)",
+     "hex": "#FFFFFF",
+     "hex2": "#E8A0B4",
+     "image": "images/TL-486-c1.webp?v=b1cb4693"
     },
     {
-     "name_ar": "بنفسجي فاتح",
-     "hex": "#B9A3E3",
-     "image": "images/TL-486-c2.webp?v=2f63b0dc"
+     "name_ar": "كحلي مع أبيض (أولاد)",
+     "hex": "#16263F",
+     "hex2": "#FFFFFF",
+     "image": "images/TL-486-c2.webp?v=48428d25"
     },
     {
-     "name_ar": "ذهبي سيلك",
-     "hex": "#C9A54A",
-     "image": "images/TL-486-c3.webp?v=c166d97d"
-    },
-    {
-     "name_ar": "سماوي",
-     "hex": "#7FA7D6",
-     "image": "images/TL-486-c4.webp?v=f6ccfe5f"
+     "name_ar": "أبيض مع كحلي (أولاد)",
+     "hex": "#FFFFFF",
+     "hex2": "#16263F",
+     "image": "images/TL-486-c3.webp?v=1ebd3b93"
     }
    ],
    "multicolor": true,
@@ -15320,7 +15323,7 @@
     "label_ar": "العبارة أو الاسم",
     "max_chars": 12
    },
-   "image": "images/TL-486-c0.webp?v=29cb9791",
+   "image": "images/TL-486-c0.webp?v=e92daf2b",
    "image_is_placeholder": false,
    "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
    "gallery": [],
@@ -15352,24 +15355,28 @@
    ],
    "colors": [
     {
-     "name_ar": "ذهبي سيلك",
-     "hex": "#C9A54A",
-     "image": "images/TL-487-c0.webp?v=40ee640a"
-    },
-    {
-     "name_ar": "وردي",
+     "name_ar": "وردي مع أبيض (بنات)",
      "hex": "#E8A0B4",
-     "image": "images/TL-487-c1.webp?v=e02ec486"
+     "hex2": "#FFFFFF",
+     "image": "images/TL-487-c0.webp?v=6ebaf334"
     },
     {
-     "name_ar": "نعناعي",
-     "hex": "#8FD3C1",
-     "image": "images/TL-487-c2.webp?v=7a11d10f"
+     "name_ar": "أبيض مع وردي (بنات)",
+     "hex": "#FFFFFF",
+     "hex2": "#E8A0B4",
+     "image": "images/TL-487-c1.webp?v=5b8eb7e1"
     },
     {
-     "name_ar": "سماوي",
-     "hex": "#7FA7D6",
-     "image": "images/TL-487-c3.webp?v=e4c8b4f6"
+     "name_ar": "كحلي مع أبيض (أولاد)",
+     "hex": "#16263F",
+     "hex2": "#FFFFFF",
+     "image": "images/TL-487-c2.webp?v=caf6c511"
+    },
+    {
+     "name_ar": "أبيض مع كحلي (أولاد)",
+     "hex": "#FFFFFF",
+     "hex2": "#16263F",
+     "image": "images/TL-487-c3.webp?v=fc6003fb"
     }
    ],
    "multicolor": true,
@@ -15389,7 +15396,7 @@
     "label_ar": "العبارة أو الاسم",
     "max_chars": 10
    },
-   "image": "images/TL-487-c0.webp?v=40ee640a",
+   "image": "images/TL-487-c0.webp?v=6ebaf334",
    "image_is_placeholder": false,
    "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
    "gallery": [],
@@ -15489,29 +15496,28 @@
    ],
    "colors": [
     {
-     "name_ar": "نعناعي",
-     "hex": "#8FD3C1",
-     "image": "images/TL-489-c0.webp?v=1ecfcb80"
-    },
-    {
-     "name_ar": "وردي",
+     "name_ar": "وردي مع أبيض (بنات)",
      "hex": "#E8A0B4",
-     "image": "images/TL-489-c1.webp?v=211ef93f"
+     "hex2": "#FFFFFF",
+     "image": "images/TL-489-c0.webp?v=822b0b30"
     },
     {
-     "name_ar": "بنفسجي فاتح",
-     "hex": "#B9A3E3",
-     "image": "images/TL-489-c2.webp?v=4701ff93"
-    },
-    {
-     "name_ar": "كحلي فاتح",
-     "hex": "#34557F",
-     "image": "images/TL-489-c3.webp?v=e817b975"
-    },
-    {
-     "name_ar": "أبيض",
+     "name_ar": "أبيض مع وردي (بنات)",
      "hex": "#FFFFFF",
-     "image": "images/TL-489-c4.webp?v=5cba7644"
+     "hex2": "#E8A0B4",
+     "image": "images/TL-489-c1.webp?v=81f8e98c"
+    },
+    {
+     "name_ar": "كحلي مع أبيض (أولاد)",
+     "hex": "#16263F",
+     "hex2": "#FFFFFF",
+     "image": "images/TL-489-c2.webp?v=2b99041f"
+    },
+    {
+     "name_ar": "أبيض مع كحلي (أولاد)",
+     "hex": "#FFFFFF",
+     "hex2": "#16263F",
+     "image": "images/TL-489-c3.webp?v=af510772"
     }
    ],
    "multicolor": true,
@@ -15527,7 +15533,7 @@
    "min_qty": 10,
    "unit_ar": "حبة",
    "personalization": null,
-   "image": "images/TL-489-c0.webp?v=1ecfcb80",
+   "image": "images/TL-489-c0.webp?v=822b0b30",
    "image_is_placeholder": false,
    "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
    "gallery": [],
@@ -15685,29 +15691,28 @@
    ],
    "colors": [
     {
-     "name_ar": "وردي",
+     "name_ar": "وردي مع أبيض (بنات)",
      "hex": "#E8A0B4",
-     "image": "images/TL-492-c0.webp?v=420f9510"
+     "hex2": "#FFFFFF",
+     "image": "images/TL-492-c0.webp?v=ed8f2d1f"
     },
     {
-     "name_ar": "نعناعي",
-     "hex": "#8FD3C1",
-     "image": "images/TL-492-c1.webp?v=e2822a57"
+     "name_ar": "أبيض مع وردي (بنات)",
+     "hex": "#FFFFFF",
+     "hex2": "#E8A0B4",
+     "image": "images/TL-492-c1.webp?v=5841e94c"
     },
     {
-     "name_ar": "بنفسجي فاتح",
-     "hex": "#B9A3E3",
-     "image": "images/TL-492-c2.webp?v=99220715"
+     "name_ar": "كحلي مع أبيض (أولاد)",
+     "hex": "#16263F",
+     "hex2": "#FFFFFF",
+     "image": "images/TL-492-c2.webp?v=53fde2f5"
     },
     {
-     "name_ar": "سماوي",
-     "hex": "#7FA7D6",
-     "image": "images/TL-492-c3.webp?v=87a0c724"
-    },
-    {
-     "name_ar": "أحمر",
-     "hex": "#C0392B",
-     "image": "images/TL-492-c4.webp?v=36ab4c27"
+     "name_ar": "أبيض مع كحلي (أولاد)",
+     "hex": "#FFFFFF",
+     "hex2": "#16263F",
+     "image": "images/TL-492-c3.webp?v=7a8ee245"
     }
    ],
    "multicolor": true,
@@ -15723,7 +15728,7 @@
    "min_qty": 10,
    "unit_ar": "حبة",
    "personalization": null,
-   "image": "images/TL-492-c0.webp?v=420f9510",
+   "image": "images/TL-492-c0.webp?v=ed8f2d1f",
    "image_is_placeholder": false,
    "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
    "gallery": [],
@@ -15755,29 +15760,28 @@
    ],
    "colors": [
     {
-     "name_ar": "وردي",
+     "name_ar": "وردي مع أبيض (بنات)",
      "hex": "#E8A0B4",
-     "image": "images/TL-493-c0.webp?v=87985c8b"
+     "hex2": "#FFFFFF",
+     "image": "images/TL-493-c0.webp?v=18b475da"
     },
     {
-     "name_ar": "نعناعي",
-     "hex": "#8FD3C1",
-     "image": "images/TL-493-c1.webp?v=a9a96a9e"
+     "name_ar": "أبيض مع وردي (بنات)",
+     "hex": "#FFFFFF",
+     "hex2": "#E8A0B4",
+     "image": "images/TL-493-c1.webp?v=c9c0cd95"
     },
     {
-     "name_ar": "بنفسجي فاتح",
-     "hex": "#B9A3E3",
-     "image": "images/TL-493-c2.webp?v=844d9cc6"
+     "name_ar": "كحلي مع أبيض (أولاد)",
+     "hex": "#16263F",
+     "hex2": "#FFFFFF",
+     "image": "images/TL-493-c2.webp?v=37730c6b"
     },
     {
-     "name_ar": "سماوي",
-     "hex": "#7FA7D6",
-     "image": "images/TL-493-c3.webp?v=d0e7d86a"
-    },
-    {
-     "name_ar": "ذهبي سيلك",
-     "hex": "#C9A54A",
-     "image": "images/TL-493-c4.webp?v=eb407f70"
+     "name_ar": "أبيض مع كحلي (أولاد)",
+     "hex": "#FFFFFF",
+     "hex2": "#16263F",
+     "image": "images/TL-493-c3.webp?v=9bceb493"
     }
    ],
    "multicolor": true,
@@ -15797,7 +15801,7 @@
     "label_ar": "الاسم",
     "max_chars": 8
    },
-   "image": "images/TL-493-c0.webp?v=87985c8b",
+   "image": "images/TL-493-c0.webp?v=18b475da",
    "image_is_placeholder": false,
    "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
    "gallery": [],
@@ -16084,29 +16088,28 @@
    ],
    "colors": [
     {
-     "name_ar": "سماوي",
-     "hex": "#7FA7D6",
-     "image": "images/TL-498-c0.webp?v=1c29e18d"
-    },
-    {
-     "name_ar": "وردي",
+     "name_ar": "وردي مع أبيض (بنات)",
      "hex": "#E8A0B4",
-     "image": "images/TL-498-c1.webp?v=d4dfe06b"
+     "hex2": "#FFFFFF",
+     "image": "images/TL-498-c0.webp?v=a64b1556"
     },
     {
-     "name_ar": "نعناعي",
-     "hex": "#8FD3C1",
-     "image": "images/TL-498-c2.webp?v=e6fc7cbf"
-    },
-    {
-     "name_ar": "بنفسجي فاتح",
-     "hex": "#B9A3E3",
-     "image": "images/TL-498-c3.webp?v=21206aa0"
-    },
-    {
-     "name_ar": "أبيض",
+     "name_ar": "أبيض مع وردي (بنات)",
      "hex": "#FFFFFF",
-     "image": "images/TL-498-c4.webp?v=6c0fab3f"
+     "hex2": "#E8A0B4",
+     "image": "images/TL-498-c1.webp?v=024afd57"
+    },
+    {
+     "name_ar": "كحلي مع أبيض (أولاد)",
+     "hex": "#16263F",
+     "hex2": "#FFFFFF",
+     "image": "images/TL-498-c2.webp?v=9b7d42ca"
+    },
+    {
+     "name_ar": "أبيض مع كحلي (أولاد)",
+     "hex": "#FFFFFF",
+     "hex2": "#16263F",
+     "image": "images/TL-498-c3.webp?v=291a6afb"
     }
    ],
    "multicolor": true,
@@ -16122,7 +16125,7 @@
    "min_qty": 10,
    "unit_ar": "حبة",
    "personalization": null,
-   "image": "images/TL-498-c0.webp?v=1c29e18d",
+   "image": "images/TL-498-c0.webp?v=a64b1556",
    "image_is_placeholder": false,
    "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
    "gallery": [],
@@ -16152,24 +16155,28 @@
    ],
    "colors": [
     {
-     "name_ar": "سماوي",
-     "hex": "#7FA7D6",
-     "image": "images/TL-499-c0.webp?v=7efa16c2"
-    },
-    {
-     "name_ar": "وردي",
+     "name_ar": "وردي مع أبيض (بنات)",
      "hex": "#E8A0B4",
-     "image": "images/TL-499-c1.webp?v=5e04faa8"
+     "hex2": "#FFFFFF",
+     "image": "images/TL-499-c0.webp?v=6bb17e66"
     },
     {
-     "name_ar": "نعناعي",
-     "hex": "#8FD3C1",
-     "image": "images/TL-499-c2.webp?v=dcfedbc5"
+     "name_ar": "أبيض مع وردي (بنات)",
+     "hex": "#FFFFFF",
+     "hex2": "#E8A0B4",
+     "image": "images/TL-499-c1.webp?v=890b88e9"
     },
     {
-     "name_ar": "بنفسجي فاتح",
-     "hex": "#B9A3E3",
-     "image": "images/TL-499-c3.webp?v=a47d2c63"
+     "name_ar": "كحلي مع أبيض (أولاد)",
+     "hex": "#16263F",
+     "hex2": "#FFFFFF",
+     "image": "images/TL-499-c2.webp?v=fc8861f0"
+    },
+    {
+     "name_ar": "أبيض مع كحلي (أولاد)",
+     "hex": "#FFFFFF",
+     "hex2": "#16263F",
+     "image": "images/TL-499-c3.webp?v=087f2c90"
     }
    ],
    "multicolor": true,
@@ -16189,7 +16196,7 @@
     "label_ar": "اسم المولود",
     "max_chars": 8
    },
-   "image": "images/TL-499-c0.webp?v=7efa16c2",
+   "image": "images/TL-499-c0.webp?v=6bb17e66",
    "image_is_placeholder": false,
    "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
    "gallery": [],
@@ -16286,29 +16293,28 @@
    ],
    "colors": [
     {
-     "name_ar": "وردي",
+     "name_ar": "وردي مع أبيض (بنات)",
      "hex": "#E8A0B4",
-     "image": "images/TL-501-c0.webp?v=02d7f062"
+     "hex2": "#FFFFFF",
+     "image": "images/TL-501-c0.webp?v=09bd405e"
     },
     {
-     "name_ar": "أبيض",
+     "name_ar": "أبيض مع وردي (بنات)",
      "hex": "#FFFFFF",
-     "image": "images/TL-501-c1.webp?v=7857c6fe"
+     "hex2": "#E8A0B4",
+     "image": "images/TL-501-c1.webp?v=b603db0c"
     },
     {
-     "name_ar": "أحمر",
-     "hex": "#C0392B",
-     "image": "images/TL-501-c2.webp?v=2508656f"
+     "name_ar": "كحلي مع أبيض (أولاد)",
+     "hex": "#16263F",
+     "hex2": "#FFFFFF",
+     "image": "images/TL-501-c2.webp?v=3ebc9056"
     },
     {
-     "name_ar": "بنفسجي فاتح",
-     "hex": "#B9A3E3",
-     "image": "images/TL-501-c3.webp?v=9b14356f"
-    },
-    {
-     "name_ar": "ذهبي سيلك",
-     "hex": "#C9A54A",
-     "image": "images/TL-501-c4.webp?v=88b31a33"
+     "name_ar": "أبيض مع كحلي (أولاد)",
+     "hex": "#FFFFFF",
+     "hex2": "#16263F",
+     "image": "images/TL-501-c3.webp?v=5694036b"
     }
    ],
    "multicolor": true,
@@ -16324,7 +16330,7 @@
    "min_qty": 10,
    "unit_ar": "حبة",
    "personalization": null,
-   "image": "images/TL-501-c0.webp?v=02d7f062",
+   "image": "images/TL-501-c0.webp?v=09bd405e",
    "image_is_placeholder": false,
    "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
    "gallery": [],
