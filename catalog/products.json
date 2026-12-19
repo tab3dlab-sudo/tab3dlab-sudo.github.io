@@ -15120,6 +15120,148 @@
    "note_ar": null
   },
   {
+   "id": "TL-484",
+   "slug": "favor-mesh-gift-box",
+   "name_ar": "علبة هدية شبك بفيونكة",
+   "name_en": "Mesh gift box with bow",
+   "category": "season_eid",
+   "description_ar": "علبة توزيعات بجدران شبك سداسي وغطاء بشريطة وفيونكة، تتعبّى حلاو أو هدايا صغيرة (5.3×5.3×6.6 سم). تصميم أصلي من طبع 3D لاب. التوزيعات تُطلب بالحبة، أقل كمية 10 حبات. القطع الملوّنة تُطبع منفصلة وتُركّب.",
+   "tags": [
+    "التوزيعات",
+    "العيد",
+    "توزيعات شبك"
+   ],
+   "occasions": [
+    "eid",
+    "ramadan"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA"
+   ],
+   "colors": [
+    {
+     "name_ar": "شبك وردي والباقي أبيض (بنات)",
+     "hex": "#E8A0B4",
+     "hex2": "#FFFFFF",
+     "image": "images/TL-484-c0.webp?v=5b9a8fac"
+    },
+    {
+     "name_ar": "شبك أبيض والباقي وردي (بنات)",
+     "hex": "#FFFFFF",
+     "hex2": "#E8A0B4",
+     "image": "images/TL-484-c1.webp?v=eba2105a"
+    },
+    {
+     "name_ar": "شبك كحلي والباقي أبيض (أولاد)",
+     "hex": "#16263F",
+     "hex2": "#FFFFFF",
+     "image": "images/TL-484-c2.webp?v=968f4167"
+    },
+    {
+     "name_ar": "شبك أبيض والباقي كحلي (أولاد)",
+     "hex": "#FFFFFF",
+     "hex2": "#16263F",
+     "image": "images/TL-484-c3.webp?v=1b328d14"
+    }
+   ],
+   "multicolor": true,
+   "assembled": true,
+   "dimensions_mm": [
+    53,
+    53,
+    66
+   ],
+   "weight_g": 28.4,
+   "print_time_min": 93,
+   "price_sar": 16,
+   "min_qty": 10,
+   "unit_ar": "حبة",
+   "personalization": null,
+   "image": "images/TL-484-c0.webp?v=5b9a8fac",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 5,
+   "note_ar": null,
+   "hidden": false
+  },
+  {
+   "id": "TL-485",
+   "slug": "favor-mesh-lollipop",
+   "name_ar": "مصاصة شبك للتوزيعات بعبارتك",
+   "name_en": "Mesh lollipop favor (custom text)",
+   "category": "season_eid",
+   "description_ar": "مصاصة كبيرة بقرص شبك فيه دوامة ملوّنة وعبارة بالنص (مثل عيد سعيد أو اسم)، القرص مجوّف تحط فيه حلاو صغير. تصميم أصلي. التوزيعات تُطلب بالحبة، أقل كمية 10 حبات. القطع الملوّنة تُطبع منفصلة وتُركّب.",
+   "tags": [
+    "التوزيعات",
+    "العيد",
+    "توزيعات شبك"
+   ],
+   "occasions": [
+    "eid",
+    "ramadan"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA"
+   ],
+   "colors": [
+    {
+     "name_ar": "وردي مع أبيض (بنات)",
+     "hex": "#E8A0B4",
+     "hex2": "#FFFFFF",
+     "image": "images/TL-485-c0.webp?v=3929d5fb"
+    },
+    {
+     "name_ar": "أبيض مع وردي (بنات)",
+     "hex": "#FFFFFF",
+     "hex2": "#E8A0B4",
+     "image": "images/TL-485-c1.webp?v=8bb1f91d"
+    },
+    {
+     "name_ar": "كحلي مع أبيض (أولاد)",
+     "hex": "#16263F",
+     "hex2": "#FFFFFF",
+     "image": "images/TL-485-c2.webp?v=aab10eb4"
+    },
+    {
+     "name_ar": "أبيض مع كحلي (أولاد)",
+     "hex": "#FFFFFF",
+     "hex2": "#16263F",
+     "image": "images/TL-485-c3.webp?v=3686684d"
+    }
+   ],
+   "multicolor": true,
+   "assembled": true,
+   "dimensions_mm": [
+    80,
+    18,
+    173
+   ],
+   "weight_g": 26.8,
+   "print_time_min": 72,
+   "price_sar": 22,
+   "min_qty": 10,
+   "unit_ar": "حبة",
+   "personalization": {
+    "type": "text",
+    "label_ar": "العبارة أو الاسم",
+    "max_chars": 12
+   },
+   "image": "images/TL-485-c0.webp?v=3929d5fb",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 6,
+   "note_ar": null,
+   "hidden": false
+  },
+  {
    "id": "TL-488",
    "slug": "favor-mesh-lantern",
    "name_ar": "فانوس شبك صغير للتوزيعات",
@@ -15189,6 +15331,75 @@
    "note_ar": null
   },
   {
+   "id": "TL-489",
+   "slug": "favor-mesh-snap-box",
+   "name_ar": "علبة شبك مربعة بشعار الهلال",
+   "name_en": "Mesh square favor box",
+   "category": "season_eid",
+   "description_ar": "علبة توزيعات مربعة منخفضة بجدران شبك وغطاء شبك عليه دائرة بهلال. تصميم أصلي. التوزيعات تُطلب بالحبة، أقل كمية 10 حبات. القطع الملوّنة تُطبع منفصلة وتُركّب.",
+   "tags": [
+    "التوزيعات",
+    "العيد",
+    "توزيعات شبك"
+   ],
+   "occasions": [
+    "eid",
+    "ramadan"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA"
+   ],
+   "colors": [
+    {
+     "name_ar": "وردي مع أبيض (بنات)",
+     "hex": "#E8A0B4",
+     "hex2": "#FFFFFF",
+     "image": "images/TL-489-c0.webp?v=8ea65a8d"
+    },
+    {
+     "name_ar": "أبيض مع وردي (بنات)",
+     "hex": "#FFFFFF",
+     "hex2": "#E8A0B4",
+     "image": "images/TL-489-c1.webp?v=40789f41"
+    },
+    {
+     "name_ar": "كحلي مع أبيض (أولاد)",
+     "hex": "#16263F",
+     "hex2": "#FFFFFF",
+     "image": "images/TL-489-c2.webp?v=a541cc18"
+    },
+    {
+     "name_ar": "أبيض مع كحلي (أولاد)",
+     "hex": "#FFFFFF",
+     "hex2": "#16263F",
+     "image": "images/TL-489-c3.webp?v=66a107ec"
+    }
+   ],
+   "multicolor": true,
+   "assembled": true,
+   "dimensions_mm": [
+    60,
+    60,
+    40
+   ],
+   "weight_g": 20.1,
+   "print_time_min": 80,
+   "price_sar": 13,
+   "min_qty": 10,
+   "unit_ar": "حبة",
+   "personalization": null,
+   "image": "images/TL-489-c0.webp?v=8ea65a8d",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 10,
+   "note_ar": null,
+   "hidden": false
+  },
+  {
    "id": "TL-490",
    "slug": "favor-arch-tag",
    "name_ar": "بطاقة قوس رمضان بالشبك",
@@ -15255,6 +15466,135 @@
    "featured": true,
    "rank": 11,
    "note_ar": null
+  },
+  {
+   "id": "TL-491",
+   "slug": "favor-date-kc",
+   "name_ar": "ميدالية تمرة واقعية",
+   "name_en": "Realistic date keychain",
+   "category": "season_eid",
+   "description_ar": "ميدالية على شكل تمرة بتجاعيد طبيعية وقمع ذهبي، توزيعة عيد ورمضان مميزة (حوالي 3.5 سم). تصميم أصلي. التوزيعات تُطلب بالحبة، أقل كمية 10 حبات.",
+   "tags": [
+    "التوزيعات",
+    "العيد",
+    "ميداليات"
+   ],
+   "occasions": [
+    "eid",
+    "ramadan"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA"
+   ],
+   "colors": [
+    {
+     "name_ar": "بني تمر",
+     "hex": "#6B3A1E",
+     "image": "images/TL-491-c0.webp?v=0fe6ae21"
+    },
+    {
+     "name_ar": "بني غامق",
+     "hex": "#4A2A16",
+     "image": "images/TL-491-c1.webp?v=33439545"
+    },
+    {
+     "name_ar": "عسلي",
+     "hex": "#C98A55",
+     "image": "images/TL-491-c2.webp?v=073af93f"
+    }
+   ],
+   "multicolor": true,
+   "assembled": false,
+   "dimensions_mm": [
+    21,
+    19,
+    45
+   ],
+   "weight_g": 4.3,
+   "print_time_min": 12,
+   "price_sar": 4,
+   "min_qty": 10,
+   "unit_ar": "حبة",
+   "personalization": null,
+   "image": "images/TL-491-c0.webp?v=0fe6ae21",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 12,
+   "note_ar": null,
+   "hidden": false
+  },
+  {
+   "id": "TL-492",
+   "slug": "favor-gift-box-kc",
+   "name_ar": "ميدالية علبة هدية شبك",
+   "name_en": "Mini mesh gift box keychain",
+   "category": "season_eid",
+   "description_ar": "ميدالية علبة هدية صغيرة بجدران شبك وغطاء بفيونكة، تقدر تحط فيها حلاوة صغيرة أو عيدية ملفوفة (3.4 سم). تصميم أصلي. التوزيعات تُطلب بالحبة، أقل كمية 10 حبات. القطع الملوّنة تُطبع منفصلة وتُركّب.",
+   "tags": [
+    "التوزيعات",
+    "العيد",
+    "ميداليات"
+   ],
+   "occasions": [
+    "eid",
+    "ramadan"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA"
+   ],
+   "colors": [
+    {
+     "name_ar": "وردي مع أبيض (بنات)",
+     "hex": "#E8A0B4",
+     "hex2": "#FFFFFF",
+     "image": "images/TL-492-c0.webp?v=f4a3a2c1"
+    },
+    {
+     "name_ar": "أبيض مع وردي (بنات)",
+     "hex": "#FFFFFF",
+     "hex2": "#E8A0B4",
+     "image": "images/TL-492-c1.webp?v=47e2dd50"
+    },
+    {
+     "name_ar": "كحلي مع أبيض (أولاد)",
+     "hex": "#16263F",
+     "hex2": "#FFFFFF",
+     "image": "images/TL-492-c2.webp?v=cf0592ec"
+    },
+    {
+     "name_ar": "أبيض مع كحلي (أولاد)",
+     "hex": "#FFFFFF",
+     "hex2": "#16263F",
+     "image": "images/TL-492-c3.webp?v=4ac2596b"
+    }
+   ],
+   "multicolor": true,
+   "assembled": true,
+   "dimensions_mm": [
+    39,
+    39,
+    51
+   ],
+   "weight_g": 4.1,
+   "print_time_min": 17,
+   "price_sar": 9,
+   "min_qty": 10,
+   "unit_ar": "حبة",
+   "personalization": null,
+   "image": "images/TL-492-c0.webp?v=f4a3a2c1",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 13,
+   "note_ar": null,
+   "hidden": false
   },
   {
    "id": "TL-493",
@@ -15588,6 +15928,73 @@
    "note_ar": null
   },
   {
+   "id": "TL-498",
+   "slug": "favor-baby-bottle",
+   "name_ar": "رضّاعة شبك لتوزيعات المواليد",
+   "name_en": "Baby bottle mesh favor",
+   "category": "season_baby",
+   "description_ar": "علبة توزيعات على شكل رضّاعة بجدران شبك وغطاء أبيض، تتعبّى حلاو أو ملبّس. تصميم أصلي. التوزيعات تُطلب بالحبة، أقل كمية 10 حبات. القطع الملوّنة تُطبع منفصلة وتُركّب.",
+   "tags": [
+    "التوزيعات",
+    "مواليد"
+   ],
+   "occasions": [
+    "newborn"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA"
+   ],
+   "colors": [
+    {
+     "name_ar": "وردي مع أبيض (بنات)",
+     "hex": "#E8A0B4",
+     "hex2": "#FFFFFF",
+     "image": "images/TL-498-c0.webp?v=e7be8723"
+    },
+    {
+     "name_ar": "أبيض مع وردي (بنات)",
+     "hex": "#FFFFFF",
+     "hex2": "#E8A0B4",
+     "image": "images/TL-498-c1.webp?v=8086869f"
+    },
+    {
+     "name_ar": "كحلي مع أبيض (أولاد)",
+     "hex": "#16263F",
+     "hex2": "#FFFFFF",
+     "image": "images/TL-498-c2.webp?v=0bda29ae"
+    },
+    {
+     "name_ar": "أبيض مع كحلي (أولاد)",
+     "hex": "#FFFFFF",
+     "hex2": "#16263F",
+     "image": "images/TL-498-c3.webp?v=077f04dd"
+    }
+   ],
+   "multicolor": true,
+   "assembled": true,
+   "dimensions_mm": [
+    38,
+    38,
+    77
+   ],
+   "weight_g": 11.7,
+   "print_time_min": 37,
+   "price_sar": 9,
+   "min_qty": 10,
+   "unit_ar": "حبة",
+   "personalization": null,
+   "image": "images/TL-498-c0.webp?v=e7be8723",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 19,
+   "note_ar": null,
+   "hidden": false
+  },
+  {
    "id": "TL-499",
    "slug": "favor-baby-name-kc",
    "name_ar": "ميدالية لهّاية باسم المولود",
@@ -15724,6 +16131,74 @@
    "featured": true,
    "rank": 21,
    "note_ar": null
+  },
+  {
+   "id": "TL-501",
+   "slug": "favor-mesh-heart-box",
+   "name_ar": "علبة قلب شبك للتوزيعات",
+   "name_en": "Mesh heart favor box",
+   "category": "season_wedding",
+   "description_ar": "علبة على شكل قلب بجدران شبك وغطاء عليه قلب صغير، للملكة والزواج ويوم الأم. تصميم أصلي. التوزيعات تُطلب بالحبة، أقل كمية 10 حبات. القطع الملوّنة تُطبع منفصلة وتُركّب.",
+   "tags": [
+    "التوزيعات",
+    "زواج"
+   ],
+   "occasions": [
+    "wedding"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PLA Silk"
+   ],
+   "colors": [
+    {
+     "name_ar": "وردي مع أبيض (بنات)",
+     "hex": "#E8A0B4",
+     "hex2": "#FFFFFF",
+     "image": "images/TL-501-c0.webp?v=ea44e941"
+    },
+    {
+     "name_ar": "أبيض مع وردي (بنات)",
+     "hex": "#FFFFFF",
+     "hex2": "#E8A0B4",
+     "image": "images/TL-501-c1.webp?v=2e0b237c"
+    },
+    {
+     "name_ar": "كحلي مع أبيض (أولاد)",
+     "hex": "#16263F",
+     "hex2": "#FFFFFF",
+     "image": "images/TL-501-c2.webp?v=71dee88b"
+    },
+    {
+     "name_ar": "أبيض مع كحلي (أولاد)",
+     "hex": "#FFFFFF",
+     "hex2": "#16263F",
+     "image": "images/TL-501-c3.webp?v=2c717eb4"
+    }
+   ],
+   "multicolor": true,
+   "assembled": true,
+   "dimensions_mm": [
+    58,
+    52,
+    34
+   ],
+   "weight_g": 12.2,
+   "print_time_min": 33,
+   "price_sar": 8,
+   "min_qty": 10,
+   "unit_ar": "حبة",
+   "personalization": null,
+   "image": "images/TL-501-c0.webp?v=ea44e941",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 22,
+   "note_ar": null,
+   "hidden": false
   },
   {
    "id": "TL-502",
