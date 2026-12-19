@@ -21016,6 +21016,147 @@
    "note_ar": null
   },
   {
+   "id": "TL-572",
+   "slug": "baby-pacifier-favor",
+   "name_ar": "لهاية توزيعات المواليد",
+   "name_en": "Baby pacifier favor",
+   "category": "season_baby",
+   "description_ar": "لهاية صغيرة 4.4 سم توزيعات لاستقبال المولود والسبوع، تتركب من 3 قطع (درع وحلقة وحبة). السعر للحبة (الحد الأدنى 10). التصميم: D3BUG — ترخيص CC BY (MakerWorld).",
+   "tags": [
+    "المواليد",
+    "توزيعات"
+   ],
+   "occasions": [
+    "baby"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA"
+   ],
+   "colors": [
+    {
+     "name_ar": "وردي وأبيض",
+     "hex": "#E8A0B4",
+     "hex2": "#FFFFFF",
+     "image": "images/TL-572-c0.webp?v=d6b024e1"
+    },
+    {
+     "name_ar": "أبيض ووردي",
+     "hex": "#FFFFFF",
+     "hex2": "#E8A0B4",
+     "image": "images/TL-572-c1.webp?v=70e27e41"
+    },
+    {
+     "name_ar": "كحلي وأبيض",
+     "hex": "#16263F",
+     "hex2": "#FFFFFF",
+     "image": "images/TL-572-c2.webp?v=8a64ca08"
+    },
+    {
+     "name_ar": "أبيض وكحلي",
+     "hex": "#FFFFFF",
+     "hex2": "#16263F",
+     "image": "images/TL-572-c3.webp?v=5ce75575"
+    }
+   ],
+   "multicolor": true,
+   "dimensions_mm": [
+    44,
+    38,
+    28
+   ],
+   "weight_g": 4.8,
+   "print_time_min": 13,
+   "price_sar": 3,
+   "min_qty": 10,
+   "unit_ar": "حبة",
+   "source": {
+    "type": "licensed",
+    "license": "CC BY 4.0",
+    "author": "D3BUG",
+    "url": "https://makerworld.com/en/models/1547059"
+   },
+   "personalization": null,
+   "image": "images/TL-572-c0.webp?v=d6b024e1",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 0,
+   "note_ar": null,
+   "hidden": false
+  },
+  {
+   "id": "TL-573",
+   "slug": "eid-saeed-money-frame",
+   "name_ar": "عيدية «عيد سعيد» بالقلب",
+   "name_en": "Eid Saeed money gift frame",
+   "category": "season_eid",
+   "description_ar": "إطار 7 سم بخط عربي «عيد سعيد» وقلب فوقه تنطوي فيه أوراق العيدية مثل المروحة. قطعة وحدة بلون واحد. التصميم: ah.ya.hamza — ترخيص CC BY (MakerWorld).",
+   "tags": [
+    "العيد",
+    "عيدية"
+   ],
+   "occasions": [
+    "eid"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PLA Silk"
+   ],
+   "colors": [
+    {
+     "name_ar": "أسود",
+     "hex": "#2B2F36",
+     "image": "images/TL-573-c0.webp?v=933eee63"
+    },
+    {
+     "name_ar": "أبيض",
+     "hex": "#FFFFFF",
+     "image": "images/TL-573-c1.webp?v=a96e0fc9"
+    },
+    {
+     "name_ar": "ذهبي سيلك",
+     "hex": "#C9A54A",
+     "image": "images/TL-573-c2.webp?v=a76d5a86"
+    },
+    {
+     "name_ar": "كحلي",
+     "hex": "#16263F",
+     "image": "images/TL-573-c3.webp?v=2327881e"
+    }
+   ],
+   "multicolor": false,
+   "dimensions_mm": [
+    72,
+    7,
+    67
+   ],
+   "weight_g": 11.0,
+   "print_time_min": 35,
+   "price_sar": 10,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "source": {
+    "type": "licensed",
+    "license": "CC BY 4.0",
+    "author": "ah.ya.hamza",
+    "url": "https://makerworld.com/en/models/2499096"
+   },
+   "personalization": null,
+   "image": "images/TL-573-c0.webp?v=933eee63",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 0,
+   "note_ar": null,
+   "hidden": false
+  },
+  {
    "id": "U-001",
    "rank": 999,
    "name_ar": "مجسم التنين Drogon",
