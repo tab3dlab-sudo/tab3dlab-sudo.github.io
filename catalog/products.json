@@ -15262,6 +15262,154 @@
    "hidden": false
   },
   {
+   "id": "TL-486",
+   "slug": "favor-candy-box",
+   "name_ar": "علبة الحلاوة بعبارتك",
+   "name_en": "Candy-wrapper favor box",
+   "category": "season_eid",
+   "description_ar": "علبة على شكل حلاوة ملفوفة بأطراف ملتوية، تنفتح من الطرفين وتتعبّى حلاو، مع قاعدة صغيرة وعبارة على الوسط. تصميم أصلي. التوزيعات تُطلب بالحبة، أقل كمية 10 حبات. القطع الملوّنة تُطبع منفصلة وتُركّب.",
+   "tags": [
+    "التوزيعات",
+    "العيد",
+    "توزيعات شبك"
+   ],
+   "occasions": [
+    "eid",
+    "ramadan"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PLA Silk"
+   ],
+   "colors": [
+    {
+     "name_ar": "وردي مع أبيض (بنات)",
+     "hex": "#E8A0B4",
+     "hex2": "#FFFFFF",
+     "image": "images/TL-486-c0.webp?v=b52d90cb"
+    },
+    {
+     "name_ar": "أبيض مع وردي (بنات)",
+     "hex": "#FFFFFF",
+     "hex2": "#E8A0B4",
+     "image": "images/TL-486-c1.webp?v=0932333b"
+    },
+    {
+     "name_ar": "كحلي مع أبيض (أولاد)",
+     "hex": "#16263F",
+     "hex2": "#FFFFFF",
+     "image": "images/TL-486-c2.webp?v=0962e9eb"
+    },
+    {
+     "name_ar": "أبيض مع كحلي (أولاد)",
+     "hex": "#FFFFFF",
+     "hex2": "#16263F",
+     "image": "images/TL-486-c3.webp?v=e406dff8"
+    }
+   ],
+   "multicolor": true,
+   "assembled": true,
+   "dimensions_mm": [
+    104,
+    54,
+    57
+   ],
+   "weight_g": 56.4,
+   "print_time_min": 141,
+   "price_sar": 21,
+   "min_qty": 1,
+   "unit_ar": "قطعة",
+   "personalization": {
+    "type": "text",
+    "label_ar": "العبارة أو الاسم",
+    "max_chars": 12
+   },
+   "image": "images/TL-486-c0.webp?v=b52d90cb",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 7,
+   "note_ar": null,
+   "hidden": false
+  },
+  {
+   "id": "TL-487",
+   "slug": "favor-eidiya-candy",
+   "name_ar": "حلاوة العيدية (تحط فيها الفلوس)",
+   "name_en": "Eidiya candy tube",
+   "category": "season_eid",
+   "description_ar": "أنبوب نحيف على شكل حلاوة، تلف فيه ورقة العيدية وتقفله بالطرف. مكتوب عليه «عيديتك» أو العبارة اللي تبيها. تصميم أصلي. التوزيعات تُطلب بالحبة، أقل كمية 10 حبات. القطع الملوّنة تُطبع منفصلة وتُركّب.",
+   "tags": [
+    "التوزيعات",
+    "العيد",
+    "توزيعات شبك"
+   ],
+   "occasions": [
+    "eid",
+    "ramadan"
+   ],
+   "material": "PLA",
+   "materials_allowed": [
+    "PLA",
+    "PLA Silk"
+   ],
+   "colors": [
+    {
+     "name_ar": "وردي مع أبيض (بنات)",
+     "hex": "#E8A0B4",
+     "hex2": "#FFFFFF",
+     "image": "images/TL-487-c0.webp?v=1b4a09d8"
+    },
+    {
+     "name_ar": "أبيض مع وردي (بنات)",
+     "hex": "#FFFFFF",
+     "hex2": "#E8A0B4",
+     "image": "images/TL-487-c1.webp?v=d2150353"
+    },
+    {
+     "name_ar": "كحلي مع أبيض (أولاد)",
+     "hex": "#16263F",
+     "hex2": "#FFFFFF",
+     "image": "images/TL-487-c2.webp?v=233db312"
+    },
+    {
+     "name_ar": "أبيض مع كحلي (أولاد)",
+     "hex": "#FFFFFF",
+     "hex2": "#16263F",
+     "image": "images/TL-487-c3.webp?v=18ac79c3"
+    }
+   ],
+   "multicolor": true,
+   "assembled": true,
+   "dimensions_mm": [
+    114,
+    30,
+    36
+   ],
+   "weight_g": 19.2,
+   "print_time_min": 38,
+   "price_sar": 8,
+   "min_qty": 10,
+   "unit_ar": "حبة",
+   "personalization": {
+    "type": "text",
+    "label_ar": "العبارة أو الاسم",
+    "max_chars": 10
+   },
+   "image": "images/TL-487-c0.webp?v=1b4a09d8",
+   "image_is_placeholder": false,
+   "image_note_ar": "صورة رندر واقعية من ملف التصميم (توضيحية)، والقطعة المطبوعة قد تختلف قليلًا في اللون واللمعة",
+   "gallery": [],
+   "price_from": false,
+   "featured": true,
+   "rank": 8,
+   "note_ar": null,
+   "hidden": false
+  },
+  {
    "id": "TL-488",
    "slug": "favor-mesh-lantern",
    "name_ar": "فانوس شبك صغير للتوزيعات",
